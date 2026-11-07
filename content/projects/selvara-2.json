@@ -1,0 +1,112 @@
+{
+  "name": "Selvara 2",
+  "slug": "selvara-2",
+  "developer": "emaar-properties",
+  "area": "grand-polo-club-and-resort",
+  "subCommunity": "",
+  "status": "now-selling",
+  "launchDate": "2025-06-01",
+  "expectedCompletion": {
+    "quarter": 2,
+    "year": 2029
+  },
+  "startingPriceAED": 6200000,
+  "priceRangeAED": [
+    6200000,
+    6200000
+  ],
+  "unitTypes": [
+    "4br"
+  ],
+  "units": [
+    {
+      "type": "4br",
+      "sizeSqft": [
+        3638,
+        3819
+      ],
+      "startingPriceAED": 6200000
+    }
+  ],
+  "sizeRangeSqft": [
+    3638,
+    3819
+  ],
+  "paymentPlan": {
+    "downPct": 10,
+    "constructionPct": 70,
+    "onHandoverPct": 20,
+    "postHandoverPct": 0,
+    "postHandoverMonths": 0,
+    "notes": "10% on booking, 70% during construction, 20% on handover."
+  },
+  "highlights": [
+    "From AED 6.2 million, subject to availability",
+    "80/20 payment plan — 10% on booking",
+    "Expected handover Q2 2029"
+  ],
+  "description": "Selvara 2 is the second phase of Selvara at Emaar's Grand Polo Club & Resort in Dubai Investments Park 2. It offers 4-bedroom villas of about 3,638 to 3,819 sq ft, with prices from AED 6.2 million.\n\nThe community is built around polo fields and a clubhouse, about five minutes from Al Maktoum International Airport.\n\nThe payment plan is 10% on booking, 70% during construction and 20% on handover. The developer's expected completion is Q2 2029. The 4% Dubai Land Department fee is payable separately, usually at booking.\n\nGrand Polo Club & Resort: Grand Polo Club & Resort is Emaar's equestrian-themed villa community in Dubai Investments Park 2, launched in 2025. It is built around polo fields and a clubhouse, with releases of 3–5 bedroom villas and townhouses.\n\nPrices are starting-from, subject to availability, and based on information published by the developer and major portals on 2026-11-07. Ask an advisor for the current price list before you decide.",
+  "amenities": [
+    "Polo fields",
+    "Clubhouse",
+    "Equestrian facilities",
+    "Fitness and wellness centre",
+    "Swimming pools",
+    "Tennis and multi-sport courts",
+    "Children's play zones",
+    "Landscaped parks and trails"
+  ],
+  "location": {
+    "lat": 24.96,
+    "lng": 55.177
+  },
+  "nearby": [
+    {
+      "place": "Al Maktoum Airport (DWC)",
+      "driveMins": 5
+    },
+    {
+      "place": "Dubai Hills Estate",
+      "driveMins": 20
+    },
+    {
+      "place": "Dubai Marina",
+      "driveMins": 28
+    },
+    {
+      "place": "Downtown Dubai",
+      "driveMins": 35
+    }
+  ],
+  "media": {
+    "hero": "/images/projects/selvara-2-1.svg",
+    "gallery": [
+      "/images/projects/selvara-2-1.svg",
+      "/images/projects/selvara-2-2.svg",
+      "/images/projects/selvara-2-3.svg"
+    ],
+    "floorPlans": [],
+    "brochurePdf": "",
+    "videoUrl": "",
+    "virtualTourUrl": ""
+  },
+  "tags": [],
+  "faqs": [
+    {
+      "q": "What is the starting price of Selvara 2?",
+      "a": "Selvara 2 is listed from AED 6.2 million, subject to availability. Off-plan prices change often; ask for the current price list."
+    },
+    {
+      "q": "When is the handover of Selvara 2?",
+      "a": "The developer's expected completion is Q2 2029. Completion dates can move; the SPA sets out the developer's obligations if handover is delayed."
+    },
+    {
+      "q": "What is the payment plan for Selvara 2?",
+      "a": "10% on booking, 70% during construction and 20% on handover. The 4% DLD fee is payable separately, usually at booking."
+    }
+  ],
+  "marketingAuthorised": false,
+  "lastUpdated": "2026-11-07",
+  "reraProjectNo": "",
+  "internalNotes": "SOURCES: emaar.com/en/our-communities/grand-polo-club-and-resort (Selvara from AED 6,200,000); propertyfinder.ae .../selvara-phase-2-by-emaar (sizes, Apr 2029, 10/70/20). launchDate approximate.. Map pin is approximate (community level). Set marketingAuthorised=true only once developer authorisation is in place. Replace placeholder images with developer-approved renders."
+}

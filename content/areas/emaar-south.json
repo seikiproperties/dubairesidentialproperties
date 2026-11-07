@@ -1,0 +1,28 @@
+{
+  "slug": "emaar-south",
+  "name": "Emaar South",
+  "location": {
+    "lat": 24.88,
+    "lng": 55.16
+  },
+  "snapshot": "Emaar South is a golf-course community in Dubai South, next to Al Maktoum International Airport (DWC) and close to Expo City Dubai. It offers apartments and townhouses at some of the lowest entry prices in Emaar's portfolio. The growth case is tied to the planned expansion of DWC and the logistics and aviation employers around it. Current releases include mid-rise buildings and townhouses overlooking the Emaar South golf course, typically on 10/70/20 payment plans.",
+  "whoItSuits": [
+    "Entry-level buyers wanting an Emaar product under AED 2.5M",
+    "Long-horizon investors betting on the DWC airport expansion",
+    "Employees in aviation, logistics or Expo City"
+  ],
+  "connectivity": [
+    "Sheikh Mohammed Bin Zayed Road and Emirates Road",
+    "About 10 minutes to Al Maktoum International Airport and Expo City",
+    "About 15 minutes to Jebel Ali Free Zone",
+    "About 30 minutes to Dubai Marina"
+  ],
+  "landmarks": [
+    "Emaar South Golf Course",
+    "Al Maktoum International Airport (DWC)",
+    "Expo City Dubai",
+    "Jebel Ali Free Zone"
+  ],
+  "hero": "/images/areas/emaar-south.svg",
+  "relatedInsights": []
+}

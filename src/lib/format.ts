@@ -26,7 +26,7 @@ export function aedShort(n: number): string {
 }
 
 export const aedRange = (r: [number, number]) =>
-  r[0] === r[1] ? `AED ${aedShort(r[0])}` : `AED ${aedShort(r[0])} – ${aedShort(r[1])}`;
+  r[0] === r[1] ? `From AED ${aedShort(r[0])}` : `AED ${aedShort(r[0])} – ${aedShort(r[1])}`;
 
 export const aedFull = (n: number) => `AED ${Math.round(n).toLocaleString("en-US")}`;
 

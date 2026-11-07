@@ -1,0 +1,28 @@
+{
+  "slug": "damac-islands",
+  "name": "DAMAC Islands",
+  "location": {
+    "lat": 24.99,
+    "lng": 55.32
+  },
+  "snapshot": "DAMAC Islands is a tropical-island-themed townhouse and villa community by DAMAC in Dubailand, at the intersection of Al Qudra Road and Emirates Road. Clusters are named after island destinations and set around lagoons, beaches and water features. Phase 2 adds more townhouses and villas, with construction under way since 2025. Entry prices are below the more central villa communities, and payment plans typically spread most of the price over construction.",
+  "whoItSuits": [
+    "Buyers wanting a townhouse or villa at a mid-market entry price",
+    "Families who want resort-style water amenities",
+    "Investors targeting family rentals on Dubai's southern corridor"
+  ],
+  "connectivity": [
+    "Al Qudra Road and Emirates Road (E611)",
+    "About 15 minutes to Dubai Sports City and Motor City",
+    "About 30 minutes to Downtown Dubai and Dubai Marina",
+    "About 35 minutes to DXB"
+  ],
+  "landmarks": [
+    "DAMAC Hills 2",
+    "Al Qudra Lakes",
+    "Dubai Sports City",
+    "Global Village"
+  ],
+  "hero": "/images/areas/damac-islands.svg",
+  "relatedInsights": []
+}

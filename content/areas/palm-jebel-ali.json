@@ -1,0 +1,28 @@
+{
+  "slug": "palm-jebel-ali",
+  "name": "Palm Jebel Ali",
+  "location": {
+    "lat": 24.99,
+    "lng": 54.99
+  },
+  "snapshot": "Palm Jebel Ali is Nakheel's second palm island, off the coast at Jebel Ali and larger than Palm Jumeirah. Nakheel relaunched it in 2023 and has released beachfront villas frond by frond, with each villa on the water. It sits at the top of the Dubai market: villa prices have started from around AED 18 million and early fronds sold out quickly. The project is long term, with infrastructure, retail and hotels still to be delivered.",
+  "whoItSuits": [
+    "Ultra-high-net-worth buyers wanting a private beachfront villa",
+    "Long-horizon buyers betting on Dubai's next palm island",
+    "Buyers who want a direct developer purchase from Nakheel"
+  ],
+  "connectivity": [
+    "Sheikh Zayed Road (E11) via Jebel Ali",
+    "About 20 minutes to Dubai Marina",
+    "About 20 minutes to Al Maktoum International Airport",
+    "About 25 minutes to Palm Jumeirah"
+  ],
+  "landmarks": [
+    "Jebel Ali Beach",
+    "Dubai Marina",
+    "Expo City Dubai",
+    "Jebel Ali Free Zone"
+  ],
+  "hero": "/images/areas/palm-jebel-ali.svg",
+  "relatedInsights": []
+}

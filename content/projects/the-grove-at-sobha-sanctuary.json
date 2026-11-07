@@ -1,0 +1,105 @@
+{
+  "name": "The Grove at Sobha Sanctuary",
+  "slug": "the-grove-at-sobha-sanctuary",
+  "developer": "sobha-realty",
+  "area": "sobha-sanctuary",
+  "subCommunity": "",
+  "status": "sold-out",
+  "launchDate": "2026-01-26",
+  "expectedCompletion": {
+    "quarter": 4,
+    "year": 2029
+  },
+  "startingPriceAED": 9300000,
+  "priceRangeAED": [
+    9300000,
+    9300000
+  ],
+  "unitTypes": [
+    "4br",
+    "5br",
+    "villa"
+  ],
+  "units": [],
+  "sizeRangeSqft": [
+    2459,
+    4985
+  ],
+  "paymentPlan": {
+    "downPct": 20,
+    "constructionPct": 40,
+    "onHandoverPct": 40,
+    "postHandoverPct": 0,
+    "postHandoverMonths": 0,
+    "notes": "Sold out with the developer."
+  },
+  "highlights": [
+    "From AED 9.3 million at launch, subject to availability",
+    "60/40 payment plan — 20% on booking",
+    "Expected handover Q4 2029"
+  ],
+  "description": "The Grove is a collection of 4, 5 and 6-bedroom estate villas in Sobha Sanctuary, released with the community's launch in early 2026. Prices started from around AED 9.3 million. The release has sold out with the developer; resale units may come up from time to time.\n\nThe Grove sits within one of the gated villa precincts, with its own clubhouse, pools and walking trails, and access to the central park and wellness loops.\n\nThe payment plan is 20% on booking, 40% during construction and 40% on handover. The developer's expected completion is Q4 2029. The 4% Dubai Land Department fee is payable separately, usually at booking.\n\nSobha Sanctuary: Sobha Sanctuary is a master community by Sobha Realty off Dubai–Al Ain Road, next to Sobha Elwood in Dubailand. Announced in January 2026 as a Dh50 billion project, it covers about 37.5 million sq ft and is planned for around 20,000 homes — roughly 18,000 apartments and 2,000 villas — delivered in phases over four to eight years.\n\nPrices are starting-from, subject to availability, and based on information published by the developer and major portals on 2026-11-07. Ask an advisor for the current price list before you decide.",
+  "amenities": [
+    "Community clubhouse",
+    "Swimming pool",
+    "Fitness facilities",
+    "Walking trails",
+    "Water features",
+    "Community parks",
+    "Children's play area",
+    "Landscaped green spaces"
+  ],
+  "location": {
+    "lat": 25.064,
+    "lng": 55.367
+  },
+  "nearby": [
+    {
+      "place": "Global Village",
+      "driveMins": 10
+    },
+    {
+      "place": "IMG Worlds of Adventure",
+      "driveMins": 15
+    },
+    {
+      "place": "Downtown Dubai",
+      "driveMins": 25
+    },
+    {
+      "place": "DXB Airport",
+      "driveMins": 30
+    }
+  ],
+  "media": {
+    "hero": "/images/projects/the-grove-at-sobha-sanctuary-1.svg",
+    "gallery": [
+      "/images/projects/the-grove-at-sobha-sanctuary-1.svg",
+      "/images/projects/the-grove-at-sobha-sanctuary-2.svg",
+      "/images/projects/the-grove-at-sobha-sanctuary-3.svg"
+    ],
+    "floorPlans": [],
+    "brochurePdf": "",
+    "videoUrl": "",
+    "virtualTourUrl": ""
+  },
+  "tags": [],
+  "faqs": [
+    {
+      "q": "What is the starting price of The Grove at Sobha Sanctuary?",
+      "a": "The Grove at Sobha Sanctuary launched from AED 9.3 million and is now sold out with the developer. Resale units may be available — ask an advisor."
+    },
+    {
+      "q": "When is the handover of The Grove at Sobha Sanctuary?",
+      "a": "The developer's expected completion is Q4 2029. Completion dates can move; the SPA sets out the developer's obligations if handover is delayed."
+    },
+    {
+      "q": "What is the payment plan for The Grove at Sobha Sanctuary?",
+      "a": "20% on booking, 40% during construction and 40% on handover. The 4% DLD fee is payable separately, usually at booking."
+    }
+  ],
+  "marketingAuthorised": false,
+  "lastUpdated": "2026-11-07",
+  "reraProjectNo": "",
+  "internalNotes": "SOURCES: propertyfinder.ae/en/new-projects/sobha-realty/the-grove-at-sobha-sanctuary (sold out, from 9.3M, Dec 2029, 20/40/40). Map pin is approximate (community level). Set marketingAuthorised=true only once developer authorisation is in place. Replace placeholder images with developer-approved renders."
+}

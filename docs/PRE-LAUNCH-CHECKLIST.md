@@ -7,10 +7,12 @@
 - [ ] `inrPerAed` + `inrRateUpdated`
 - [ ] `goldenVisaThresholdAED` — verify current rule
 
-## Replace sample data
-- [ ] Delete the 15 `"sample": true` projects in `content/projects/` and their images in `public/images/projects/` (keep `floorplan-*.svg` only if still used)
-- [ ] Replace the 6 sample developers in `content/developers/` with real, verified profiles (no ratings, no negatives; logos only with permission)
-- [ ] Review the 6 area write-ups in `content/areas/` and replace placeholder area images with your own photography / licensed images
+## Verify the researched project data (13 real projects, 9 communities, 4 developers — researched 7 Nov 2026)
+- [ ] Check each project against the developer's current price list / sales team. Sources are in each file's `internalNotes` (never shown on the site)
+- [ ] Fields marked "approximate" in `internalNotes` (some launch dates, map pins at community level) — correct where you have better data
+- [ ] Set `"marketingAuthorised": true` only for projects where Seiki holds developer authorisation (all are `false` now → "Ask an advisor" CTA)
+- [ ] Replace placeholder images with developer-approved renders, floor plans and brochures
+- [ ] Review developer profiles (no ratings, no negatives; logos only with permission)
 
 ## Compliance (confirm with your RERA / legal contact)
 - [ ] `marketingAuthorised` split (full CTA vs. "Ask an advisor") is acceptable

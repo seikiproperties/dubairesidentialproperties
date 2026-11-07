@@ -1,0 +1,109 @@
+{
+  "name": "Sobha Sanctuary Villas",
+  "slug": "sobha-sanctuary-villas",
+  "developer": "sobha-realty",
+  "area": "sobha-sanctuary",
+  "subCommunity": "",
+  "status": "now-selling",
+  "launchDate": "2026-01-26",
+  "expectedCompletion": {
+    "quarter": 3,
+    "year": 2029
+  },
+  "startingPriceAED": 3990000,
+  "priceRangeAED": [
+    3990000,
+    14000000
+  ],
+  "unitTypes": [
+    "4br",
+    "5br",
+    "villa"
+  ],
+  "units": [],
+  "sizeRangeSqft": [
+    2459,
+    7192
+  ],
+  "paymentPlan": {
+    "downPct": 20,
+    "constructionPct": 40,
+    "onHandoverPct": 40,
+    "postHandoverPct": 0,
+    "postHandoverMonths": 0,
+    "notes": "Payment plan widely marketed as 60/40 (20% on booking, 40% during construction, 40% on handover); some later releases have been offered on different terms — confirm with Sobha."
+  },
+  "highlights": [
+    "From AED 3.99 million, subject to availability",
+    "60/40 payment plan — 20% on booking",
+    "Expected handover Q3 2029"
+  ],
+  "description": "Sobha Sanctuary Villas is the first release in Sobha Realty's Sobha Sanctuary master community off Dubai–Al Ain Road, launched in January 2026. Phase one focuses on villas, with a limited release of about 250 homes across several collections. Villas range from about 2,459 to 7,192 sq ft, with prices starting from AED 3.99 million for the entry collection and rising to around AED 14 million for the largest estate homes.\n\nEach villa precinct is gated with its own security and amenities, set around a central destination park, four green corridors and a 6 km leisure loop. Sobha builds in-house, which is the main reason buyers pay its premium.\n\nThe payment plan is 20% on booking, 40% during construction and 40% on handover. The developer's expected completion is Q3 2029. The 4% Dubai Land Department fee is payable separately, usually at booking.\n\nSobha Sanctuary: Sobha Sanctuary is a master community by Sobha Realty off Dubai–Al Ain Road, next to Sobha Elwood in Dubailand. Announced in January 2026 as a Dh50 billion project, it covers about 37.5 million sq ft and is planned for around 20,000 homes — roughly 18,000 apartments and 2,000 villas — delivered in phases over four to eight years.\n\nPrices are starting-from, subject to availability, and based on information published by the developer and major portals on 2026-11-07. Ask an advisor for the current price list before you decide.",
+  "amenities": [
+    "Destination park",
+    "Community mall",
+    "Wellness centre",
+    "6 km leisure loop",
+    "9 km wellness loop",
+    "Football grounds",
+    "Padel courts",
+    "Running tracks",
+    "Skate park",
+    "Gated villa precincts"
+  ],
+  "location": {
+    "lat": 25.056,
+    "lng": 55.367
+  },
+  "nearby": [
+    {
+      "place": "Global Village",
+      "driveMins": 10
+    },
+    {
+      "place": "IMG Worlds of Adventure",
+      "driveMins": 15
+    },
+    {
+      "place": "Downtown Dubai",
+      "driveMins": 25
+    },
+    {
+      "place": "DXB Airport",
+      "driveMins": 30
+    }
+  ],
+  "media": {
+    "hero": "/images/projects/sobha-sanctuary-villas-1.svg",
+    "gallery": [
+      "/images/projects/sobha-sanctuary-villas-1.svg",
+      "/images/projects/sobha-sanctuary-villas-2.svg",
+      "/images/projects/sobha-sanctuary-villas-3.svg"
+    ],
+    "floorPlans": [],
+    "brochurePdf": "",
+    "videoUrl": "",
+    "virtualTourUrl": ""
+  },
+  "tags": [
+    "featured"
+  ],
+  "faqs": [
+    {
+      "q": "What is the starting price of Sobha Sanctuary Villas?",
+      "a": "Sobha Sanctuary Villas is listed from AED 3.99 million, subject to availability. Off-plan prices change often; ask for the current price list."
+    },
+    {
+      "q": "When is the handover of Sobha Sanctuary Villas?",
+      "a": "The developer's expected completion is Q3 2029. Completion dates can move; the SPA sets out the developer's obligations if handover is delayed."
+    },
+    {
+      "q": "What is the payment plan for Sobha Sanctuary Villas?",
+      "a": "20% on booking, 40% during construction and 40% on handover. The 4% DLD fee is payable separately, usually at booking."
+    }
+  ],
+  "marketingAuthorised": false,
+  "lastUpdated": "2026-11-07",
+  "reraProjectNo": "",
+  "internalNotes": "SOURCES: Gulf News 26 Jan 2026 (launch, Dh3.99M start, Q3 2029 first handover); propertyfinder.ae/en/new-projects/sobha-realty/sobha-sanctuary (unit sizes/prices); propertyfinder.ae .../the-brooks-at-sobha-sanctuary (20/40/40). Map pin is approximate (community level). Set marketingAuthorised=true only once developer authorisation is in place. Replace placeholder images with developer-approved renders."
+}

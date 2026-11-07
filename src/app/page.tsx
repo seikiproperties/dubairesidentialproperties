@@ -60,7 +60,7 @@ export default function Home() {
       </section>
 
       {/* 3–5. Collections */}
-      <Rail title="New this week" sub="The latest launches added to the hub." items={newThisWeek().map(toSummary)} seeAll="/off-plan-projects/?status=now-selling" eager />
+      <Rail title="Latest launches" sub="The newest releases on the hub." items={newThisWeek().map(toSummary)} seeAll="/off-plan-projects/?status=now-selling" eager />
       <Rail title="Launching soon" sub="Register interest before prices are released." items={all.filter((p) => p.status === "launching-soon")} seeAll="/off-plan-projects/?status=launching-soon" />
       <Rail title="Post-handover payment plans" sub="Keep paying after you get the keys." items={all.filter((p) => p.hasPostHandover && p.status !== "sold-out")} seeAll="/off-plan-projects/?post=yes" />
 

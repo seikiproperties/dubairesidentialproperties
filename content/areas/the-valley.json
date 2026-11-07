@@ -1,0 +1,28 @@
+{
+  "slug": "the-valley",
+  "name": "The Valley",
+  "location": {
+    "lat": 25,
+    "lng": 55.47
+  },
+  "snapshot": "The Valley is Emaar's townhouse and villa community on Dubai–Al Ain Road (E66), near the Dubai Rugby Sevens stadium and Dubai Outlet Mall. It is being delivered in phases: early neighbourhoods such as Eden are established, while Phase 2 covers roughly 200 hectares with more than 4,500 homes planned. Releases are mainly 3–5 bedroom townhouses and villas, with entry prices below Emaar's more central villa communities. Typical Emaar terms here are 10% down, 70% during construction and 20% on handover. Commutes to central Dubai are longer, so it suits end-users and patient investors more than short-term flippers.",
+  "whoItSuits": [
+    "Families wanting an Emaar townhouse or villa at a lower entry price",
+    "Buyers who prefer open space over a central location",
+    "Investors targeting long-term family rental demand"
+  ],
+  "connectivity": [
+    "Dubai–Al Ain Road (E66)",
+    "About 5 minutes to the Rugby Sevens stadium",
+    "About 8 minutes to Dubai Outlet Mall",
+    "About 20 minutes to Downtown Dubai, 25 minutes to DXB"
+  ],
+  "landmarks": [
+    "The Sevens Stadium",
+    "Dubai Outlet Mall",
+    "Dubai Polo & Equestrian Club",
+    "Global Village"
+  ],
+  "hero": "/images/areas/the-valley.svg",
+  "relatedInsights": []
+}

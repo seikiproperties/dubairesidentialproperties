@@ -1,0 +1,130 @@
+{
+  "name": "Greencrest",
+  "slug": "greencrest",
+  "developer": "emaar-properties",
+  "area": "dubai-hills-estate",
+  "subCommunity": "",
+  "status": "now-selling",
+  "launchDate": "2025-11-22",
+  "expectedCompletion": {
+    "quarter": 2,
+    "year": 2029
+  },
+  "startingPriceAED": 1743888,
+  "priceRangeAED": [
+    1743888,
+    4400000
+  ],
+  "unitTypes": [
+    "1br",
+    "2br",
+    "3br"
+  ],
+  "units": [
+    {
+      "type": "1br",
+      "sizeSqft": [
+        832,
+        847
+      ],
+      "startingPriceAED": 1743888
+    },
+    {
+      "type": "2br",
+      "sizeSqft": [
+        1404,
+        1440
+      ],
+      "startingPriceAED": 3300000
+    },
+    {
+      "type": "3br",
+      "sizeSqft": [
+        1877,
+        1878
+      ],
+      "startingPriceAED": 4400000
+    }
+  ],
+  "sizeRangeSqft": [
+    832,
+    1878
+  ],
+  "paymentPlan": {
+    "downPct": 10,
+    "constructionPct": 70,
+    "onHandoverPct": 20,
+    "postHandoverPct": 0,
+    "postHandoverMonths": 0,
+    "notes": "10% on booking, 70% during construction, 20% on handover."
+  },
+  "highlights": [
+    "From AED 1.74 million, subject to availability",
+    "80/20 payment plan — 10% on booking",
+    "Expected handover Q2 2029"
+  ],
+  "description": "Greencrest is an Emaar apartment building in Dubai Hills Estate facing the golf course, with 1, 2 and 3-bedroom homes from about 832 to 1,878 sq ft. It launched in November 2025 from AED 1.57 million; Emaar currently lists remaining units from AED 1,743,888. Launch-stage pricing was about AED 3.3 million for 2-bedrooms and AED 4.4 million for 3-bedrooms.\n\nThe building is designed around wellness and calm, with golf course views from many units and Dubai Hills Mall about five minutes away.\n\nThe payment plan is 10% on booking, 70% during construction and 20% on handover. The developer's expected completion is Q2 2029. The 4% Dubai Land Department fee is payable separately, usually at booking.\n\nDubai Hills Estate: Dubai Hills Estate is a master community by Emaar and Meraas between Al Khail Road and Umm Suqeim Street, built around an 18-hole championship golf course and a central park. It mixes apartments, townhouses and villas, with Dubai Hills Mall, schools and King's College Hospital inside the community.\n\nPrices are starting-from, subject to availability, and based on information published by the developer and major portals on 2026-11-07. Ask an advisor for the current price list before you decide.",
+  "amenities": [
+    "Swimming pool",
+    "Indoor pool",
+    "Fitness centre",
+    "Landscaped gardens",
+    "Children's play area",
+    "Jogging and cycling tracks",
+    "Dedicated parking",
+    "24-hour security"
+  ],
+  "location": {
+    "lat": 25.114,
+    "lng": 55.249
+  },
+  "nearby": [
+    {
+      "place": "Dubai Hills Mall",
+      "driveMins": 5
+    },
+    {
+      "place": "Mall of the Emirates",
+      "driveMins": 15
+    },
+    {
+      "place": "Downtown Dubai",
+      "driveMins": 18
+    },
+    {
+      "place": "DXB Airport",
+      "driveMins": 22
+    }
+  ],
+  "media": {
+    "hero": "/images/projects/greencrest-1.svg",
+    "gallery": [
+      "/images/projects/greencrest-1.svg",
+      "/images/projects/greencrest-2.svg",
+      "/images/projects/greencrest-3.svg"
+    ],
+    "floorPlans": [],
+    "brochurePdf": "",
+    "videoUrl": "",
+    "virtualTourUrl": ""
+  },
+  "tags": [],
+  "faqs": [
+    {
+      "q": "What is the starting price of Greencrest?",
+      "a": "Greencrest is listed from AED 1.74 million, subject to availability. Off-plan prices change often; ask for the current price list."
+    },
+    {
+      "q": "When is the handover of Greencrest?",
+      "a": "The developer's expected completion is Q2 2029. Completion dates can move; the SPA sets out the developer's obligations if handover is delayed."
+    },
+    {
+      "q": "What is the payment plan for Greencrest?",
+      "a": "10% on booking, 70% during construction and 20% on handover. The 4% DLD fee is payable separately, usually at booking."
+    }
+  ],
+  "marketingAuthorised": false,
+  "lastUpdated": "2026-11-07",
+  "reraProjectNo": "",
+  "internalNotes": "SOURCES: emaar.com/en/properties/greencrest-at-dubai-hills-estate (current from AED 1,743,888, 26 units, sizes); propertyfinder.ae .../greencrest (launch 22 Nov 2025, Q2 2029, 10/70/20, unit prices). Map pin is approximate (community level). Set marketingAuthorised=true only once developer authorisation is in place. Replace placeholder images with developer-approved renders."
+}

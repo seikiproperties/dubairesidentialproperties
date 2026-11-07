@@ -1,0 +1,106 @@
+{
+  "name": "Ovelle",
+  "slug": "ovelle",
+  "developer": "emaar-properties",
+  "area": "the-valley",
+  "subCommunity": "",
+  "status": "now-selling",
+  "launchDate": "2026-05-01",
+  "expectedCompletion": {
+    "quarter": 4,
+    "year": 2029
+  },
+  "startingPriceAED": 8891888,
+  "priceRangeAED": [
+    8891888,
+    8891888
+  ],
+  "unitTypes": [
+    "4br",
+    "5br"
+  ],
+  "units": [],
+  "sizeRangeSqft": [
+    5670,
+    7970
+  ],
+  "paymentPlan": {
+    "downPct": 10,
+    "constructionPct": 70,
+    "onHandoverPct": 20,
+    "postHandoverPct": 0,
+    "postHandoverMonths": 0,
+    "notes": "10% on booking, 70% during construction, 20% on handover."
+  },
+  "highlights": [
+    "From AED 8.89 million, subject to availability",
+    "80/20 payment plan — 10% on booking",
+    "Expected handover Q4 2029"
+  ],
+  "description": "Ovelle is Emaar's collection of 4 and 5-bedroom luxury villas in The Valley, on Dubai–Al Ain Road. Villas range from about 5,670 to 7,970 sq ft. Emaar launched Ovelle from about AED 7.09 million; the remaining villas are currently listed from AED 8,891,888, with only a handful left.\n\nIt is the most premium release in The Valley so far, with larger plots and homes than the community's townhouse phases.\n\nThe payment plan is 10% on booking, 70% during construction and 20% on handover. The developer's expected completion is Q4 2029. The 4% Dubai Land Department fee is payable separately, usually at booking.\n\nThe Valley: The Valley is Emaar's townhouse and villa community on Dubai–Al Ain Road (E66), near the Dubai Rugby Sevens stadium and Dubai Outlet Mall. It is being delivered in phases: early neighbourhoods such as Eden are established, while Phase 2 covers roughly 200 hectares with more than 4,500 homes planned.\n\nPrices are starting-from, subject to availability, and based on information published by the developer and major portals on 2026-11-07. Ask an advisor for the current price list before you decide.",
+  "amenities": [
+    "Landscaped pool deck",
+    "Fitness centre",
+    "Indoor multipurpose room",
+    "Kids' playground",
+    "Pet park",
+    "Village market plaza",
+    "Sports courts",
+    "Walking and cycling trails"
+  ],
+  "location": {
+    "lat": 24.996,
+    "lng": 55.474
+  },
+  "nearby": [
+    {
+      "place": "The Sevens Stadium",
+      "driveMins": 5
+    },
+    {
+      "place": "Dubai Outlet Mall",
+      "driveMins": 8
+    },
+    {
+      "place": "Downtown Dubai",
+      "driveMins": 20
+    },
+    {
+      "place": "DXB Airport",
+      "driveMins": 25
+    }
+  ],
+  "media": {
+    "hero": "/images/projects/ovelle-1.svg",
+    "gallery": [
+      "/images/projects/ovelle-1.svg",
+      "/images/projects/ovelle-2.svg",
+      "/images/projects/ovelle-3.svg"
+    ],
+    "floorPlans": [],
+    "brochurePdf": "",
+    "videoUrl": "",
+    "virtualTourUrl": ""
+  },
+  "tags": [
+    "featured"
+  ],
+  "faqs": [
+    {
+      "q": "What is the starting price of Ovelle?",
+      "a": "Ovelle is listed from AED 8.89 million, subject to availability. Off-plan prices change often; ask for the current price list."
+    },
+    {
+      "q": "When is the handover of Ovelle?",
+      "a": "The developer's expected completion is Q4 2029. Completion dates can move; the SPA sets out the developer's obligations if handover is delayed."
+    },
+    {
+      "q": "What is the payment plan for Ovelle?",
+      "a": "10% on booking, 70% during construction and 20% on handover. The 4% DLD fee is payable separately, usually at booking."
+    }
+  ],
+  "marketingAuthorised": false,
+  "lastUpdated": "2026-11-07",
+  "reraProjectNo": "",
+  "internalNotes": "SOURCES: emaar.com/en/properties/ovelle-at-the-valley (sizes, current price, 5 units left); propertyfinder.ae .../ovelle (10/70/20, Dec 2029). launchDate approximate.. Map pin is approximate (community level). Set marketingAuthorised=true only once developer authorisation is in place. Replace placeholder images with developer-approved renders."
+}

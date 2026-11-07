@@ -1,0 +1,108 @@
+{
+  "name": "Creek Haven",
+  "slug": "creek-haven",
+  "developer": "emaar-properties",
+  "area": "dubai-creek-harbour",
+  "subCommunity": "",
+  "status": "now-selling",
+  "launchDate": "2026-03-01",
+  "expectedCompletion": {
+    "quarter": 1,
+    "year": 2030
+  },
+  "startingPriceAED": 2722888,
+  "priceRangeAED": [
+    2722888,
+    2722888
+  ],
+  "unitTypes": [
+    "1br",
+    "2br",
+    "3br"
+  ],
+  "units": [],
+  "sizeRangeSqft": [
+    728,
+    1871
+  ],
+  "paymentPlan": {
+    "downPct": 10,
+    "constructionPct": 70,
+    "onHandoverPct": 20,
+    "postHandoverPct": 0,
+    "postHandoverMonths": 0,
+    "notes": "10% on booking, 70% during construction, 20% on handover."
+  },
+  "highlights": [
+    "From AED 2.72 million, subject to availability",
+    "80/20 payment plan — 10% on booking",
+    "Expected handover Q1 2030"
+  ],
+  "description": "Creek Haven is an Emaar apartment release in Dubai Creek Harbour with 1, 2 and 3-bedroom homes facing the creek and a community park, with Burj Khalifa and Downtown skyline views. It launched in March 2026 from about AED 1.86 million; Emaar currently lists remaining units from AED 2,722,888.\n\nThe building sits close to the waterfront promenade, Creek Marina and the Ras Al Khor Wildlife Sanctuary, and is one of the closest new launches to DXB.\n\nThe payment plan is 10% on booking, 70% during construction and 20% on handover. The developer's expected completion is Q1 2030. The 4% Dubai Land Department fee is payable separately, usually at booking.\n\nDubai Creek Harbour: Dubai Creek Harbour is Emaar's waterfront master community on Dubai Creek, beside the Ras Al Khor Wildlife Sanctuary, with views across to the Downtown skyline. It is being delivered in phases, so there is a steady pipeline of tower launches.\n\nPrices are starting-from, subject to availability, and based on information published by the developer and major portals on 2026-11-07. Ask an advisor for the current price list before you decide.",
+  "amenities": [
+    "Infinity pool",
+    "Kids' pool",
+    "Gym and outdoor fitness",
+    "BBQ and picnic areas",
+    "Playground",
+    "Community park",
+    "Sports park",
+    "Neighbourhood plaza",
+    "Promenade retail"
+  ],
+  "location": {
+    "lat": 25.199,
+    "lng": 55.35
+  },
+  "nearby": [
+    {
+      "place": "Dubai Festival City",
+      "driveMins": 10
+    },
+    {
+      "place": "DXB Airport",
+      "driveMins": 12
+    },
+    {
+      "place": "Downtown Dubai",
+      "driveMins": 15
+    },
+    {
+      "place": "Dubai Marina",
+      "driveMins": 30
+    }
+  ],
+  "media": {
+    "hero": "/images/projects/creek-haven-1.svg",
+    "gallery": [
+      "/images/projects/creek-haven-1.svg",
+      "/images/projects/creek-haven-2.svg",
+      "/images/projects/creek-haven-3.svg"
+    ],
+    "floorPlans": [],
+    "brochurePdf": "",
+    "videoUrl": "",
+    "virtualTourUrl": ""
+  },
+  "tags": [
+    "waterfront"
+  ],
+  "faqs": [
+    {
+      "q": "What is the starting price of Creek Haven?",
+      "a": "Creek Haven is listed from AED 2.72 million, subject to availability. Off-plan prices change often; ask for the current price list."
+    },
+    {
+      "q": "When is the handover of Creek Haven?",
+      "a": "The developer's expected completion is Q1 2030. Completion dates can move; the SPA sets out the developer's obligations if handover is delayed."
+    },
+    {
+      "q": "What is the payment plan for Creek Haven?",
+      "a": "10% on booking, 70% during construction and 20% on handover. The 4% DLD fee is payable separately, usually at booking."
+    }
+  ],
+  "marketingAuthorised": false,
+  "lastUpdated": "2026-11-07",
+  "reraProjectNo": "",
+  "internalNotes": "SOURCES: emaar.com/en/properties/creek-haven-at-dubai-creek-harbour (current from AED 2,722,888, sizes 1,193–1,871); propertyfinder.ae .../creek-haven (launch Mar 2026, Mar 2030, 10/70/20, min 728 sq ft).. Map pin is approximate (community level). Set marketingAuthorised=true only once developer authorisation is in place. Replace placeholder images with developer-approved renders."
+}

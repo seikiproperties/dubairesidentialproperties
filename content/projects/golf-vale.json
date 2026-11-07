@@ -1,0 +1,110 @@
+{
+  "name": "Golf Vale",
+  "slug": "golf-vale",
+  "developer": "emaar-properties",
+  "area": "emaar-south",
+  "subCommunity": "",
+  "status": "now-selling",
+  "launchDate": "2026-10-01",
+  "expectedCompletion": {
+    "quarter": 1,
+    "year": 2030
+  },
+  "startingPriceAED": 1987888,
+  "priceRangeAED": [
+    1987888,
+    5100000
+  ],
+  "unitTypes": [
+    "1br",
+    "2br",
+    "3br",
+    "townhouse"
+  ],
+  "units": [],
+  "sizeRangeSqft": [
+    990,
+    2816
+  ],
+  "paymentPlan": {
+    "downPct": 10,
+    "constructionPct": 70,
+    "onHandoverPct": 20,
+    "postHandoverPct": 0,
+    "postHandoverMonths": 0,
+    "notes": "10% on booking, 70% during construction, 20% on handover. Per-type prices: request the current price list."
+  },
+  "highlights": [
+    "From AED 1.99 million, subject to availability",
+    "80/20 payment plan — 10% on booking",
+    "Expected handover Q1 2030"
+  ],
+  "description": "Golf Vale is a new Emaar release in Emaar South, offering 1 to 3-bedroom apartments and 3-bedroom townhouses overlooking the Emaar South golf course. Homes range from about 990 to 2,816 sq ft. Emaar currently lists Golf Vale from AED 1,987,888, with about 10 units available.\n\nIt is one of the more affordable ways into a golf-view Emaar home, close to Al Maktoum International Airport and Expo City Dubai.\n\nThe payment plan is 10% on booking, 70% during construction and 20% on handover. The developer's expected completion is Q1 2030. The 4% Dubai Land Department fee is payable separately, usually at booking.\n\nEmaar South: Emaar South is a golf-course community in Dubai South, next to Al Maktoum International Airport (DWC) and close to Expo City Dubai. It offers apartments and townhouses at some of the lowest entry prices in Emaar's portfolio.\n\nPrices are starting-from, subject to availability, and based on information published by the developer and major portals on 2026-11-07. Ask an advisor for the current price list before you decide.",
+  "amenities": [
+    "Adult pool",
+    "Kids' pool",
+    "Splash pad",
+    "Padel court",
+    "Event lawn",
+    "BBQ area",
+    "Indoor and outdoor gym",
+    "Indoor and outdoor yoga area",
+    "Kids' play area",
+    "Ping pong table"
+  ],
+  "location": {
+    "lat": 24.876,
+    "lng": 55.157
+  },
+  "nearby": [
+    {
+      "place": "Al Maktoum Airport (DWC)",
+      "driveMins": 10
+    },
+    {
+      "place": "Expo City Dubai",
+      "driveMins": 10
+    },
+    {
+      "place": "Jebel Ali Free Zone",
+      "driveMins": 15
+    },
+    {
+      "place": "Dubai Marina",
+      "driveMins": 30
+    }
+  ],
+  "media": {
+    "hero": "/images/projects/golf-vale-1.svg",
+    "gallery": [
+      "/images/projects/golf-vale-1.svg",
+      "/images/projects/golf-vale-2.svg",
+      "/images/projects/golf-vale-3.svg"
+    ],
+    "floorPlans": [],
+    "brochurePdf": "",
+    "videoUrl": "",
+    "virtualTourUrl": ""
+  },
+  "tags": [
+    "new"
+  ],
+  "faqs": [
+    {
+      "q": "What is the starting price of Golf Vale?",
+      "a": "Golf Vale is listed from AED 1.99 million, subject to availability. Off-plan prices change often; ask for the current price list."
+    },
+    {
+      "q": "When is the handover of Golf Vale?",
+      "a": "The developer's expected completion is Q1 2030. Completion dates can move; the SPA sets out the developer's obligations if handover is delayed."
+    },
+    {
+      "q": "What is the payment plan for Golf Vale?",
+      "a": "10% on booking, 70% during construction and 20% on handover. The 4% DLD fee is payable separately, usually at booking."
+    }
+  ],
+  "marketingAuthorised": false,
+  "lastUpdated": "2026-11-07",
+  "reraProjectNo": "",
+  "internalNotes": "SOURCES: emaar.com/en/properties/golf-vale-at-emaar-south (from AED 1,987,888, sizes, amenities); propertyfinder.ae .../golf-vale (Mar 2030, 10/70/20). launchDate approximate.. Map pin is approximate (community level). Set marketingAuthorised=true only once developer authorisation is in place. Replace placeholder images with developer-approved renders."
+}

@@ -1,0 +1,123 @@
+{
+  "name": "Elva",
+  "slug": "elva",
+  "developer": "emaar-properties",
+  "area": "the-valley",
+  "subCommunity": "",
+  "status": "sold-out",
+  "launchDate": "2025-02-28",
+  "expectedCompletion": {
+    "quarter": 4,
+    "year": 2028
+  },
+  "startingPriceAED": 2900000,
+  "priceRangeAED": [
+    2900000,
+    3300000
+  ],
+  "unitTypes": [
+    "3br",
+    "4br"
+  ],
+  "units": [
+    {
+      "type": "3br",
+      "sizeSqft": [
+        2415,
+        2418
+      ],
+      "startingPriceAED": 2900000
+    },
+    {
+      "type": "4br",
+      "sizeSqft": [
+        2704,
+        2710
+      ],
+      "startingPriceAED": 3300000
+    }
+  ],
+  "sizeRangeSqft": [
+    2415,
+    2710
+  ],
+  "paymentPlan": {
+    "downPct": 10,
+    "constructionPct": 70,
+    "onHandoverPct": 20,
+    "postHandoverPct": 0,
+    "postHandoverMonths": 0,
+    "notes": "Sold out with the developer."
+  },
+  "highlights": [
+    "From AED 2.9 million at launch, subject to availability",
+    "80/20 payment plan — 10% on booking",
+    "Expected handover Q4 2028"
+  ],
+  "description": "Elva is a collection of 3 and 4-bedroom townhouses in The Valley, launched by Emaar in February 2025. Townhouses range from about 2,415 to 2,710 sq ft, with launch prices from AED 2.9 million for a 3-bedroom and AED 3.3 million for a 4-bedroom. The release has sold out with the developer.\n\nElva shows the typical Valley product: family townhouses around shared pools, trails and play areas at a lower price point than Emaar's central villa communities.\n\nThe payment plan is 10% on booking, 70% during construction and 20% on handover. The developer's expected completion is Q4 2028. The 4% Dubai Land Department fee is payable separately, usually at booking.\n\nThe Valley: The Valley is Emaar's townhouse and villa community on Dubai–Al Ain Road (E66), near the Dubai Rugby Sevens stadium and Dubai Outlet Mall. It is being delivered in phases: early neighbourhoods such as Eden are established, while Phase 2 covers roughly 200 hectares with more than 4,500 homes planned.\n\nPrices are starting-from, subject to availability, and based on information published by the developer and major portals on 2026-11-07. Ask an advisor for the current price list before you decide.",
+  "amenities": [
+    "Infinity pool",
+    "Jacuzzi",
+    "Yoga and meditation area",
+    "Walking and jogging loop",
+    "BBQ area",
+    "Picnic lawn",
+    "Central water feature",
+    "Community gardening space",
+    "Skate park",
+    "Sports courts"
+  ],
+  "location": {
+    "lat": 25,
+    "lng": 55.467
+  },
+  "nearby": [
+    {
+      "place": "The Sevens Stadium",
+      "driveMins": 5
+    },
+    {
+      "place": "Dubai Outlet Mall",
+      "driveMins": 8
+    },
+    {
+      "place": "Downtown Dubai",
+      "driveMins": 20
+    },
+    {
+      "place": "DXB Airport",
+      "driveMins": 25
+    }
+  ],
+  "media": {
+    "hero": "/images/projects/elva-1.svg",
+    "gallery": [
+      "/images/projects/elva-1.svg",
+      "/images/projects/elva-2.svg",
+      "/images/projects/elva-3.svg"
+    ],
+    "floorPlans": [],
+    "brochurePdf": "",
+    "videoUrl": "",
+    "virtualTourUrl": ""
+  },
+  "tags": [],
+  "faqs": [
+    {
+      "q": "What is the starting price of Elva?",
+      "a": "Elva launched from AED 2.9 million and is now sold out with the developer. Resale units may be available — ask an advisor."
+    },
+    {
+      "q": "When is the handover of Elva?",
+      "a": "The developer's expected completion is Q4 2028. Completion dates can move; the SPA sets out the developer's obligations if handover is delayed."
+    },
+    {
+      "q": "What is the payment plan for Elva?",
+      "a": "10% on booking, 70% during construction and 20% on handover. The 4% DLD fee is payable separately, usually at booking."
+    }
+  ],
+  "marketingAuthorised": false,
+  "lastUpdated": "2026-11-07",
+  "reraProjectNo": "",
+  "internalNotes": "SOURCES: propertyfinder.ae/en/new-projects/emaar-properties/elva-at-the-valley (sold out, prices, sizes, Oct 2028, 10/70/20). Map pin is approximate (community level). Set marketingAuthorised=true only once developer authorisation is in place. Replace placeholder images with developer-approved renders."
+}

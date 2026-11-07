@@ -1,0 +1,130 @@
+{
+  "name": "Salva",
+  "slug": "salva",
+  "developer": "emaar-properties",
+  "area": "the-heights-country-club",
+  "subCommunity": "",
+  "status": "now-selling",
+  "launchDate": "2026-05-18",
+  "expectedCompletion": {
+    "quarter": 3,
+    "year": 2030
+  },
+  "startingPriceAED": 6762888,
+  "priceRangeAED": [
+    6762888,
+    11000000
+  ],
+  "unitTypes": [
+    "3br",
+    "4br",
+    "5br"
+  ],
+  "units": [
+    {
+      "type": "3br",
+      "sizeSqft": [
+        3340,
+        3463
+      ],
+      "startingPriceAED": 6762888
+    },
+    {
+      "type": "4br",
+      "sizeSqft": [
+        4302,
+        4312
+      ],
+      "startingPriceAED": 8200000
+    },
+    {
+      "type": "5br",
+      "sizeSqft": [
+        5884,
+        5884
+      ],
+      "startingPriceAED": 11000000
+    }
+  ],
+  "sizeRangeSqft": [
+    3340,
+    5884
+  ],
+  "paymentPlan": {
+    "downPct": 10,
+    "constructionPct": 75,
+    "onHandoverPct": 15,
+    "postHandoverPct": 0,
+    "postHandoverMonths": 0,
+    "notes": "10% on booking, 75% during construction, 15% on handover."
+  },
+  "highlights": [
+    "From AED 6.76 million, subject to availability",
+    "85/15 payment plan — 10% on booking",
+    "Expected handover Q3 2030"
+  ],
+  "description": "Salva is a collection of Mediterranean-inspired 3, 4 and 5-bedroom villas at The Heights Country Club & Wellness, Emaar's wellness-themed community on Emirates Road. Villas range from about 3,340 to 5,884 sq ft, with prices from AED 6,762,888.\n\nThe villas are set around nature trails, outdoor gyms, a wellness lake and meditation gardens, about 10 minutes from Expo City Dubai and Al Maktoum International Airport.\n\nThe payment plan is 10% on booking, 75% during construction and 15% on handover. The developer's expected completion is Q3 2030. The 4% Dubai Land Department fee is payable separately, usually at booking.\n\nThe Heights Country Club & Wellness: The Heights Country Club & Wellness is a wellness-themed villa community by Emaar at the junction of Emirates Road (E611) and Expo Road (E77), south of The Oasis. Emaar puts it about 10 minutes from Expo City Dubai and Al Maktoum International Airport, 20 minutes from Dubai Hills Estate and 30 minutes from Downtown Dubai.\n\nPrices are starting-from, subject to availability, and based on information published by the developer and major portals on 2026-11-07. Ask an advisor for the current price list before you decide.",
+  "amenities": [
+    "Wellness centre",
+    "Meditation garden",
+    "Wellness lake and promenade",
+    "Fitness area",
+    "Yoga lake",
+    "Social terrace",
+    "Nature trails",
+    "Cycling paths"
+  ],
+  "location": {
+    "lat": 24.926,
+    "lng": 55.254
+  },
+  "nearby": [
+    {
+      "place": "Expo City Dubai",
+      "driveMins": 10
+    },
+    {
+      "place": "Al Maktoum Airport (DWC)",
+      "driveMins": 10
+    },
+    {
+      "place": "Dubai Hills Estate",
+      "driveMins": 20
+    },
+    {
+      "place": "Downtown Dubai",
+      "driveMins": 30
+    }
+  ],
+  "media": {
+    "hero": "/images/projects/salva-1.svg",
+    "gallery": [
+      "/images/projects/salva-1.svg",
+      "/images/projects/salva-2.svg",
+      "/images/projects/salva-3.svg"
+    ],
+    "floorPlans": [],
+    "brochurePdf": "",
+    "videoUrl": "",
+    "virtualTourUrl": ""
+  },
+  "tags": [],
+  "faqs": [
+    {
+      "q": "What is the starting price of Salva?",
+      "a": "Salva is listed from AED 6.76 million, subject to availability. Off-plan prices change often; ask for the current price list."
+    },
+    {
+      "q": "When is the handover of Salva?",
+      "a": "The developer's expected completion is Q3 2030. Completion dates can move; the SPA sets out the developer's obligations if handover is delayed."
+    },
+    {
+      "q": "What is the payment plan for Salva?",
+      "a": "10% on booking, 75% during construction and 15% on handover. The 4% DLD fee is payable separately, usually at booking."
+    }
+  ],
+  "marketingAuthorised": false,
+  "lastUpdated": "2026-11-07",
+  "reraProjectNo": "",
+  "internalNotes": "SOURCES: emaar.com/en/properties/salva-at-the-heights-country-club-and-wellness (from AED 6,762,888, 3–5BR); propertyfinder.ae .../salva-by-emaar (booking 18 May 2026, Jul 2030, 10/75/15, per-type prices). Map pin is approximate (community level). Set marketingAuthorised=true only once developer authorisation is in place. Replace placeholder images with developer-approved renders."
+}

@@ -1,0 +1,28 @@
+{
+  "slug": "grand-polo-club-and-resort",
+  "name": "Grand Polo Club & Resort",
+  "location": {
+    "lat": 24.96,
+    "lng": 55.18
+  },
+  "snapshot": "Grand Polo Club & Resort is Emaar's equestrian-themed villa community in Dubai Investments Park 2, launched in 2025. It is built around polo fields and a clubhouse, with releases of 3–5 bedroom villas and townhouses. Emaar puts it about 5 minutes from Al Maktoum International Airport, 20 minutes from Dubai Hills Estate, 28 minutes from Dubai Marina and 35 minutes from Downtown Dubai. Prices start around AED 3.5M for the smaller collections and rise to AED 9M and above for estate villas.",
+  "whoItSuits": [
+    "Villa buyers wanting a low-density, equestrian-led community",
+    "Families working around Jebel Ali, DIP or Dubai South",
+    "Buyers looking at Emaar villas outside the central communities"
+  ],
+  "connectivity": [
+    "Emirates Road and Sheikh Mohammed Bin Zayed Road",
+    "About 5 minutes to Al Maktoum International Airport",
+    "About 20 minutes to Dubai Hills Estate",
+    "About 35 minutes to Downtown Dubai"
+  ],
+  "landmarks": [
+    "Grand Polo clubhouse and polo fields",
+    "Dubai Investments Park",
+    "Al Maktoum International Airport",
+    "Expo City Dubai"
+  ],
+  "hero": "/images/areas/grand-polo-club-and-resort.svg",
+  "relatedInsights": []
+}
