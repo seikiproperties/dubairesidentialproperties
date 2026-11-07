@@ -1,0 +1,138 @@
+{
+  "name": "The Parkside Collection",
+  "slug": "the-parkside-collection",
+  "developer": "meridian-homes",
+  "area": "dubai-hills-estate",
+  "subCommunity": "",
+  "status": "launching-soon",
+  "launchDate": "2026-12-01",
+  "expectedCompletion": {
+    "quarter": 4,
+    "year": 2029
+  },
+  "startingPriceAED": 1900000,
+  "priceRangeAED": [
+    1900000,
+    4720000
+  ],
+  "unitTypes": [
+    "1br",
+    "2br",
+    "3br"
+  ],
+  "units": [
+    {
+      "type": "1br",
+      "sizeSqft": [
+        760,
+        880
+      ],
+      "startingPriceAED": 1900000
+    },
+    {
+      "type": "2br",
+      "sizeSqft": [
+        1150,
+        1350
+      ],
+      "startingPriceAED": 2850000
+    },
+    {
+      "type": "3br",
+      "sizeSqft": [
+        1650,
+        1900
+      ],
+      "startingPriceAED": 4100000
+    }
+  ],
+  "sizeRangeSqft": [
+    760,
+    1900
+  ],
+  "paymentPlan": {
+    "downPct": 10,
+    "constructionPct": 60,
+    "onHandoverPct": 30,
+    "postHandoverPct": 0,
+    "postHandoverMonths": 0,
+    "notes": "70/30. Sample plan — confirm against the developer's current price list."
+  },
+  "highlights": [
+    "10% down payment, 70/30 payment structure",
+    "Handover expected Q4 2029",
+    "Dubai Hills Estate location with Dubai Hills Mall about 5 minutes away"
+  ],
+  "description": "SAMPLE LISTING — fictional project used to demonstrate the site layout. The Parkside Collection is a residential development by Meridian Homes in Dubai Hills Estate. It offers 3 unit configurations ranging from 760 to 1900 sq ft, with prices starting from AED 1.90M, subject to availability. The payment plan is 70/30, with handover expected in Q4 2029.\n\nThe building sits within Dubai Hills Estate, giving residents access to Dubai Hills Mall, Downtown Dubai, Mall of the Emirates. Layouts are designed with practical room sizes, storage and balconies on most units. Amenities include kids' play area, co-working lounge, landscaped podium, jogging track and more.\n\nFor investors, the case rests on the area's ongoing demand and the staged payment plan, which spreads the outlay across the construction period. As with any off-plan purchase, review the escrow account details, Oqood registration and the sale and purchase agreement before committing. Replace this text with verified project information before publishing.",
+  "amenities": [
+    "Kids' play area",
+    "Co-working lounge",
+    "Landscaped podium",
+    "Jogging track",
+    "Padel court",
+    "BBQ area",
+    "Concierge",
+    "Covered parking"
+  ],
+  "location": {
+    "lat": 25.11,
+    "lng": 55.245
+  },
+  "nearby": [
+    {
+      "place": "Dubai Hills Mall",
+      "driveMins": 5
+    },
+    {
+      "place": "Downtown Dubai",
+      "driveMins": 18
+    },
+    {
+      "place": "Mall of the Emirates",
+      "driveMins": 15
+    },
+    {
+      "place": "DXB Airport",
+      "driveMins": 22
+    }
+  ],
+  "media": {
+    "hero": "/images/projects/the-parkside-collection-1.svg",
+    "gallery": [
+      "/images/projects/the-parkside-collection-1.svg",
+      "/images/projects/the-parkside-collection-2.svg",
+      "/images/projects/the-parkside-collection-3.svg"
+    ],
+    "floorPlans": [
+      "/images/projects/floorplan-1br.svg",
+      "/images/projects/floorplan-2br.svg",
+      "/images/projects/floorplan-3br.svg"
+    ],
+    "brochurePdf": "",
+    "videoUrl": "",
+    "virtualTourUrl": ""
+  },
+  "tags": [
+    "featured",
+    "golden-visa-eligible"
+  ],
+  "faqs": [
+    {
+      "q": "What is the starting price of The Parkside Collection?",
+      "a": "Prices start from AED 1,900,000, subject to availability. Prices change frequently on off-plan launches; request the latest price list for current availability."
+    },
+    {
+      "q": "When is the handover of The Parkside Collection?",
+      "a": "The developer's expected completion is Q4 2029. Off-plan completion dates can move; the SPA sets out the developer's obligations if handover is delayed."
+    },
+    {
+      "q": "What is the payment plan?",
+      "a": "10% on booking, 60% during construction, 30% on handover. DLD fee of 4% is typically payable at booking."
+    }
+  ],
+  "marketingAuthorised": true,
+  "lastUpdated": "2026-11-07",
+  "sample": true,
+  "reraProjectNo": "",
+  "internalNotes": "Sample data — replace."
+}

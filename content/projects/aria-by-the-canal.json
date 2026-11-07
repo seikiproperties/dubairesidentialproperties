@@ -1,0 +1,138 @@
+{
+  "name": "Aria by the Canal",
+  "slug": "aria-by-the-canal",
+  "developer": "sandstone-living",
+  "area": "business-bay",
+  "subCommunity": "",
+  "status": "launching-soon",
+  "launchDate": "2026-12-10",
+  "expectedCompletion": {
+    "quarter": 1,
+    "year": 2030
+  },
+  "startingPriceAED": 1950000,
+  "priceRangeAED": [
+    1950000,
+    5560000
+  ],
+  "unitTypes": [
+    "1br",
+    "2br",
+    "3br"
+  ],
+  "units": [
+    {
+      "type": "1br",
+      "sizeSqft": [
+        820,
+        950
+      ],
+      "startingPriceAED": 1950000
+    },
+    {
+      "type": "2br",
+      "sizeSqft": [
+        1300,
+        1500
+      ],
+      "startingPriceAED": 3100000
+    },
+    {
+      "type": "3br",
+      "sizeSqft": [
+        1900,
+        2200
+      ],
+      "startingPriceAED": 4800000
+    }
+  ],
+  "sizeRangeSqft": [
+    820,
+    2200
+  ],
+  "paymentPlan": {
+    "downPct": 20,
+    "constructionPct": 50,
+    "onHandoverPct": 30,
+    "postHandoverPct": 0,
+    "postHandoverMonths": 0,
+    "notes": "70/30. Sample plan — confirm against the developer's current price list."
+  },
+  "highlights": [
+    "20% down payment, 70/30 payment structure",
+    "Handover expected Q1 2030",
+    "Business Bay location with Dubai Mall about 7 minutes away"
+  ],
+  "description": "SAMPLE LISTING — fictional project used to demonstrate the site layout. Aria by the Canal is a residential development by Sandstone Living in Business Bay. It offers 3 unit configurations ranging from 820 to 2200 sq ft, with prices starting from AED 1.95M, subject to availability. The payment plan is 70/30, with handover expected in Q1 2030.\n\nThe building sits within Business Bay, giving residents access to Dubai Mall, DIFC, Dubai Water Canal. Layouts are designed with practical room sizes, storage and balconies on most units. Amenities include infinity pool, gym, kids' play area, co-working lounge and more.\n\nFor investors, the case rests on the area's ongoing demand and the staged payment plan, which spreads the outlay across the construction period. As with any off-plan purchase, review the escrow account details, Oqood registration and the sale and purchase agreement before committing. Replace this text with verified project information before publishing.",
+  "amenities": [
+    "Infinity pool",
+    "Gym",
+    "Kids' play area",
+    "Co-working lounge",
+    "Landscaped podium",
+    "Jogging track",
+    "Padel court",
+    "BBQ area"
+  ],
+  "location": {
+    "lat": 25.181,
+    "lng": 55.269
+  },
+  "nearby": [
+    {
+      "place": "Dubai Mall",
+      "driveMins": 7
+    },
+    {
+      "place": "DIFC",
+      "driveMins": 10
+    },
+    {
+      "place": "Dubai Water Canal",
+      "driveMins": 3
+    },
+    {
+      "place": "DXB Airport",
+      "driveMins": 15
+    }
+  ],
+  "media": {
+    "hero": "/images/projects/aria-by-the-canal-1.svg",
+    "gallery": [
+      "/images/projects/aria-by-the-canal-1.svg",
+      "/images/projects/aria-by-the-canal-2.svg",
+      "/images/projects/aria-by-the-canal-3.svg"
+    ],
+    "floorPlans": [
+      "/images/projects/floorplan-1br.svg",
+      "/images/projects/floorplan-2br.svg",
+      "/images/projects/floorplan-3br.svg"
+    ],
+    "brochurePdf": "",
+    "videoUrl": "",
+    "virtualTourUrl": ""
+  },
+  "tags": [
+    "waterfront",
+    "golden-visa-eligible"
+  ],
+  "faqs": [
+    {
+      "q": "What is the starting price of Aria by the Canal?",
+      "a": "Prices start from AED 1,950,000, subject to availability. Prices change frequently on off-plan launches; request the latest price list for current availability."
+    },
+    {
+      "q": "When is the handover of Aria by the Canal?",
+      "a": "The developer's expected completion is Q1 2030. Off-plan completion dates can move; the SPA sets out the developer's obligations if handover is delayed."
+    },
+    {
+      "q": "What is the payment plan?",
+      "a": "20% on booking, 50% during construction, 30% on handover. DLD fee of 4% is typically payable at booking."
+    }
+  ],
+  "marketingAuthorised": true,
+  "lastUpdated": "2026-11-07",
+  "sample": true,
+  "reraProjectNo": "",
+  "internalNotes": "Sample data — replace."
+}

@@ -1,0 +1,138 @@
+{
+  "name": "Canal Crest Tower",
+  "slug": "canal-crest-tower",
+  "developer": "azure-line-properties",
+  "area": "business-bay",
+  "subCommunity": "",
+  "status": "now-selling",
+  "launchDate": "2026-11-04",
+  "expectedCompletion": {
+    "quarter": 2,
+    "year": 2029
+  },
+  "startingPriceAED": 1050000,
+  "priceRangeAED": [
+    1050000,
+    2860000
+  ],
+  "unitTypes": [
+    "studio",
+    "1br",
+    "2br"
+  ],
+  "units": [
+    {
+      "type": "studio",
+      "sizeSqft": [
+        420,
+        480
+      ],
+      "startingPriceAED": 1050000
+    },
+    {
+      "type": "1br",
+      "sizeSqft": [
+        700,
+        820
+      ],
+      "startingPriceAED": 1580000
+    },
+    {
+      "type": "2br",
+      "sizeSqft": [
+        1050,
+        1250
+      ],
+      "startingPriceAED": 2400000
+    }
+  ],
+  "sizeRangeSqft": [
+    420,
+    1250
+  ],
+  "paymentPlan": {
+    "downPct": 20,
+    "constructionPct": 40,
+    "onHandoverPct": 10,
+    "postHandoverPct": 30,
+    "postHandoverMonths": 24,
+    "notes": "60/40 with 30% over 24 months post-handover. Sample plan — confirm against the developer's current price list."
+  },
+  "highlights": [
+    "20% down payment, 60/40 with 30% over 24 months post-handover payment structure",
+    "Handover expected Q2 2029",
+    "Business Bay location with Dubai Mall about 7 minutes away"
+  ],
+  "description": "SAMPLE LISTING — fictional project used to demonstrate the site layout. Canal Crest Tower is a residential development by Azure Line Properties in Business Bay. It offers 3 unit configurations ranging from 420 to 1250 sq ft, with prices starting from AED 1.05M, subject to availability. The payment plan is 60/40 with 30% over 24 months post-handover, with handover expected in Q2 2029.\n\nThe building sits within Business Bay, giving residents access to Dubai Mall, DIFC, Dubai Water Canal. Layouts are designed with practical room sizes, storage and balconies on most units. Amenities include gym, kids' play area, co-working lounge, landscaped podium and more.\n\nFor investors, the case rests on the area's ongoing demand and the staged payment plan, which spreads the outlay across the construction period. As with any off-plan purchase, review the escrow account details, Oqood registration and the sale and purchase agreement before committing. Replace this text with verified project information before publishing.",
+  "amenities": [
+    "Gym",
+    "Kids' play area",
+    "Co-working lounge",
+    "Landscaped podium",
+    "Jogging track",
+    "Padel court",
+    "BBQ area",
+    "Concierge"
+  ],
+  "location": {
+    "lat": 25.181,
+    "lng": 55.269
+  },
+  "nearby": [
+    {
+      "place": "Dubai Mall",
+      "driveMins": 7
+    },
+    {
+      "place": "DIFC",
+      "driveMins": 10
+    },
+    {
+      "place": "Dubai Water Canal",
+      "driveMins": 3
+    },
+    {
+      "place": "DXB Airport",
+      "driveMins": 15
+    }
+  ],
+  "media": {
+    "hero": "/images/projects/canal-crest-tower-1.svg",
+    "gallery": [
+      "/images/projects/canal-crest-tower-1.svg",
+      "/images/projects/canal-crest-tower-2.svg",
+      "/images/projects/canal-crest-tower-3.svg"
+    ],
+    "floorPlans": [
+      "/images/projects/floorplan-studio.svg",
+      "/images/projects/floorplan-1br.svg",
+      "/images/projects/floorplan-2br.svg"
+    ],
+    "brochurePdf": "",
+    "videoUrl": "",
+    "virtualTourUrl": ""
+  },
+  "tags": [
+    "new",
+    "fast-moving"
+  ],
+  "faqs": [
+    {
+      "q": "What is the starting price of Canal Crest Tower?",
+      "a": "Prices start from AED 1,050,000, subject to availability. Prices change frequently on off-plan launches; request the latest price list for current availability."
+    },
+    {
+      "q": "When is the handover of Canal Crest Tower?",
+      "a": "The developer's expected completion is Q2 2029. Off-plan completion dates can move; the SPA sets out the developer's obligations if handover is delayed."
+    },
+    {
+      "q": "What is the payment plan?",
+      "a": "20% on booking, 40% during construction, 10% on handover, and 30% over 24 months after handover. DLD fee of 4% is typically payable at booking."
+    }
+  ],
+  "marketingAuthorised": true,
+  "lastUpdated": "2026-11-07",
+  "sample": true,
+  "reraProjectNo": "",
+  "internalNotes": "Sample data — replace."
+}

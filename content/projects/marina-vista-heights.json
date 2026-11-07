@@ -1,0 +1,149 @@
+{
+  "name": "Marina Vista Heights",
+  "slug": "marina-vista-heights",
+  "developer": "crescent-bay-developments",
+  "area": "dubai-marina",
+  "subCommunity": "",
+  "status": "now-selling",
+  "launchDate": "2026-09-15",
+  "expectedCompletion": {
+    "quarter": 3,
+    "year": 2029
+  },
+  "startingPriceAED": 2300000,
+  "priceRangeAED": [
+    2300000,
+    10620000
+  ],
+  "unitTypes": [
+    "1br",
+    "2br",
+    "3br",
+    "4br"
+  ],
+  "units": [
+    {
+      "type": "1br",
+      "sizeSqft": [
+        780,
+        900
+      ],
+      "startingPriceAED": 2300000
+    },
+    {
+      "type": "2br",
+      "sizeSqft": [
+        1200,
+        1400
+      ],
+      "startingPriceAED": 3500000
+    },
+    {
+      "type": "3br",
+      "sizeSqft": [
+        1750,
+        2100
+      ],
+      "startingPriceAED": 5600000
+    },
+    {
+      "type": "4br",
+      "sizeSqft": [
+        2600,
+        3000
+      ],
+      "startingPriceAED": 9200000
+    }
+  ],
+  "sizeRangeSqft": [
+    780,
+    3000
+  ],
+  "paymentPlan": {
+    "downPct": 10,
+    "constructionPct": 50,
+    "onHandoverPct": 40,
+    "postHandoverPct": 0,
+    "postHandoverMonths": 0,
+    "notes": "60/40. Sample plan — confirm against the developer's current price list."
+  },
+  "highlights": [
+    "10% down payment, 60/40 payment structure",
+    "Handover expected Q3 2029",
+    "Dubai Marina location with JBR Beach about 5 minutes away"
+  ],
+  "description": "SAMPLE LISTING — fictional project used to demonstrate the site layout. Marina Vista Heights is a residential development by Crescent Bay Developments in Dubai Marina. It offers 4 unit configurations ranging from 780 to 3000 sq ft, with prices starting from AED 2.30M, subject to availability. The payment plan is 60/40, with handover expected in Q3 2029.\n\nThe building sits within Dubai Marina, giving residents access to JBR Beach, Dubai Marina Mall, Media City. Layouts are designed with practical room sizes, storage and balconies on most units. Amenities include landscaped podium, jogging track, padel court, bbq area and more.\n\nFor investors, the case rests on the area's ongoing demand and the staged payment plan, which spreads the outlay across the construction period. As with any off-plan purchase, review the escrow account details, Oqood registration and the sale and purchase agreement before committing. Replace this text with verified project information before publishing.",
+  "amenities": [
+    "Landscaped podium",
+    "Jogging track",
+    "Padel court",
+    "BBQ area",
+    "Concierge",
+    "Covered parking",
+    "Yoga deck",
+    "Cinema room"
+  ],
+  "location": {
+    "lat": 25.0885,
+    "lng": 55.1323
+  },
+  "nearby": [
+    {
+      "place": "JBR Beach",
+      "driveMins": 5
+    },
+    {
+      "place": "Dubai Marina Mall",
+      "driveMins": 5
+    },
+    {
+      "place": "Media City",
+      "driveMins": 8
+    },
+    {
+      "place": "DXB Airport",
+      "driveMins": 32
+    }
+  ],
+  "media": {
+    "hero": "/images/projects/marina-vista-heights-1.svg",
+    "gallery": [
+      "/images/projects/marina-vista-heights-1.svg",
+      "/images/projects/marina-vista-heights-2.svg",
+      "/images/projects/marina-vista-heights-3.svg"
+    ],
+    "floorPlans": [
+      "/images/projects/floorplan-1br.svg",
+      "/images/projects/floorplan-2br.svg",
+      "/images/projects/floorplan-3br.svg",
+      "/images/projects/floorplan-4br.svg"
+    ],
+    "brochurePdf": "",
+    "videoUrl": "",
+    "virtualTourUrl": ""
+  },
+  "tags": [
+    "waterfront",
+    "golden-visa-eligible",
+    "branded-residence"
+  ],
+  "faqs": [
+    {
+      "q": "What is the starting price of Marina Vista Heights?",
+      "a": "Prices start from AED 2,300,000, subject to availability. Prices change frequently on off-plan launches; request the latest price list for current availability."
+    },
+    {
+      "q": "When is the handover of Marina Vista Heights?",
+      "a": "The developer's expected completion is Q3 2029. Off-plan completion dates can move; the SPA sets out the developer's obligations if handover is delayed."
+    },
+    {
+      "q": "What is the payment plan?",
+      "a": "10% on booking, 50% during construction, 40% on handover. DLD fee of 4% is typically payable at booking."
+    }
+  ],
+  "marketingAuthorised": false,
+  "lastUpdated": "2026-11-07",
+  "sample": true,
+  "reraProjectNo": "",
+  "internalNotes": "Sample data — replace."
+}

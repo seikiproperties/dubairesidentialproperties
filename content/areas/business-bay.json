@@ -1,0 +1,28 @@
+{
+  "slug": "business-bay",
+  "name": "Business Bay",
+  "location": {
+    "lat": 25.185,
+    "lng": 55.265
+  },
+  "snapshot": "Business Bay is a mixed-use district beside Downtown Dubai, built along the Dubai Water Canal. It combines office towers with a large and growing stock of residential apartments, many with views of the Burj Khalifa or the canal. Off-plan supply is steady, with several towers launching each year, which keeps entry prices competitive relative to Downtown. Demand is driven by proximity to DIFC, Downtown and Sheikh Zayed Road. Expect a wide spread of quality between buildings, so developer track record and exact plot location matter.",
+  "whoItSuits": [
+    "Investors wanting a Downtown address at a lower entry price",
+    "Young professionals working in DIFC or Downtown",
+    "Buyers comfortable with dense, urban living"
+  ],
+  "connectivity": [
+    "Business Bay Metro station (Red Line)",
+    "Al Khail Road and Sheikh Zayed Road",
+    "Dubai Water Canal boardwalk",
+    "About 15 minutes to DXB"
+  ],
+  "landmarks": [
+    "Dubai Water Canal",
+    "Bay Avenue",
+    "Downtown Dubai",
+    "Dubai Mall (adjacent)"
+  ],
+  "hero": "/images/areas/business-bay.svg",
+  "relatedInsights": []
+}

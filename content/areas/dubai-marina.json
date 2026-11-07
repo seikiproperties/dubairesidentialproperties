@@ -1,0 +1,28 @@
+{
+  "slug": "dubai-marina",
+  "name": "Dubai Marina",
+  "location": {
+    "lat": 25.0805,
+    "lng": 55.1403
+  },
+  "snapshot": "Dubai Marina is a canal-front district of high-rise residential towers built around a 3 km man-made marina. It is one of Dubai's most established rental markets, with steady demand from professionals working in Media City, Internet City and JLT. New launches here are limited by land supply, so most off-plan stock is in redevelopment plots or towers at the edges of the community. Buyers typically pay a premium per square foot for water and sea views, walkability and access to the beach at JBR. Service charges are higher than newer suburbs, which should be factored into net yield.",
+  "whoItSuits": [
+    "Investors targeting short-let and long-let rental demand",
+    "Buyers who want an established, walkable community",
+    "Professionals working in Media City, Internet City or JLT"
+  ],
+  "connectivity": [
+    "Dubai Metro Red Line (DMCC and Sobha Realty stations)",
+    "Dubai Tram along the Marina",
+    "Direct access to Sheikh Zayed Road",
+    "About 30–35 minutes to DXB, 25–30 minutes to DWC"
+  ],
+  "landmarks": [
+    "Marina Walk",
+    "JBR Beach",
+    "Dubai Marina Mall",
+    "Bluewaters Island"
+  ],
+  "hero": "/images/areas/dubai-marina.svg",
+  "relatedInsights": []
+}

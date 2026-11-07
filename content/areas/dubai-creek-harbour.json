@@ -1,0 +1,28 @@
+{
+  "slug": "dubai-creek-harbour",
+  "name": "Dubai Creek Harbour",
+  "location": {
+    "lat": 25.199,
+    "lng": 55.346
+  },
+  "snapshot": "Dubai Creek Harbour is a waterfront master community on the Dubai Creek, next to the Ras Al Khor Wildlife Sanctuary. It is being delivered in phases, so there is a steady pipeline of tower launches with views of the creek and the Downtown skyline. Proximity to DXB and the old city makes it convenient for frequent travellers. Because large parts are still under construction, buyers are pricing in future completion of the wider community, retail and transport links.",
+  "whoItSuits": [
+    "Capital-appreciation buyers comfortable with a longer horizon",
+    "Frequent travellers who want to be close to DXB",
+    "Buyers wanting waterfront views at below-Downtown prices"
+  ],
+  "connectivity": [
+    "Ras Al Khor Road and Al Khail Road",
+    "About 10–15 minutes to DXB",
+    "About 15 minutes to Downtown Dubai",
+    "Planned metro Blue Line connection"
+  ],
+  "landmarks": [
+    "Creek Marina",
+    "Ras Al Khor Wildlife Sanctuary",
+    "Creek Beach",
+    "Dubai Festival City (nearby)"
+  ],
+  "hero": "/images/areas/dubai-creek-harbour.svg",
+  "relatedInsights": []
+}

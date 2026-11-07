@@ -1,0 +1,135 @@
+{
+  "name": "Skyline Avenue",
+  "slug": "skyline-avenue",
+  "developer": "northgate-developers",
+  "area": "dubai-south",
+  "subCommunity": "",
+  "status": "now-selling",
+  "launchDate": "2026-07-18",
+  "expectedCompletion": {
+    "quarter": 4,
+    "year": 2027
+  },
+  "startingPriceAED": 560000,
+  "priceRangeAED": [
+    560000,
+    1470000
+  ],
+  "unitTypes": [
+    "studio",
+    "1br",
+    "2br"
+  ],
+  "units": [
+    {
+      "type": "studio",
+      "sizeSqft": [
+        400,
+        450
+      ],
+      "startingPriceAED": 560000
+    },
+    {
+      "type": "1br",
+      "sizeSqft": [
+        650,
+        750
+      ],
+      "startingPriceAED": 820000
+    },
+    {
+      "type": "2br",
+      "sizeSqft": [
+        980,
+        1150
+      ],
+      "startingPriceAED": 1250000
+    }
+  ],
+  "sizeRangeSqft": [
+    400,
+    1150
+  ],
+  "paymentPlan": {
+    "downPct": 10,
+    "constructionPct": 50,
+    "onHandoverPct": 40,
+    "postHandoverPct": 0,
+    "postHandoverMonths": 0,
+    "notes": "60/40. Sample plan — confirm against the developer's current price list."
+  },
+  "highlights": [
+    "10% down payment, 60/40 payment structure",
+    "Handover expected Q4 2027",
+    "Dubai South location with Al Maktoum Airport (DWC) about 8 minutes away"
+  ],
+  "description": "SAMPLE LISTING — fictional project used to demonstrate the site layout. Skyline Avenue is a residential development by Northgate Developers in Dubai South. It offers 3 unit configurations ranging from 400 to 1150 sq ft, with prices starting from AED 0.56M, subject to availability. The payment plan is 60/40, with handover expected in Q4 2027.\n\nThe building sits within Dubai South, giving residents access to Al Maktoum Airport (DWC), Expo City Dubai, Dubai Marina. Layouts are designed with practical room sizes, storage and balconies on most units. Amenities include landscaped podium, jogging track, padel court, bbq area and more.\n\nFor investors, the case rests on the area's ongoing demand and the staged payment plan, which spreads the outlay across the construction period. As with any off-plan purchase, review the escrow account details, Oqood registration and the sale and purchase agreement before committing. Replace this text with verified project information before publishing.",
+  "amenities": [
+    "Landscaped podium",
+    "Jogging track",
+    "Padel court",
+    "BBQ area",
+    "Concierge",
+    "Covered parking",
+    "Yoga deck",
+    "Cinema room"
+  ],
+  "location": {
+    "lat": 24.888,
+    "lng": 55.168
+  },
+  "nearby": [
+    {
+      "place": "Al Maktoum Airport (DWC)",
+      "driveMins": 8
+    },
+    {
+      "place": "Expo City Dubai",
+      "driveMins": 10
+    },
+    {
+      "place": "Dubai Marina",
+      "driveMins": 30
+    },
+    {
+      "place": "Downtown Dubai",
+      "driveMins": 38
+    }
+  ],
+  "media": {
+    "hero": "/images/projects/skyline-avenue-1.svg",
+    "gallery": [
+      "/images/projects/skyline-avenue-1.svg",
+      "/images/projects/skyline-avenue-2.svg",
+      "/images/projects/skyline-avenue-3.svg"
+    ],
+    "floorPlans": [
+      "/images/projects/floorplan-studio.svg",
+      "/images/projects/floorplan-1br.svg",
+      "/images/projects/floorplan-2br.svg"
+    ],
+    "brochurePdf": "",
+    "videoUrl": "",
+    "virtualTourUrl": ""
+  },
+  "tags": [],
+  "faqs": [
+    {
+      "q": "What is the starting price of Skyline Avenue?",
+      "a": "Prices start from AED 560,000, subject to availability. Prices change frequently on off-plan launches; request the latest price list for current availability."
+    },
+    {
+      "q": "When is the handover of Skyline Avenue?",
+      "a": "The developer's expected completion is Q4 2027. Off-plan completion dates can move; the SPA sets out the developer's obligations if handover is delayed."
+    },
+    {
+      "q": "What is the payment plan?",
+      "a": "10% on booking, 50% during construction, 40% on handover. DLD fee of 4% is typically payable at booking."
+    }
+  ],
+  "marketingAuthorised": true,
+  "lastUpdated": "2026-11-07",
+  "sample": true,
+  "reraProjectNo": "",
+  "internalNotes": "Sample data — replace."
+}

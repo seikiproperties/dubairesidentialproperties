@@ -1,0 +1,128 @@
+{
+  "name": "South Point Townhouses",
+  "slug": "south-point-townhouses",
+  "developer": "palmview-estates",
+  "area": "dubai-south",
+  "subCommunity": "",
+  "status": "now-selling",
+  "launchDate": "2026-11-05",
+  "expectedCompletion": {
+    "quarter": 2,
+    "year": 2028
+  },
+  "startingPriceAED": 1850000,
+  "priceRangeAED": [
+    1850000,
+    2600000
+  ],
+  "unitTypes": [
+    "3br",
+    "townhouse"
+  ],
+  "units": [
+    {
+      "type": "3br",
+      "sizeSqft": [
+        1900,
+        2200
+      ],
+      "startingPriceAED": 1850000
+    },
+    {
+      "type": "townhouse",
+      "sizeSqft": [
+        2200,
+        2600
+      ],
+      "startingPriceAED": 2200000
+    }
+  ],
+  "sizeRangeSqft": [
+    1900,
+    2600
+  ],
+  "paymentPlan": {
+    "downPct": 10,
+    "constructionPct": 40,
+    "onHandoverPct": 0,
+    "postHandoverPct": 50,
+    "postHandoverMonths": 48,
+    "notes": "50/50 with 50% over 48 months post-handover. Sample plan — confirm against the developer's current price list."
+  },
+  "highlights": [
+    "10% down payment, 50/50 with 50% over 48 months post-handover payment structure",
+    "Handover expected Q2 2028",
+    "Dubai South location with Al Maktoum Airport (DWC) about 8 minutes away"
+  ],
+  "description": "SAMPLE LISTING — fictional project used to demonstrate the site layout. South Point Townhouses is a residential development by Palmview Estates in Dubai South. It offers 2 unit configurations ranging from 1900 to 2600 sq ft, with prices starting from AED 1.85M, subject to availability. The payment plan is 50/50 with 50% over 48 months post-handover, with handover expected in Q2 2028.\n\nThe building sits within Dubai South, giving residents access to Al Maktoum Airport (DWC), Expo City Dubai, Dubai Marina. Layouts are designed with practical room sizes, storage and balconies on most units. Amenities include jogging track, padel court, bbq area, concierge and more.\n\nFor investors, the case rests on the area's ongoing demand and the staged payment plan, which spreads the outlay across the construction period. As with any off-plan purchase, review the escrow account details, Oqood registration and the sale and purchase agreement before committing. Replace this text with verified project information before publishing.",
+  "amenities": [
+    "Jogging track",
+    "Padel court",
+    "BBQ area",
+    "Concierge",
+    "Covered parking",
+    "Yoga deck",
+    "Cinema room",
+    "Retail podium"
+  ],
+  "location": {
+    "lat": 24.888,
+    "lng": 55.168
+  },
+  "nearby": [
+    {
+      "place": "Al Maktoum Airport (DWC)",
+      "driveMins": 8
+    },
+    {
+      "place": "Expo City Dubai",
+      "driveMins": 10
+    },
+    {
+      "place": "Dubai Marina",
+      "driveMins": 30
+    },
+    {
+      "place": "Downtown Dubai",
+      "driveMins": 38
+    }
+  ],
+  "media": {
+    "hero": "/images/projects/south-point-townhouses-1.svg",
+    "gallery": [
+      "/images/projects/south-point-townhouses-1.svg",
+      "/images/projects/south-point-townhouses-2.svg",
+      "/images/projects/south-point-townhouses-3.svg"
+    ],
+    "floorPlans": [
+      "/images/projects/floorplan-3br.svg",
+      "/images/projects/floorplan-townhouse.svg"
+    ],
+    "brochurePdf": "",
+    "videoUrl": "",
+    "virtualTourUrl": ""
+  },
+  "tags": [
+    "new",
+    "golden-visa-eligible"
+  ],
+  "faqs": [
+    {
+      "q": "What is the starting price of South Point Townhouses?",
+      "a": "Prices start from AED 1,850,000, subject to availability. Prices change frequently on off-plan launches; request the latest price list for current availability."
+    },
+    {
+      "q": "When is the handover of South Point Townhouses?",
+      "a": "The developer's expected completion is Q2 2028. Off-plan completion dates can move; the SPA sets out the developer's obligations if handover is delayed."
+    },
+    {
+      "q": "What is the payment plan?",
+      "a": "10% on booking, 40% during construction, 0% on handover, and 50% over 48 months after handover. DLD fee of 4% is typically payable at booking."
+    }
+  ],
+  "marketingAuthorised": true,
+  "lastUpdated": "2026-11-07",
+  "sample": true,
+  "reraProjectNo": "",
+  "internalNotes": "Sample data — replace."
+}

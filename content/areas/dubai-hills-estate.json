@@ -1,0 +1,27 @@
+{
+  "slug": "dubai-hills-estate",
+  "name": "Dubai Hills Estate",
+  "location": {
+    "lat": 25.11,
+    "lng": 55.245
+  },
+  "snapshot": "Dubai Hills Estate is a large master-planned community between Al Khail Road and Umm Suqeim Street, built around an 18-hole golf course and a central park. It mixes apartments, townhouses and villas, with schools, hospitals and a regional mall inside the community. Off-plan launches tend to be apartment buildings around the park and mall, plus periodic villa phases. It appeals to end-users as much as investors, which supports resale liquidity. Entry prices are mid-to-upper market for Dubai.",
+  "whoItSuits": [
+    "Families who need schools and healthcare nearby",
+    "Investors seeking end-user demand and resale liquidity",
+    "Buyers wanting green space within the city"
+  ],
+  "connectivity": [
+    "Al Khail Road and Umm Suqeim Street",
+    "About 20 minutes to Downtown and DXB",
+    "No metro station inside the community yet"
+  ],
+  "landmarks": [
+    "Dubai Hills Mall",
+    "Dubai Hills Golf Club",
+    "Dubai Hills Park",
+    "King's College Hospital"
+  ],
+  "hero": "/images/areas/dubai-hills-estate.svg",
+  "relatedInsights": []
+}

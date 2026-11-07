@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1B2C45"/><stop offset="1" stop-color="#B8935A"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#g)"/><rect x="60" y="403" width="90" height="157" rx="6" fill="#fff" opacity="0.06"/><rect x="185" y="350" width="90" height="210" rx="6" fill="#fff" opacity="0.1"/><rect x="310" y="297" width="90" height="263" rx="6" fill="#fff" opacity="0.14"/><rect x="435" y="244" width="90" height="316" rx="6" fill="#fff" opacity="0.06"/><rect x="560" y="411" width="90" height="149" rx="6" fill="#fff" opacity="0.1"/><rect x="685" y="358" width="90" height="202" rx="6" fill="#fff" opacity="0.14"/><rect x="810" y="305" width="90" height="255" rx="6" fill="#fff" opacity="0.06"/><rect x="935" y="252" width="90" height="308" rx="6" fill="#fff" opacity="0.1"/><rect x="1060" y="419" width="90" height="141" rx="6" fill="#fff" opacity="0.14"/>
+<rect y="560" width="1200" height="115" fill="#0F1E33" opacity=".35"/>
+<text x="600" y="630" text-anchor="middle" font-family="Manrope,Arial,sans-serif" font-size="22" fill="#F4EFE6" opacity=".75">Canal Crest Tower · Amenities · placeholder</text>
+</svg>

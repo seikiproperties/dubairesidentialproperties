@@ -1,0 +1,28 @@
+{
+  "slug": "dubai-south",
+  "name": "Dubai South",
+  "location": {
+    "lat": 24.896,
+    "lng": 55.16
+  },
+  "snapshot": "Dubai South is a large government-backed district built around Al Maktoum International Airport (DWC) and Expo City Dubai. It offers some of the lowest entry prices for new apartments, townhouses and villas in Dubai, with long payment plans common. The growth case rests on the planned expansion of DWC and the logistics and aviation employers around it. It is a longer-horizon play: amenities are still developing and commutes to central Dubai are longer.",
+  "whoItSuits": [
+    "Long-horizon capital-appreciation investors",
+    "Buyers wanting villas or townhouses at entry-level prices",
+    "Employees in aviation, logistics or Expo City"
+  ],
+  "connectivity": [
+    "Sheikh Mohammed Bin Zayed Road and Emirates Road",
+    "Al Maktoum International Airport (DWC) on site",
+    "Expo 2020 Metro station (Red Line)",
+    "About 35–40 minutes to Downtown"
+  ],
+  "landmarks": [
+    "Al Maktoum International Airport",
+    "Expo City Dubai",
+    "Dubai Investments Park (nearby)",
+    "Dubai Parks and Resorts (nearby)"
+  ],
+  "hero": "/images/areas/dubai-south.svg",
+  "relatedInsights": []
+}

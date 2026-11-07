@@ -1,0 +1,21 @@
+{
+  "siteName": "Dubai Residential Properties",
+  "operator": "Seiki Properties",
+  "siteUrl": "https://dubairesidentialproperties.com",
+  "legalEntityName": "Seiki Properties L.L.C. (PLACEHOLDER — confirm exact legal name)",
+  "orn": "ORN-PLACEHOLDER",
+  "tradeLicenceNo": "TL-PLACEHOLDER",
+  "officeAddress": "Office PLACEHOLDER, Business Bay, Dubai, UAE",
+  "phone": "+971 50 000 0000",
+  "whatsappNumber": "971500000000",
+  "email": "hello@dubairesidentialproperties.com",
+  "officeHours": "Mon–Sat, 9:00–19:00 GST",
+  "inrPerAed": 24.1,
+  "inrRateUpdated": "2026-11-07",
+  "goldenVisaThresholdAED": 2000000,
+  "goldenVisaNote": "Threshold configurable — verify current rules with the ICP / DLD before launch.",
+  "advisors": [
+    { "name": "Advisor Name (placeholder)", "role": "Senior Off-Plan Advisor", "languages": ["English", "Hindi"] },
+    { "name": "Advisor Name (placeholder)", "role": "Investment Advisor", "languages": ["English", "Hindi", "Gujarati"] }
+  ]
+}

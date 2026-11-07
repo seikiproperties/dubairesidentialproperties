@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22344F"/><stop offset="1" stop-color="#F4EFE6"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#g)"/><rect x="60" y="366" width="90" height="194" rx="6" fill="#fff" opacity="0.06"/><rect x="185" y="313" width="90" height="247" rx="6" fill="#fff" opacity="0.1"/><rect x="310" y="260" width="90" height="300" rx="6" fill="#fff" opacity="0.14"/><rect x="435" y="427" width="90" height="133" rx="6" fill="#fff" opacity="0.06"/><rect x="560" y="374" width="90" height="186" rx="6" fill="#fff" opacity="0.1"/><rect x="685" y="321" width="90" height="239" rx="6" fill="#fff" opacity="0.14"/><rect x="810" y="268" width="90" height="292" rx="6" fill="#fff" opacity="0.06"/><rect x="935" y="435" width="90" height="125" rx="6" fill="#fff" opacity="0.1"/><rect x="1060" y="382" width="90" height="178" rx="6" fill="#fff" opacity="0.14"/>
+<rect y="560" width="1200" height="115" fill="#0F1E33" opacity=".35"/>
+<text x="600" y="630" text-anchor="middle" font-family="Manrope,Arial,sans-serif" font-size="22" fill="#F4EFE6" opacity=".75">Aria by the Canal · Interior · placeholder</text>
+</svg>
