@@ -43,6 +43,12 @@ export const getDeveloper = (slug: string) => getDevelopers().find((d) => d.slug
 export const areaName = (slug: string) => getArea(slug)?.name ?? slug;
 export const developerName = (slug: string) => getDeveloper(slug)?.name ?? slug;
 
+/** Cards use a small 720px variant ({name}-card.webp) when one exists. */
+function cardImage(hero: string): string {
+  const card = hero.replace(/-1\.webp$/, "-card.webp");
+  return card !== hero && fs.existsSync(path.join(process.cwd(), "public", card)) ? card : hero;
+}
+
 export function toSummary(p: Project): ProjectSummary {
   return {
     name: p.name,
@@ -63,7 +69,7 @@ export function toSummary(p: Project): ProjectSummary {
     planLabel: planLabel(p.paymentPlan),
     hasPostHandover: p.paymentPlan.postHandoverPct > 0,
     tags: p.tags,
-    hero: p.media.hero,
+    hero: cardImage(p.media.hero),
     location: p.location,
     sample: p.sample,
   };

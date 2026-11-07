@@ -24,6 +24,7 @@ function scene(title, sub, variant) {
 const projDir = path.join(root, "content/projects");
 for (const f of fs.readdirSync(projDir)) {
   const p = JSON.parse(fs.readFileSync(path.join(projDir, f), "utf8"));
+  if (!p.media.hero.endsWith(".svg")) continue; // real renders already in place
   [1, 2, 3].forEach((n, i) =>
     out(path.join(root, "public/images/projects", `${p.slug}-${n}.svg`), scene(p.name, ["Exterior", "Amenities", "Interior"][i], i))
   );
@@ -31,6 +32,7 @@ for (const f of fs.readdirSync(projDir)) {
 const areaDir = path.join(root, "content/areas");
 for (const f of fs.readdirSync(areaDir)) {
   const a = JSON.parse(fs.readFileSync(path.join(areaDir, f), "utf8"));
+  if (!a.hero.endsWith(".svg")) continue;
   out(path.join(root, "public/images/areas", `${a.slug}.svg`), scene(a.name, "Dubai", 0));
 }
 const rooms = { studio: 1, "1br": 2, "2br": 3, "3br": 4, "4br": 5, "5br": 6, townhouse: 5, villa: 6 };

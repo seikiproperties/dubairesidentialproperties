@@ -36,7 +36,7 @@
   },
   "highlights": [
     "From AED 1.99 million, subject to availability",
-    "80/20 payment plan — 10% on booking",
+    "80/20 payment plan \u2014 10% on booking",
     "Expected handover Q1 2030"
   ],
   "description": "Golf Vale is a new Emaar release in Emaar South, offering 1 to 3-bedroom apartments and 3-bedroom townhouses overlooking the Emaar South golf course. Homes range from about 990 to 2,816 sq ft. Emaar currently lists Golf Vale from AED 1,987,888, with about 10 units available.\n\nIt is one of the more affordable ways into a golf-view Emaar home, close to Al Maktoum International Airport and Expo City Dubai.\n\nThe payment plan is 10% on booking, 70% during construction and 20% on handover. The developer's expected completion is Q1 2030. The 4% Dubai Land Department fee is payable separately, usually at booking.\n\nEmaar South: Emaar South is a golf-course community in Dubai South, next to Al Maktoum International Airport (DWC) and close to Expo City Dubai. It offers apartments and townhouses at some of the lowest entry prices in Emaar's portfolio.\n\nPrices are starting-from, subject to availability, and based on information published by the developer and major portals on 2026-11-07. Ask an advisor for the current price list before you decide.",
@@ -75,16 +75,20 @@
     }
   ],
   "media": {
-    "hero": "/images/projects/golf-vale-1.svg",
+    "hero": "/images/projects/golf-vale-1.webp",
     "gallery": [
-      "/images/projects/golf-vale-1.svg",
-      "/images/projects/golf-vale-2.svg",
-      "/images/projects/golf-vale-3.svg"
+      "/images/projects/golf-vale-1.webp",
+      "/images/projects/golf-vale-2.webp",
+      "/images/projects/golf-vale-3.webp",
+      "/images/projects/golf-vale-4.webp",
+      "/images/projects/golf-vale-5.webp"
     ],
     "floorPlans": [],
-    "brochurePdf": "",
+    "brochurePdf": "/brochures/golf-vale-brochure.pdf",
     "videoUrl": "",
-    "virtualTourUrl": ""
+    "virtualTourUrl": "",
+    "floorPlanPdf": "/brochures/golf-vale-floor-plans.pdf",
+    "credit": "Images and brochures \u00a9 Emaar Properties, used with permission."
   },
   "tags": [
     "new"
@@ -103,8 +107,8 @@
       "a": "10% on booking, 70% during construction and 20% on handover. The 4% DLD fee is payable separately, usually at booking."
     }
   ],
-  "marketingAuthorised": false,
+  "marketingAuthorised": true,
   "lastUpdated": "2026-11-07",
   "reraProjectNo": "",
-  "internalNotes": "SOURCES: emaar.com/en/properties/golf-vale-at-emaar-south (from AED 1,987,888, sizes, amenities); propertyfinder.ae .../golf-vale (Mar 2030, 10/70/20). launchDate approximate.. Map pin is approximate (community level). Set marketingAuthorised=true only once developer authorisation is in place. Replace placeholder images with developer-approved renders."
+  "internalNotes": "SOURCES: emaar.com/en/properties/golf-vale-at-emaar-south (from AED 1,987,888, sizes, amenities); propertyfinder.ae .../golf-vale (Mar 2030, 10/70/20). launchDate approximate.. Map pin is approximate (community level). Media from https://www.emaar.com/en/properties/golf-vale-at-emaar-south (developer permission confirmed by Seiki, 2026-11-07)."
 }

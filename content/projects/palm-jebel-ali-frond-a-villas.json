@@ -1,5 +1,5 @@
 {
-  "name": "Palm Jebel Ali – Frond A Villas",
+  "name": "Palm Jebel Ali \u2013 Frond A Villas",
   "slug": "palm-jebel-ali-frond-a-villas",
   "developer": "nakheel",
   "area": "palm-jebel-ali",
@@ -42,7 +42,7 @@
   },
   "highlights": [
     "From AED 18.6 million at launch, subject to availability",
-    "80/20 payment plan — 20% on booking",
+    "80/20 payment plan \u2014 20% on booking",
     "Expected handover Q1 2028"
   ],
   "description": "Frond A was one of Nakheel's beachfront villa releases on Palm Jebel Ali, launched for sale in January 2025. Villas of about 7,882 to 8,434 sq ft started from around AED 18.6 million. The release has sold out with the developer.\n\nEach villa has direct beach access, with a crystal lagoon, landscaped boulevard and shared leisure facilities on the frond.\n\nThe payment plan is 20% on booking, 60% during construction and 20% on handover. The developer's expected completion is Q1 2028. The 4% Dubai Land Department fee is payable separately, usually at booking.\n\nPalm Jebel Ali: Palm Jebel Ali is Nakheel's second palm island, off the coast at Jebel Ali and larger than Palm Jumeirah. Nakheel relaunched it in 2023 and has released beachfront villas frond by frond, with each villa on the water.\n\nPrices are starting-from, subject to availability, and based on information published by the developer and major portals on 2026-11-07. Ask an advisor for the current price list before you decide.",
@@ -79,36 +79,40 @@
     }
   ],
   "media": {
-    "hero": "/images/projects/palm-jebel-ali-frond-a-villas-1.svg",
+    "hero": "/images/projects/palm-jebel-ali-frond-a-villas-1.webp",
     "gallery": [
-      "/images/projects/palm-jebel-ali-frond-a-villas-1.svg",
-      "/images/projects/palm-jebel-ali-frond-a-villas-2.svg",
-      "/images/projects/palm-jebel-ali-frond-a-villas-3.svg"
+      "/images/projects/palm-jebel-ali-frond-a-villas-1.webp",
+      "/images/projects/palm-jebel-ali-frond-a-villas-2.webp",
+      "/images/projects/palm-jebel-ali-frond-a-villas-3.webp",
+      "/images/projects/palm-jebel-ali-frond-a-villas-4.webp",
+      "/images/projects/palm-jebel-ali-frond-a-villas-5.webp"
     ],
     "floorPlans": [],
     "brochurePdf": "",
     "videoUrl": "",
-    "virtualTourUrl": ""
+    "virtualTourUrl": "",
+    "floorPlanPdf": "",
+    "credit": "Images and brochures \u00a9 Nakheel, used with permission."
   },
   "tags": [
     "waterfront"
   ],
   "faqs": [
     {
-      "q": "What is the starting price of Palm Jebel Ali – Frond A Villas?",
-      "a": "Palm Jebel Ali – Frond A Villas launched from AED 18.6 million and is now sold out with the developer. Resale units may be available — ask an advisor."
+      "q": "What is the starting price of Palm Jebel Ali \u2013 Frond A Villas?",
+      "a": "Palm Jebel Ali \u2013 Frond A Villas launched from AED 18.6 million and is now sold out with the developer. Resale units may be available \u2014 ask an advisor."
     },
     {
-      "q": "When is the handover of Palm Jebel Ali – Frond A Villas?",
+      "q": "When is the handover of Palm Jebel Ali \u2013 Frond A Villas?",
       "a": "The developer's expected completion is Q1 2028. Completion dates can move; the SPA sets out the developer's obligations if handover is delayed."
     },
     {
-      "q": "What is the payment plan for Palm Jebel Ali – Frond A Villas?",
+      "q": "What is the payment plan for Palm Jebel Ali \u2013 Frond A Villas?",
       "a": "20% on booking, 60% during construction and 20% on handover. The 4% DLD fee is payable separately, usually at booking."
     }
   ],
   "marketingAuthorised": false,
   "lastUpdated": "2026-11-07",
   "reraProjectNo": "",
-  "internalNotes": "SOURCES: propertyfinder.ae/en/new-projects/nakheel/palm-jebel-ali-villas (sold out, booking 14 Jan 2025, Jan 2028, 20/60/20, from 18.6M). Map pin is approximate (community level). Set marketingAuthorised=true only once developer authorisation is in place. Replace placeholder images with developer-approved renders."
+  "internalNotes": "SOURCES: propertyfinder.ae/en/new-projects/nakheel/palm-jebel-ali-villas (sold out, booking 14 Jan 2025, Jan 2028, 20/60/20, from 18.6M). Map pin is approximate (community level). Media from https://www.nakheel.com/en/developments/nakheel-collections/palmjebelali (developer permission confirmed by Seiki, 2026-11-07)."
 }

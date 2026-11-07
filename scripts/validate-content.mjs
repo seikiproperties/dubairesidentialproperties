@@ -21,6 +21,7 @@ for (const x of [...areas, ...devs, ...projects]) {
   if (`${x.slug}.json` !== path.basename(x.f)) fail(`${x.f}: file name must match slug ("${x.slug}.json")`);
 }
 const seen = new Set();
+for (const a of areas) if (a.hero?.startsWith("/") && !fs.existsSync(path.join(process.cwd(), "public", a.hero))) fail(`${a.f}: file not found: public${a.hero}`);
 for (const p of projects) {
   const e = (m) => fail(`${p.f}: ${m}`);
   if (seen.has(p.slug)) e("duplicate slug"); seen.add(p.slug);
@@ -46,7 +47,7 @@ for (const p of projects) {
   if ((p.tags || []).some((t) => !TAGS.includes(t))) e(`tags must be from ${TAGS.join(", ")}`);
   if (typeof p.marketingAuthorised !== "boolean") e("marketingAuthorised must be true or false");
   if (!p.location || typeof p.location.lat !== "number" || typeof p.location.lng !== "number") e("location needs numeric lat and lng");
-  for (const img of [p.media?.hero, ...(p.media?.gallery || []), ...(p.media?.floorPlans || []), p.media?.brochurePdf].filter(Boolean)) {
+  for (const img of [p.media?.hero, ...(p.media?.gallery || []), ...(p.media?.floorPlans || []), p.media?.brochurePdf, p.media?.floorPlanPdf].filter(Boolean)) {
     if (img.startsWith("/") && !fs.existsSync(path.join(process.cwd(), "public", img))) e(`file not found: public${img}`);
   }
 }

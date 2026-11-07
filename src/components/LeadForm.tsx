@@ -20,13 +20,14 @@ interface Props {
   projectName?: string;
   areaName?: string;
   brochureUrl?: string;
+  floorPlanUrl?: string;
   waMessage: string;
   submitLabel?: string;
   heading?: string;
   compact?: boolean;
 }
 
-export default function LeadForm({ projectSlug, projectName, brochureUrl, waMessage, submitLabel = "Get price list & floor plans", heading, compact }: Props) {
+export default function LeadForm({ projectSlug, projectName, brochureUrl, floorPlanUrl, waMessage, submitLabel = "Get price list & floor plans", heading, compact }: Props) {
   const uid = useId();
   const [country, setCountry] = useState<CountryCode>("IN");
   const [touched, setTouched] = useState(false);
@@ -80,7 +81,10 @@ export default function LeadForm({ projectSlug, projectName, brochureUrl, waMess
         <p className="text-lg font-bold text-navy">Thank you — we&rsquo;ve received your request.</p>
         <p className="text-sm text-charcoal/80">An advisor will send the price list and floor plans shortly. For a faster reply, message us on WhatsApp.</p>
         {brochureUrl && (
-          <a href={brochureUrl} download className="btn btn-navy w-full" onClick={() => track("brochure_download", { project: projectSlug })}>Download brochure</a>
+          <a href={brochureUrl} target="_blank" rel="noopener" className="btn btn-navy w-full" onClick={() => track("brochure_download", { project: projectSlug, file: "brochure" })}>Download brochure (PDF)</a>
+        )}
+        {floorPlanUrl && (
+          <a href={floorPlanUrl} target="_blank" rel="noopener" className="btn btn-outline w-full" onClick={() => track("brochure_download", { project: projectSlug, file: "floor-plans" })}>Download floor plans (PDF)</a>
         )}
         <WhatsAppButton message={waMessage} label="Continue on WhatsApp" className="btn btn-wa w-full" context="thank-you" />
       </div>

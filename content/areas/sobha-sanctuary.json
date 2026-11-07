@@ -2,17 +2,17 @@
   "slug": "sobha-sanctuary",
   "name": "Sobha Sanctuary",
   "location": {
-    "lat": 25.06,
-    "lng": 55.37
+    "lat": 24.9983,
+    "lng": 55.428
   },
-  "snapshot": "Sobha Sanctuary is a master community by Sobha Realty off Dubai–Al Ain Road, next to Sobha Elwood in Dubailand. Announced in January 2026 as a Dh50 billion project, it covers about 37.5 million sq ft and is planned for around 20,000 homes — roughly 18,000 apartments and 2,000 villas — delivered in phases over four to eight years. Sobha says about half the land is open space: a central destination park, green corridors, a 6 km leisure loop and a 9 km wellness loop. Plans include two international schools, a hospital, a community mall and a wellness centre. First handovers are expected from Q3 2029.",
+  "snapshot": "Sobha Sanctuary is a master community by Sobha Realty off Dubai\u2013Al Ain Road, next to Sobha Elwood in Dubailand. Announced in January 2026 as a Dh50 billion project, it covers about 37.5 million sq ft and is planned for around 20,000 homes \u2014 roughly 18,000 apartments and 2,000 villas \u2014 delivered in phases over four to eight years. Sobha says about half the land is open space: a central destination park, green corridors, a 6 km leisure loop and a 9 km wellness loop. Plans include two international schools, a hospital, a community mall and a wellness centre. First handovers are expected from Q3 2029.",
   "whoItSuits": [
     "Families wanting a large, green villa community with schools planned on site",
     "Long-horizon buyers comfortable with phased delivery over several years",
     "Buyers who value an in-house builder's finishing standards"
   ],
   "connectivity": [
-    "Dubai–Al Ain Road (E66)",
+    "Dubai\u2013Al Ain Road (E66)",
     "About 10 minutes to Global Village",
     "About 25 minutes to Downtown Dubai",
     "About 30 minutes to DXB"
@@ -23,6 +23,6 @@
     "IMG Worlds of Adventure",
     "Dubai Outlet Mall"
   ],
-  "hero": "/images/areas/sobha-sanctuary.svg",
+  "hero": "/images/projects/the-woods-at-sobha-sanctuary-2.webp",
   "relatedInsights": []
 }

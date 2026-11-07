@@ -10,8 +10,8 @@
 ## Verify the researched project data (13 real projects, 9 communities, 4 developers — researched 7 Nov 2026)
 - [ ] Check each project against the developer's current price list / sales team. Sources are in each file's `internalNotes` (never shown on the site)
 - [ ] Fields marked "approximate" in `internalNotes` (some launch dates, map pins at community level) — correct where you have better data
-- [ ] Set `"marketingAuthorised": true` only for projects where Seiki holds developer authorisation (all are `false` now → "Ask an advisor" CTA)
-- [ ] Replace placeholder images with developer-approved renders, floor plans and brochures
+- [ ] Keep written confirmation from each developer that Seiki may use their renders and brochures (Emaar, Sobha, DAMAC, Nakheel media added 7 Nov 2026; live projects set `marketingAuthorised: true`)
+- [ ] RERA advertising permit (Trakheesi) numbers for project pages and paid ads, if required
 - [ ] Review developer profiles (no ratings, no negatives; logos only with permission)
 
 ## Compliance (confirm with your RERA / legal contact)

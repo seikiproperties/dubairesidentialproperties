@@ -44,6 +44,8 @@ export interface Project {
     gallery: string[];
     floorPlans: string[];
     brochurePdf?: string;
+    floorPlanPdf?: string;
+    credit?: string;
     videoUrl?: string;
     virtualTourUrl?: string;
   };

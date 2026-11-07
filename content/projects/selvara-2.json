@@ -42,10 +42,10 @@
   },
   "highlights": [
     "From AED 6.2 million, subject to availability",
-    "80/20 payment plan — 10% on booking",
+    "80/20 payment plan \u2014 10% on booking",
     "Expected handover Q2 2029"
   ],
-  "description": "Selvara 2 is the second phase of Selvara at Emaar's Grand Polo Club & Resort in Dubai Investments Park 2. It offers 4-bedroom villas of about 3,638 to 3,819 sq ft, with prices from AED 6.2 million.\n\nThe community is built around polo fields and a clubhouse, about five minutes from Al Maktoum International Airport.\n\nThe payment plan is 10% on booking, 70% during construction and 20% on handover. The developer's expected completion is Q2 2029. The 4% Dubai Land Department fee is payable separately, usually at booking.\n\nGrand Polo Club & Resort: Grand Polo Club & Resort is Emaar's equestrian-themed villa community in Dubai Investments Park 2, launched in 2025. It is built around polo fields and a clubhouse, with releases of 3–5 bedroom villas and townhouses.\n\nPrices are starting-from, subject to availability, and based on information published by the developer and major portals on 2026-11-07. Ask an advisor for the current price list before you decide.",
+  "description": "Selvara 2 is the second phase of Selvara at Emaar's Grand Polo Club & Resort in Dubai Investments Park 2. It offers 4-bedroom villas of about 3,638 to 3,819 sq ft, with prices from AED 6.2 million.\n\nThe community is built around polo fields and a clubhouse, about five minutes from Al Maktoum International Airport.\n\nThe payment plan is 10% on booking, 70% during construction and 20% on handover. The developer's expected completion is Q2 2029. The 4% Dubai Land Department fee is payable separately, usually at booking.\n\nGrand Polo Club & Resort: Grand Polo Club & Resort is Emaar's equestrian-themed villa community in Dubai Investments Park 2, launched in 2025. It is built around polo fields and a clubhouse, with releases of 3\u20135 bedroom villas and townhouses.\n\nPrices are starting-from, subject to availability, and based on information published by the developer and major portals on 2026-11-07. Ask an advisor for the current price list before you decide.",
   "amenities": [
     "Polo fields",
     "Clubhouse",
@@ -79,16 +79,20 @@
     }
   ],
   "media": {
-    "hero": "/images/projects/selvara-2-1.svg",
+    "hero": "/images/projects/selvara-2-1.webp",
     "gallery": [
-      "/images/projects/selvara-2-1.svg",
-      "/images/projects/selvara-2-2.svg",
-      "/images/projects/selvara-2-3.svg"
+      "/images/projects/selvara-2-1.webp",
+      "/images/projects/selvara-2-2.webp",
+      "/images/projects/selvara-2-3.webp",
+      "/images/projects/selvara-2-4.webp",
+      "/images/projects/selvara-2-5.webp"
     ],
     "floorPlans": [],
-    "brochurePdf": "",
+    "brochurePdf": "/brochures/selvara-2-brochure.pdf",
     "videoUrl": "",
-    "virtualTourUrl": ""
+    "virtualTourUrl": "",
+    "floorPlanPdf": "/brochures/selvara-2-floor-plans.pdf",
+    "credit": "Images and brochures \u00a9 Emaar Properties, used with permission."
   },
   "tags": [],
   "faqs": [
@@ -105,8 +109,8 @@
       "a": "10% on booking, 70% during construction and 20% on handover. The 4% DLD fee is payable separately, usually at booking."
     }
   ],
-  "marketingAuthorised": false,
+  "marketingAuthorised": true,
   "lastUpdated": "2026-11-07",
   "reraProjectNo": "",
-  "internalNotes": "SOURCES: emaar.com/en/our-communities/grand-polo-club-and-resort (Selvara from AED 6,200,000); propertyfinder.ae .../selvara-phase-2-by-emaar (sizes, Apr 2029, 10/70/20). launchDate approximate.. Map pin is approximate (community level). Set marketingAuthorised=true only once developer authorisation is in place. Replace placeholder images with developer-approved renders."
+  "internalNotes": "SOURCES: emaar.com/en/our-communities/grand-polo-club-and-resort (Selvara from AED 6,200,000); propertyfinder.ae .../selvara-phase-2-by-emaar (sizes, Apr 2029, 10/70/20). launchDate approximate.. Map pin is approximate (community level). Media from https://www.emaar.com/en/properties/selvara-at-grand-polo-club-and-resort (developer permission confirmed by Seiki, 2026-11-07)."
 }

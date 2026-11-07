@@ -31,11 +31,11 @@
     "onHandoverPct": 20,
     "postHandoverPct": 0,
     "postHandoverMonths": 0,
-    "notes": "Reported as 20% on booking, 60% during construction, 20% on handover. Prices for a brand-new launch move quickly — request the live price list."
+    "notes": "Reported as 20% on booking, 60% during construction, 20% on handover. Prices for a brand-new launch move quickly \u2014 request the live price list."
   },
   "highlights": [
     "From AED 2.1 million, subject to availability",
-    "80/20 payment plan — 20% on booking",
+    "80/20 payment plan \u2014 20% on booking",
     "Expected handover Q3 2030"
   ],
   "description": "Valia is Emaar's newest launch in Dubai Creek Harbour: a 53-storey tower with about 491 homes rising from a mixed-use podium. Apartments range from about 816 to 2,561 sq ft, with prices reported from about AED 2.1 million.\n\nUpper floors face the creek and the Downtown skyline, and residents have direct access to the Creek Harbour waterfront promenade.\n\nThe payment plan is 20% on booking, 60% during construction and 20% on handover. The developer's expected completion is Q3 2030. The 4% Dubai Land Department fee is payable separately, usually at booking.\n\nDubai Creek Harbour: Dubai Creek Harbour is Emaar's waterfront master community on Dubai Creek, beside the Ras Al Khor Wildlife Sanctuary, with views across to the Downtown skyline. It is being delivered in phases, so there is a steady pipeline of tower launches.\n\nPrices are starting-from, subject to availability, and based on information published by the developer and major portals on 2026-11-07. Ask an advisor for the current price list before you decide.",
@@ -72,16 +72,20 @@
     }
   ],
   "media": {
-    "hero": "/images/projects/valia-1.svg",
+    "hero": "/images/projects/valia-1.webp",
     "gallery": [
-      "/images/projects/valia-1.svg",
-      "/images/projects/valia-2.svg",
-      "/images/projects/valia-3.svg"
+      "/images/projects/valia-1.webp",
+      "/images/projects/valia-2.webp",
+      "/images/projects/valia-3.webp",
+      "/images/projects/valia-4.webp",
+      "/images/projects/valia-5.webp"
     ],
     "floorPlans": [],
-    "brochurePdf": "",
+    "brochurePdf": "/brochures/valia-brochure.pdf",
     "videoUrl": "",
-    "virtualTourUrl": ""
+    "virtualTourUrl": "",
+    "floorPlanPdf": "/brochures/valia-floor-plans.pdf",
+    "credit": "Images and brochures \u00a9 Emaar Properties, used with permission."
   },
   "tags": [
     "new",
@@ -101,8 +105,8 @@
       "a": "20% on booking, 60% during construction and 20% on handover. The 4% DLD fee is payable separately, usually at booking."
     }
   ],
-  "marketingAuthorised": false,
+  "marketingAuthorised": true,
   "lastUpdated": "2026-11-07",
   "reraProjectNo": "",
-  "internalNotes": "SOURCES: emaar.com/en/latest-launches (Valia listed as just launched); propertyfinder.ae .../valia-tower (491 units, 53 floors, from 2.1M, Aug 2030, 20/60/20). launchDate approximate.. Map pin is approximate (community level). Set marketingAuthorised=true only once developer authorisation is in place. Replace placeholder images with developer-approved renders."
+  "internalNotes": "SOURCES: emaar.com/en/latest-launches (Valia listed as just launched); propertyfinder.ae .../valia-tower (491 units, 53 floors, from 2.1M, Aug 2030, 20/60/20). launchDate approximate.. Map pin is approximate (community level). Media from https://www.emaar.com/en/properties/valia-at-dubai-creek-harbour (developer permission confirmed by Seiki, 2026-11-07)."
 }

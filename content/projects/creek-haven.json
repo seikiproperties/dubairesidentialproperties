@@ -35,7 +35,7 @@
   },
   "highlights": [
     "From AED 2.72 million, subject to availability",
-    "80/20 payment plan — 10% on booking",
+    "80/20 payment plan \u2014 10% on booking",
     "Expected handover Q1 2030"
   ],
   "description": "Creek Haven is an Emaar apartment release in Dubai Creek Harbour with 1, 2 and 3-bedroom homes facing the creek and a community park, with Burj Khalifa and Downtown skyline views. It launched in March 2026 from about AED 1.86 million; Emaar currently lists remaining units from AED 2,722,888.\n\nThe building sits close to the waterfront promenade, Creek Marina and the Ras Al Khor Wildlife Sanctuary, and is one of the closest new launches to DXB.\n\nThe payment plan is 10% on booking, 70% during construction and 20% on handover. The developer's expected completion is Q1 2030. The 4% Dubai Land Department fee is payable separately, usually at booking.\n\nDubai Creek Harbour: Dubai Creek Harbour is Emaar's waterfront master community on Dubai Creek, beside the Ras Al Khor Wildlife Sanctuary, with views across to the Downtown skyline. It is being delivered in phases, so there is a steady pipeline of tower launches.\n\nPrices are starting-from, subject to availability, and based on information published by the developer and major portals on 2026-11-07. Ask an advisor for the current price list before you decide.",
@@ -73,16 +73,20 @@
     }
   ],
   "media": {
-    "hero": "/images/projects/creek-haven-1.svg",
+    "hero": "/images/projects/creek-haven-1.webp",
     "gallery": [
-      "/images/projects/creek-haven-1.svg",
-      "/images/projects/creek-haven-2.svg",
-      "/images/projects/creek-haven-3.svg"
+      "/images/projects/creek-haven-1.webp",
+      "/images/projects/creek-haven-2.webp",
+      "/images/projects/creek-haven-3.webp",
+      "/images/projects/creek-haven-4.webp",
+      "/images/projects/creek-haven-5.webp"
     ],
     "floorPlans": [],
-    "brochurePdf": "",
+    "brochurePdf": "/brochures/creek-haven-brochure.pdf",
     "videoUrl": "",
-    "virtualTourUrl": ""
+    "virtualTourUrl": "",
+    "floorPlanPdf": "/brochures/creek-haven-floor-plans.pdf",
+    "credit": "Images and brochures \u00a9 Emaar Properties, used with permission."
   },
   "tags": [
     "waterfront"
@@ -101,8 +105,8 @@
       "a": "10% on booking, 70% during construction and 20% on handover. The 4% DLD fee is payable separately, usually at booking."
     }
   ],
-  "marketingAuthorised": false,
+  "marketingAuthorised": true,
   "lastUpdated": "2026-11-07",
   "reraProjectNo": "",
-  "internalNotes": "SOURCES: emaar.com/en/properties/creek-haven-at-dubai-creek-harbour (current from AED 2,722,888, sizes 1,193–1,871); propertyfinder.ae .../creek-haven (launch Mar 2026, Mar 2030, 10/70/20, min 728 sq ft).. Map pin is approximate (community level). Set marketingAuthorised=true only once developer authorisation is in place. Replace placeholder images with developer-approved renders."
+  "internalNotes": "SOURCES: emaar.com/en/properties/creek-haven-at-dubai-creek-harbour (current from AED 2,722,888, sizes 1,193\u20131,871); propertyfinder.ae .../creek-haven (launch Mar 2026, Mar 2030, 10/70/20, min 728 sq ft).. Map pin is approximate (community level). Media from https://www.emaar.com/en/properties/creek-haven-at-dubai-creek-harbour (developer permission confirmed by Seiki, 2026-11-07)."
 }

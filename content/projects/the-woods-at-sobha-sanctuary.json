@@ -51,10 +51,10 @@
   },
   "highlights": [
     "From AED 999,000, subject to availability",
-    "60/40 payment plan — 20% on booking",
+    "60/40 payment plan \u2014 20% on booking",
     "Expected handover Q4 2030"
   ],
-  "description": "The Woods is the first apartment release inside Sobha Sanctuary: six towers arranged around a landscaped central garden. It offers 1-bedroom apartments from about 540 sq ft, starting from AED 999,000, and 2-bedroom apartments of about 964 sq ft from AED 1.6 million. It is the lowest-cost way into the Sobha Sanctuary master community.\n\nApartments are a core part of the masterplan — Sobha plans about 18,000 of them — because they bring the population that supports the schools, hospital and retail. Buyers get access to the wider community's parks and loops as phases complete.\n\nThe payment plan is 20% on booking, 40% during construction and 40% on handover. The developer's expected completion is Q4 2030. The 4% Dubai Land Department fee is payable separately, usually at booking.\n\nSobha Sanctuary: Sobha Sanctuary is a master community by Sobha Realty off Dubai–Al Ain Road, next to Sobha Elwood in Dubailand. Announced in January 2026 as a Dh50 billion project, it covers about 37.5 million sq ft and is planned for around 20,000 homes — roughly 18,000 apartments and 2,000 villas — delivered in phases over four to eight years.\n\nPrices are starting-from, subject to availability, and based on information published by the developer and major portals on 2026-11-07. Ask an advisor for the current price list before you decide.",
+  "description": "The Woods is the first apartment release inside Sobha Sanctuary: six towers arranged around a landscaped central garden. It offers 1-bedroom apartments from about 540 sq ft, starting from AED 999,000, and 2-bedroom apartments of about 964 sq ft from AED 1.6 million. It is the lowest-cost way into the Sobha Sanctuary master community.\n\nApartments are a core part of the masterplan \u2014 Sobha plans about 18,000 of them \u2014 because they bring the population that supports the schools, hospital and retail. Buyers get access to the wider community's parks and loops as phases complete.\n\nThe payment plan is 20% on booking, 40% during construction and 40% on handover. The developer's expected completion is Q4 2030. The 4% Dubai Land Department fee is payable separately, usually at booking.\n\nSobha Sanctuary: Sobha Sanctuary is a master community by Sobha Realty off Dubai\u2013Al Ain Road, next to Sobha Elwood in Dubailand. Announced in January 2026 as a Dh50 billion project, it covers about 37.5 million sq ft and is planned for around 20,000 homes \u2014 roughly 18,000 apartments and 2,000 villas \u2014 delivered in phases over four to eight years.\n\nPrices are starting-from, subject to availability, and based on information published by the developer and major portals on 2026-11-07. Ask an advisor for the current price list before you decide.",
   "amenities": [
     "Shared swimming pool",
     "Children's pool",
@@ -68,8 +68,8 @@
     "Pet-friendly"
   ],
   "location": {
-    "lat": 25.06,
-    "lng": 55.374
+    "lat": 25.0023,
+    "lng": 55.424
   },
   "nearby": [
     {
@@ -90,16 +90,20 @@
     }
   ],
   "media": {
-    "hero": "/images/projects/the-woods-at-sobha-sanctuary-1.svg",
+    "hero": "/images/projects/the-woods-at-sobha-sanctuary-1.webp",
     "gallery": [
-      "/images/projects/the-woods-at-sobha-sanctuary-1.svg",
-      "/images/projects/the-woods-at-sobha-sanctuary-2.svg",
-      "/images/projects/the-woods-at-sobha-sanctuary-3.svg"
+      "/images/projects/the-woods-at-sobha-sanctuary-1.webp",
+      "/images/projects/the-woods-at-sobha-sanctuary-2.webp",
+      "/images/projects/the-woods-at-sobha-sanctuary-3.webp",
+      "/images/projects/the-woods-at-sobha-sanctuary-4.webp",
+      "/images/projects/the-woods-at-sobha-sanctuary-5.webp"
     ],
     "floorPlans": [],
     "brochurePdf": "",
     "videoUrl": "",
-    "virtualTourUrl": ""
+    "virtualTourUrl": "",
+    "floorPlanPdf": "",
+    "credit": "Images and brochures \u00a9 Sobha Realty, used with permission."
   },
   "tags": [],
   "faqs": [
@@ -116,8 +120,8 @@
       "a": "20% on booking, 40% during construction and 40% on handover. The 4% DLD fee is payable separately, usually at booking."
     }
   ],
-  "marketingAuthorised": false,
+  "marketingAuthorised": true,
   "lastUpdated": "2026-11-07",
   "reraProjectNo": "",
-  "internalNotes": "SOURCES: propertyfinder.ae/en/new-projects/sobha-realty/the-woods (units, prices, Dec 2030); Instagram/broker posts (1BR from 999K, 2BR from 1.6M, 60/40). launchDate approximate — verify.. Map pin is approximate (community level). Set marketingAuthorised=true only once developer authorisation is in place. Replace placeholder images with developer-approved renders."
+  "internalNotes": "SOURCES: propertyfinder.ae/en/new-projects/sobha-realty/the-woods (units, prices, Dec 2030); Instagram/broker posts (1BR from 999K, 2BR from 1.6M, 60/40). launchDate approximate \u2014 verify.. Map pin is approximate (community level). Media from https://sobharealty.com/sobha-communities/sobha-sanctuary/apartments (developer permission confirmed by Seiki, 2026-11-07)."
 }

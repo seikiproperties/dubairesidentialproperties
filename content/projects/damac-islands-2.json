@@ -34,7 +34,7 @@
   },
   "highlights": [
     "From AED 2.8 million, subject to availability",
-    "75/25 payment plan — 20% on booking",
+    "75/25 payment plan \u2014 20% on booking",
     "Expected handover Q2 2030"
   ],
   "description": "DAMAC Islands 2 is the second phase of DAMAC's island-themed community in Dubailand, at the intersection of Al Qudra Road and Emirates Road. It offers townhouses from about 2,208 sq ft and villas from about 4,440 sq ft, with prices from AED 2.8 million. Construction began in 2025.\n\nClusters are themed on tropical island destinations and set around lagoons, beaches and water features, with a beach club and infinity pools.\n\nThe payment plan is 20% on booking, 55% during construction and 25% on handover. The developer's expected completion is Q2 2030. The 4% Dubai Land Department fee is payable separately, usually at booking.\n\nDAMAC Islands: DAMAC Islands is a tropical-island-themed townhouse and villa community by DAMAC in Dubailand, at the intersection of Al Qudra Road and Emirates Road. Clusters are named after island destinations and set around lagoons, beaches and water features.\n\nPrices are starting-from, subject to availability, and based on information published by the developer and major portals on 2026-11-07. Ask an advisor for the current price list before you decide.",
@@ -71,16 +71,20 @@
     }
   ],
   "media": {
-    "hero": "/images/projects/damac-islands-2-1.svg",
+    "hero": "/images/projects/damac-islands-2-1.webp",
     "gallery": [
-      "/images/projects/damac-islands-2-1.svg",
-      "/images/projects/damac-islands-2-2.svg",
-      "/images/projects/damac-islands-2-3.svg"
+      "/images/projects/damac-islands-2-1.webp",
+      "/images/projects/damac-islands-2-2.webp",
+      "/images/projects/damac-islands-2-3.webp",
+      "/images/projects/damac-islands-2-4.webp",
+      "/images/projects/damac-islands-2-5.webp"
     ],
     "floorPlans": [],
     "brochurePdf": "",
     "videoUrl": "",
-    "virtualTourUrl": ""
+    "virtualTourUrl": "",
+    "floorPlanPdf": "",
+    "credit": "Images and brochures \u00a9 DAMAC Properties, used with permission."
   },
   "tags": [
     "waterfront"
@@ -99,8 +103,8 @@
       "a": "20% on booking, 55% during construction and 25% on handover. The 4% DLD fee is payable separately, usually at booking."
     }
   ],
-  "marketingAuthorised": false,
+  "marketingAuthorised": true,
   "lastUpdated": "2026-11-07",
   "reraProjectNo": "",
-  "internalNotes": "SOURCES: propertyfinder.ae/en/new-projects/damac-properties/damac-islands-phase-2 (from 2.8M, sizes, Q2 2030, 20/55/25, construction started 30 Apr 2025). launchDate approximate.. Map pin is approximate (community level). Set marketingAuthorised=true only once developer authorisation is in place. Replace placeholder images with developer-approved renders."
+  "internalNotes": "SOURCES: propertyfinder.ae/en/new-projects/damac-properties/damac-islands-phase-2 (from 2.8M, sizes, Q2 2030, 20/55/25, construction started 30 Apr 2025). launchDate approximate.. Map pin is approximate (community level). Media from https://www.damacproperties.com/en/communities/damac-islands-2-community/projects/damac-islands-2/ (developer permission confirmed by Seiki, 2026-11-07)."
 }
