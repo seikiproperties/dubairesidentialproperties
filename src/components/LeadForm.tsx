@@ -61,7 +61,7 @@ export default function LeadForm({ projectSlug, projectName, brochureUrl, floorP
     };
     setState("sending");
     try {
-      const res = await fetch("/api/lead", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(payload) });
+      const res = await fetch("/api/lead/", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(payload) });
       if (!res.ok) throw new Error((await res.json().catch(() => ({}))).error || "Something went wrong.");
       setState("done");
       track("form_submit", { project: projectSlug ?? "", budget: payload.budget, timeline: payload.timeline });

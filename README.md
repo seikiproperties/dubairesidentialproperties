@@ -26,7 +26,8 @@ content/            projects, areas, developers (JSON) + site.json
 src/app/            routes (home, /off-plan-projects, /projects/[slug], /areas, /developers, legal, sitemap, robots, OG images)
 src/components/     UI (ProjectCard, ProjectExplorer filters, LeadForm, MapView, …)
 src/lib/            data loading, formatting, analytics, WhatsApp helpers
-functions/api/lead  Cloudflare Pages Function: validate → Turnstile → Apps Script
+functions/api/lead  Cloudflare Pages Function (wraps src/lib/lead-handler.ts)
+src/app/api/lead    Vercel serverless route (route.vercel.ts, wraps the same handler)
 apps-script/Code.gs Google Apps Script: append to Sheet + email alert
 scripts/            content validator, placeholder image generator
 docs/               deploy guide, publishing guide, pre-launch checklist
@@ -46,7 +47,10 @@ GA4 events: `form_submit`, `whatsapp_click`, `brochure_download`, `shortlist_add
 - `reraProjectNo` / `internalNotes` are never rendered.
 
 ## Deploy
-See **[docs/DEPLOY.md](docs/DEPLOY.md)** and **[docs/PRE-LAUNCH-CHECKLIST.md](docs/PRE-LAUNCH-CHECKLIST.md)**.
+- **Vercel:** [docs/DEPLOY-VERCEL.md](docs/DEPLOY-VERCEL.md) — normal Next.js build; form handled by `src/app/api/lead/route.vercel.ts`.
+- **Cloudflare Pages:** [docs/DEPLOY.md](docs/DEPLOY.md) — static export to `out/`; form handled by `functions/api/lead.ts`.
+- Both use the same logic in `src/lib/lead-handler.ts`. `next.config.ts` switches mode on the `VERCEL` env var (or `DEPLOY_TARGET=vercel` locally).
+- Then work through [docs/PRE-LAUNCH-CHECKLIST.md](docs/PRE-LAUNCH-CHECKLIST.md).
 
 ## Phase 2 (not built yet)
 Decap CMS at `/admin`, compare page, payment-plan & cost calculators, curated collection + bedroom/handover/budget landing pages, insights hub, Launch Alerts form (the Pages Function and Apps Script already accept `type: "alert"`, `preferredAreas`, `consent`).
