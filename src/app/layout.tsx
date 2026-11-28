@@ -16,9 +16,9 @@ export const metadata: Metadata = {
     template: "%s | Dubai Residential Properties",
   },
   description: "Every new Dubai launch, in one place. Compare off-plan projects by price, payment plan, handover date, area and developer. Get the price list on WhatsApp.",
-  openGraph: { type: "website", siteName: site.siteName, locale: "en_GB" },
+  openGraph: { type: "website", siteName: site.siteName, locale: "en_GB", images: [{ url: "/brand/og-default.png", width: 1200, height: 630, alt: "Dubai Residential" }] },
   twitter: { card: "summary_large_image" },
-  icons: { icon: "/icon.svg" },
+  icons: { icon: [{ url: "/icon.png", type: "image/png", sizes: "512x512" }], apple: "/apple-icon.png" },
 };
 
 export const viewport: Viewport = { themeColor: "#0F1E33", width: "device-width", initialScale: 1 };
@@ -41,6 +41,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             name: site.siteName,
             parentOrganization: { "@type": "Organization", name: site.operator, legalName: site.legalEntityName },
             url: site.siteUrl,
+            logo: `${site.siteUrl}/brand/logo-brown.png`,
+            image: `${site.siteUrl}/brand/og-default.png`,
             email: site.email,
             telephone: site.phone,
             address: { "@type": "PostalAddress", streetAddress: site.officeAddress, addressLocality: "Dubai", addressCountry: "AE" },
