@@ -1,9 +1,10 @@
 import Link from "next/link";
 import Image from "next/image";
-import { getAreas, getDevelopers, getProjects, launchesThisMonth, newThisWeek, site, summaries, toSummary } from "@/lib/data";
+import { getArea, getAreas, getDeveloper, getProject, getDevelopers, getProjects, launchesThisMonth, newThisWeek, site, summaries, toSummary } from "@/lib/data";
 import { BEDROOM_OPTIONS, PRICE_BANDS } from "@/lib/format";
 import Rail from "@/components/Rail";
 import HeroSearch, { type SearchItem } from "@/components/HeroSearch";
+import FeaturedHero from "@/components/FeaturedHero";
 import Faq from "@/components/Faq";
 import WhatsAppButton from "@/components/WhatsAppButton";
 import { HOME_FAQ } from "@/lib/home-faq";
@@ -15,6 +16,10 @@ export default function Home() {
   const devs = getDevelopers();
   const all = summaries();
   const live = projects.filter((p) => p.status !== "sold-out");
+  const featured =
+    (site.featuredProject && getProject(site.featuredProject)) ||
+    live.find((p) => p.tags.includes("featured")) ||
+    live[0];
   const years = [...new Set(live.map((p) => p.expectedCompletion.year))].sort();
 
   const searchItems: SearchItem[] = [
@@ -35,15 +40,23 @@ export default function Home() {
       {/* 1. Hero */}
       <section className="relative overflow-hidden bg-navy text-white">
         <div aria-hidden className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,rgba(184,147,90,0.35),transparent_55%),linear-gradient(180deg,#0F1E33,#1B2C45)]" />
-        <div className="container-x relative py-16 sm:py-24">
-          <h1 className="max-w-3xl text-4xl font-extrabold leading-tight sm:text-5xl">Every new Dubai launch, in one place.</h1>
-          <p className="mt-4 max-w-2xl text-lg text-sand/85">Prices, payment plans and handover dates — updated every week.</p>
-          <div className="mt-8 max-w-2xl"><HeroSearch items={searchItems} /></div>
-          <div className="mt-5 flex flex-wrap gap-2" aria-label="Popular areas">
-            {areas.map((a) => (
-              <Link key={a.slug} href={`/areas/${a.slug}/`} className="chip !border-white/25 !bg-white/10 !text-white hover:!bg-white/20">{a.name}</Link>
-            ))}
+        <div className="container-x relative grid gap-10 py-12 sm:py-16 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.05fr)] lg:items-stretch lg:gap-12 lg:py-20">
+          <div className="flex min-w-0 flex-col justify-center">
+            <h1 className="text-4xl font-extrabold leading-tight sm:text-5xl">Every new Dubai launch, in one place.</h1>
+            <p className="mt-4 text-lg text-sand/85">Prices, payment plans and handover dates — updated every week.</p>
+            {/* Search and area chips share one column, so the chips never run wider than the search bar. */}
+            <div className="mt-8 w-full max-w-xl">
+              <HeroSearch items={searchItems} />
+              <div className="mt-5 flex flex-wrap gap-2" aria-label="Popular areas">
+                {areas.map((a) => (
+                  <Link key={a.slug} href={`/areas/${a.slug}/`} className="chip !min-h-0 !px-3 !py-1.5 !text-[13px] !border-white/25 !bg-white/10 !text-white hover:!bg-white/20">{a.name}</Link>
+                ))}
+              </div>
+            </div>
           </div>
+          {featured && (
+            <FeaturedHero p={featured} developer={getDeveloper(featured.developer)?.name ?? ""} area={getArea(featured.area)?.name ?? ""} />
+          )}
         </div>
       </section>
 

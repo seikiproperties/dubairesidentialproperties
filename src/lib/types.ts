@@ -86,6 +86,8 @@ export interface SiteConfig {
   siteName: string;
   operator: string;
   siteUrl: string;
+  /** Slug of the project shown on the right of the homepage hero. */
+  featuredProject?: string;
   legalEntityName: string;
   orn: string;
   tradeLicenceNo: string;

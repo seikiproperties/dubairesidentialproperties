@@ -9,7 +9,8 @@ export default function Footer() {
     <footer className="mt-16 bg-navy text-sand/85">
       <div className="container-x grid gap-10 py-12 md:grid-cols-4">
         <div>
-          <Wordmark light />
+          <Wordmark light className="h-16" />
+          <p className="mt-2 text-xs font-semibold uppercase tracking-[0.14em] text-sand/60">by Seiki Properties</p>
           <p className="mt-4 text-sm leading-relaxed">Every new Dubai launch, in one place. Prices, payment plans and handover dates — updated every week.</p>
         </div>
         <FooterCol title="Projects by area" links={areas.map((a) => ({ href: `/areas/${a.slug}/`, label: `Off-plan in ${a.name}` }))} />

@@ -1,4 +1,6 @@
 import { ImageResponse } from "next/og";
+import { readFileSync } from "fs";
+import path from "path";
 import { getArea, getDeveloper, getProject, getProjects } from "@/lib/data";
 import { aedShort, handoverLabel, planLabel, STATUS_LABEL, unitTypesLabel } from "@/lib/format";
 
@@ -16,11 +18,13 @@ export default async function Image({ params }: { params: Promise<{ slug: string
   const p = getProject(slug)!;
   const dev = getDeveloper(p.developer)?.name ?? "";
   const area = getArea(p.area)?.name ?? "";
+  const logo = `data:image/png;base64,${readFileSync(path.join(process.cwd(), "public/brand/logo-white.png")).toString("base64")}`;
   return new ImageResponse(
     (
       <div style={{ width: "100%", height: "100%", display: "flex", flexDirection: "column", justifyContent: "space-between", background: "linear-gradient(135deg,#0F1E33 0%,#1B2C45 70%,#3a3a3a 100%)", color: "white", padding: 64, fontFamily: "sans-serif" }}>
         <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
-          <div style={{ display: "flex", fontSize: 26, fontWeight: 700 }}>Dubai Residential Properties</div>
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src={logo} width={160} height={90} alt="" />
           <div style={{ display: "flex", background: "#B8935A", borderRadius: 999, padding: "8px 20px", fontSize: 24, fontWeight: 700 }}>{STATUS_LABEL[p.status]}</div>
         </div>
         <div style={{ display: "flex", flexDirection: "column" }}>
