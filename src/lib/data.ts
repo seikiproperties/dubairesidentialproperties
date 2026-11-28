@@ -21,6 +21,19 @@ let _devs: Developer[] | null = null;
 
 export const site = siteJson as SiteConfig;
 
+/** True when a site.json value is filled in (not empty and not a PLACEHOLDER). Unfilled values are never shown. */
+export const known = (v?: string) => !!v && !/placeholder/i.test(v);
+
+/** "RERA ORN … · Trade licence … · office", using only the details that are filled in. */
+export function licenceDetails(): string {
+  return [
+    known(site.legalEntityName) && site.legalEntityName,
+    known(site.orn) && `RERA ORN ${site.orn}`,
+    known(site.tradeLicenceNo) && `Trade licence ${site.tradeLicenceNo}`,
+    known(site.officeAddress) && site.officeAddress,
+  ].filter(Boolean).join(" · ");
+}
+
 export function getProjects(): Project[] {
   if (!_projects) {
     _projects = readDir<Project>("projects").sort((a, b) => b.launchDate.localeCompare(a.launchDate));
