@@ -1,6 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
-import { getArea, getAreas, getDeveloper, getProject, getDevelopers, getProjects, launchesThisMonth, newThisWeek, site, summaries, toSummary } from "@/lib/data";
+import { getArea, getAreas, getDeveloper, getProject, getDevelopers, getProjects, newThisWeek, site, summaries, toSummary } from "@/lib/data";
 import { BEDROOM_OPTIONS, PRICE_BANDS } from "@/lib/format";
 import Rail from "@/components/Rail";
 import HeroSearch, { type SearchItem } from "@/components/HeroSearch";
@@ -34,12 +34,6 @@ export default function Home() {
     ...devs.map((d) => ({ type: "Developer" as const, name: d.name, sub: "Developer", href: `/developers/${d.slug}/` })),
   ];
 
-  const stats = [
-    { n: projects.length, l: "projects tracked" },
-    { n: devs.length, l: "developers" },
-    { n: areas.length, l: "areas" },
-    { n: launchesThisMonth(), l: "launches this month" },
-  ];
 
   return (
     <main>
@@ -66,17 +60,6 @@ export default function Home() {
         </div>
       </section>
 
-      {/* 2. Stats strip */}
-      <section aria-label="Coverage" className="border-b border-sand-200 bg-sand">
-        <dl className="container-x grid grid-cols-2 gap-4 py-6 sm:grid-cols-4">
-          {stats.map((s) => (
-            <div key={s.l} className="text-center">
-              <dt className="sr-only">{s.l}</dt>
-              <dd><span className="block text-3xl font-extrabold text-navy">{s.n}</span><span className="text-sm text-muted">{s.l}</span></dd>
-            </div>
-          ))}
-        </dl>
-      </section>
 
       {/* 3–5. Collections */}
       <Rail title="Latest launches" sub="The newest releases on the hub." items={newThisWeek().map(toSummary)} seeAll="/off-plan-projects/?status=now-selling" eager />
