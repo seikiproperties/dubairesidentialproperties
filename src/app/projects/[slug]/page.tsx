@@ -167,7 +167,7 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
             {(p.media.floorPlans.length > 0 || p.media.floorPlanPdf) && (
               <section aria-labelledby="fp-h">
                 <h2 id="fp-h" className="mb-4 text-2xl font-bold text-navy">Floor plans</h2>
-                <FloorPlans slug={p.slug} plans={p.media.floorPlans} labels={p.unitTypes.map((t) => UNIT_LABEL[t])} authorised={auth} pdf={p.media.floorPlanPdf} heroForBlur={p.media.gallery[2] ?? p.media.hero} />
+                <FloorPlans slug={p.slug} plans={p.media.floorPlans} labels={p.unitTypes.map((t) => UNIT_LABEL[t])} authorised={auth} hasPdf={!!p.media.floorPlanPdf} heroForBlur={p.media.gallery[2] ?? p.media.hero} />
               </section>
             )}
 
@@ -229,7 +229,7 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
               <p className="text-sm text-muted">Starting from</p>
               <p className="text-2xl font-extrabold">{aedFull(p.startingPriceAED)}</p>
               <p className="mb-4 text-sm text-muted">≈ {inrCr(p.startingPriceAED)} · {aedRange(p.priceRangeAED)}</p>
-              <LeadForm compact projectSlug={p.slug} projectName={p.name} brochureUrl={auth ? p.media.brochurePdf : undefined} floorPlanUrl={auth ? p.media.floorPlanPdf : undefined} waMessage={waMsg} submitLabel={ctaLabel} />
+              <LeadForm compact projectSlug={p.slug} projectName={p.name} waMessage={waMsg} submitLabel={ctaLabel} />
               <div className="mt-3"><WhatsAppButton message={waMsg} label="Ask on WhatsApp" className="btn btn-wa w-full" context="enquiry-card" /></div>
             </div>
           </aside>
@@ -237,7 +237,7 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
 
         {/* Mobile form */}
         <section id="enquire-m" className="mt-10 rounded-xl border border-sand-200 p-5 lg:hidden" aria-label="Enquire">
-          <LeadForm projectSlug={p.slug} projectName={p.name} brochureUrl={auth ? p.media.brochurePdf : undefined} floorPlanUrl={auth ? p.media.floorPlanPdf : undefined} waMessage={waMsg} submitLabel={ctaLabel} heading={ctaLabel} />
+          <LeadForm projectSlug={p.slug} projectName={p.name} waMessage={waMsg} submitLabel={ctaLabel} heading={ctaLabel} />
         </section>
 
         {/* 12. Similar */}

@@ -1,0 +1,37 @@
+{
+  "creek-haven": {
+    "brochure": "creek-haven-brochure.pdf",
+    "floorPlans": "creek-haven-floor-plans.pdf"
+  },
+  "golf-vale": {
+    "brochure": "golf-vale-brochure.pdf",
+    "floorPlans": "golf-vale-floor-plans.pdf"
+  },
+  "greencrest": {
+    "brochure": "greencrest-brochure.pdf",
+    "floorPlans": "greencrest-floor-plans.pdf"
+  },
+  "ovelle": {
+    "brochure": "ovelle-brochure.pdf",
+    "floorPlans": "ovelle-floor-plans.pdf"
+  },
+  "salva": {
+    "brochure": "salva-brochure.pdf",
+    "floorPlans": "salva-floor-plans.pdf"
+  },
+  "selvara-2": {
+    "brochure": "selvara-2-brochure.pdf",
+    "floorPlans": "selvara-2-floor-plans.pdf"
+  },
+  "sobha-sanctuary-villas": {
+    "brochure": "https://sobharealty.com/sites/default/files/2026-01/SOBHA%20SANCTUARY_MASTER_PLAN%20BROCHURE.pdf"
+  },
+  "the-arts-district": {
+    "brochure": "the-arts-district-brochure.pdf",
+    "floorPlans": "the-arts-district-floor-plans.pdf"
+  },
+  "valia": {
+    "brochure": "valia-brochure.pdf",
+    "floorPlans": "valia-floor-plans.pdf"
+  }
+}

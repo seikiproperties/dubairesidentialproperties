@@ -47,10 +47,28 @@ for (const p of projects) {
   if ((p.tags || []).some((t) => !TAGS.includes(t))) e(`tags must be from ${TAGS.join(", ")}`);
   if (typeof p.marketingAuthorised !== "boolean") e("marketingAuthorised must be true or false");
   if (!p.location || typeof p.location.lat !== "number" || typeof p.location.lng !== "number") e("location needs numeric lat and lng");
-  for (const img of [p.media?.hero, ...(p.media?.gallery || []), ...(p.media?.floorPlans || []), p.media?.brochurePdf, p.media?.floorPlanPdf].filter(Boolean)) {
+  for (const img of [p.media?.hero, ...(p.media?.gallery || []), ...(p.media?.floorPlans || [])].filter(Boolean)) {
     if (img.startsWith("/") && !fs.existsSync(path.join(process.cwd(), "public", img))) e(`file not found: public${img}`);
   }
+  // PDFs are private: "/brochures/x.pdf" means private/brochures/x.pdf, released only after the form.
+  for (const pdf of [p.media?.brochurePdf, p.media?.floorPlanPdf].filter(Boolean)) {
+    if (pdf.startsWith("/") && !/^\/brochures\/[a-z0-9-]+\.pdf$/.test(pdf)) e(`PDF paths must look like /brochures/${p.slug}-brochure.pdf (got ${pdf})`);
+    else if (pdf.startsWith("/") && !fs.existsSync(path.join(process.cwd(), "private", pdf))) e(`file not found: private${pdf}`);
+  }
 }
+
+// Which PDFs the lead form may hand out, per project (read by src/lib/downloads.ts).
+const downloads = {};
+for (const p of projects) {
+  if (!p.marketingAuthorised || p.status === "sold-out") continue;
+  const ref = (v) => (!v ? undefined : v.startsWith("/") ? path.basename(v) : v);
+  const files = { brochure: ref(p.media?.brochurePdf), floorPlans: ref(p.media?.floorPlanPdf) };
+  if (files.brochure || files.floorPlans) downloads[p.slug] = files;
+}
+const outFile = path.join(process.cwd(), "src", "generated", "downloads.json");
+fs.mkdirSync(path.dirname(outFile), { recursive: true });
+const next = JSON.stringify(downloads, null, 2) + "\n";
+if (!fs.existsSync(outFile) || fs.readFileSync(outFile, "utf8") !== next) fs.writeFileSync(outFile, next);
 if (errors.length) {
   console.error(`\n✖ Content check failed (${errors.length}):\n  - ` + errors.join("\n  - ") + "\n");
   process.exit(1);

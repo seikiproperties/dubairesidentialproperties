@@ -12,7 +12,7 @@
 - Floor plans: WebP, 1200 px wide.
 - Name them `{slug}-1.webp` … `{slug}-5.webp` (image 1 is the hero) and put them in `public/images/projects/`.
 - Also save a small card version of image 1: 720 px wide, under 70 KB, named `{slug}-card.webp`.
-- Brochure PDF → `public/brochures/{slug}-brochure.pdf`, floor plans → `public/brochures/{slug}-floor-plans.pdf` (each must be under 25 MB — Cloudflare's limit; otherwise paste the developer's own PDF link into `brochurePdf` / `floorPlanPdf`).
+- Brochure PDF → `private/brochures/{slug}-brochure.pdf`, floor plans → `private/brochures/{slug}-floor-plans.pdf`, and in the JSON keep `"brochurePdf": "/brochures/{slug}-brochure.pdf"`. Files in `private/` are **never public**: a visitor only gets a download link after sending the form, and the link stops working after 24 hours. (Or paste the developer's own PDF link into `brochurePdf` / `floorPlanPdf` — that link is still only shown after the form, but anyone who has it can share it.)
 - Set `media.credit`, e.g. "Images and brochures © Emaar Properties, used with permission."
 - Never use stock "handshake/keys" photos or AI-generated buildings.
 
