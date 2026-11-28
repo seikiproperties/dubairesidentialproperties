@@ -150,7 +150,7 @@ export default function LeadForm({ projectSlug, projectName, waMessage, submitLa
       <button type="submit" disabled={state === "sending"} className="btn btn-gold w-full disabled:opacity-60">
         {state === "sending" ? "Sending…" : submitLabel}
       </button>
-      <p className="text-xs text-muted">By submitting you agree to be contacted by Seiki Properties about this enquiry. See our <a href="/privacy/" className="underline">privacy policy</a>.</p>
+      <p className="text-xs text-muted">By submitting you agree to be contacted by Dubai Residential about this enquiry. See our <a href="/privacy/" className="underline">privacy policy</a>.</p>
     </form>
   );
 }

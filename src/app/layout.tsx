@@ -7,7 +7,7 @@ import WhatsAppFloat from "@/components/WhatsAppFloat";
 import Analytics from "@/components/Analytics";
 import AttributionInit from "@/components/AttributionInit";
 import JsonLd from "@/components/JsonLd";
-import { site } from "@/lib/data";
+import { known, site } from "@/lib/data";
 
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || site.siteUrl),
@@ -39,13 +39,12 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             "@context": "https://schema.org",
             "@type": "RealEstateAgent",
             name: site.siteName,
-            parentOrganization: { "@type": "Organization", name: site.operator, legalName: site.legalEntityName },
             url: site.siteUrl,
             logo: `${site.siteUrl}/brand/logo-brown.png`,
             image: `${site.siteUrl}/brand/og-default.png`,
             email: site.email,
             telephone: site.phone,
-            address: { "@type": "PostalAddress", streetAddress: site.officeAddress, addressLocality: "Dubai", addressCountry: "AE" },
+            address: { "@type": "PostalAddress", ...(known(site.officeAddress) ? { streetAddress: site.officeAddress } : {}), addressLocality: "Dubai", addressCountry: "AE" },
           }}
         />
       </body>

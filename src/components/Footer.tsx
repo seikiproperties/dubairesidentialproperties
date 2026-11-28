@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { getAreas, getDevelopers, site } from "@/lib/data";
+import { getAreas, getDevelopers, licenceDetails, site } from "@/lib/data";
 import { Wordmark } from "./Header";
 
 export default function Footer() {
@@ -10,7 +10,6 @@ export default function Footer() {
       <div className="container-x grid gap-10 py-12 md:grid-cols-4">
         <div>
           <Wordmark light className="h-16" />
-          <p className="mt-2 text-xs font-semibold uppercase tracking-[0.14em] text-sand/60">by Seiki Properties</p>
           <p className="mt-4 text-sm leading-relaxed">Every new Dubai launch, in one place. Prices, payment plans and handover dates — updated every week.</p>
         </div>
         <FooterCol title="Projects by area" links={areas.map((a) => ({ href: `/areas/${a.slug}/`, label: `Off-plan in ${a.name}` }))} />
@@ -29,9 +28,7 @@ export default function Footer() {
       </div>
       <div className="border-t border-white/10">
         <div className="container-x py-6 text-xs leading-relaxed text-sand/70 space-y-2">
-          <p>
-            <strong className="text-sand">Operated by {site.operator}.</strong> {site.legalEntityName} · RERA ORN {site.orn} · DED Trade Licence {site.tradeLicenceNo} · {site.officeAddress}
-          </p>
+          {licenceDetails() && <p>{licenceDetails()}</p>}
           <p>
             Information on this site is provided for general guidance. Prices are &ldquo;starting from&rdquo; and subject to availability; payment plans and handover dates are set by developers and may change. Nothing on this site is financial, legal or tax advice or a guarantee of returns. See the <Link href="/disclaimer/" className="underline">disclaimer</Link>.
           </p>

@@ -1,10 +1,10 @@
 {
   "siteName": "Dubai Residential Properties",
-  "operator": "Seiki Properties",
+  "operator": "Dubai Residential",
   "siteUrl": "https://dubairesidentialproperties.com",
   "featuredProject": "the-arts-district",
   "heroAreas": ["dubai-hills-estate", "dubai-creek-harbour", "sobha-sanctuary", "damac-islands", "emaar-south", "the-valley"],
-  "legalEntityName": "Seiki Properties L.L.C. (PLACEHOLDER — confirm exact legal name)",
+  "legalEntityName": "",
   "orn": "ORN-PLACEHOLDER",
   "tradeLicenceNo": "TL-PLACEHOLDER",
   "officeAddress": "Office PLACEHOLDER, Business Bay, Dubai, UAE",

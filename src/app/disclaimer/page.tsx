@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import LegalPage from "@/components/LegalPage";
-import { site } from "@/lib/data";
+import { site, licenceDetails } from "@/lib/data";
 
 export const metadata: Metadata = { title: "Disclaimer", alternates: { canonical: "/disclaimer/" } };
 
@@ -17,7 +17,7 @@ export default function Disclaimer() {
         <li><strong>Not advice.</strong> Indian residents should take advice from a chartered accountant on LRS, TCS and Indian tax treatment before remitting funds.</li>
         <li>Some projects listed are shown for information only; for these, we can advise on the area but may not be authorised to market the specific project.</li>
       </ul>
-      <p>Operated by {site.operator} — {site.legalEntityName}, RERA ORN {site.orn}, trade licence {site.tradeLicenceNo}, {site.officeAddress}.</p>
+      {licenceDetails() && <p>{licenceDetails()}</p>}
     </LegalPage>
   );
 }

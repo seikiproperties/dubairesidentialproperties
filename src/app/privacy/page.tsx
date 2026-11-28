@@ -1,13 +1,13 @@
 import type { Metadata } from "next";
 import LegalPage from "@/components/LegalPage";
-import { site } from "@/lib/data";
+import { known, site } from "@/lib/data";
 
 export const metadata: Metadata = { title: "Privacy Policy", alternates: { canonical: "/privacy/" } };
 
 export default function Privacy() {
   return (
     <LegalPage title="Privacy policy" href="/privacy/" updated="7 November 2026">
-      <p>This policy explains how {site.legalEntityName} (&ldquo;Seiki Properties&rdquo;, &ldquo;we&rdquo;) collects and uses personal data through dubairesidentialproperties.com. It is written to meet the UAE Federal Decree-Law No. 45 of 2021 on the Protection of Personal Data (PDPL) and, for users in India, the Digital Personal Data Protection Act, 2023 (DPDP Act).</p>
+      <p>This policy explains how Dubai Residential (&ldquo;we&rdquo;) collects and uses personal data through dubairesidentialproperties.com. It is written to meet the UAE Federal Decree-Law No. 45 of 2021 on the Protection of Personal Data (PDPL) and, for users in India, the Digital Personal Data Protection Act, 2023 (DPDP Act).</p>
       <h2>Data we collect</h2>
       <ul>
         <li>Details you submit: name, mobile number, whether it is on WhatsApp, email, budget, purchase timeline, preferred areas.</li>
@@ -36,7 +36,7 @@ export default function Privacy() {
       <h2>Cookies</h2>
       <p>We use analytics and advertising cookies only from the providers listed above. You can block them in your browser settings.</p>
       <h2>Contact</h2>
-      <p>{site.legalEntityName}, {site.officeAddress}. Email: {site.email}.</p>
+      <p>Dubai Residential{known(site.officeAddress) ? `, ${site.officeAddress}` : ""}. Email: {site.email}. WhatsApp: {site.phone}.</p>
     </LegalPage>
   );
 }

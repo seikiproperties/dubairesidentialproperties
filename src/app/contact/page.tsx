@@ -2,12 +2,12 @@ import type { Metadata } from "next";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import LeadForm from "@/components/LeadForm";
 import WhatsAppButton from "@/components/WhatsAppButton";
-import { site } from "@/lib/data";
+import { site, known, licenceDetails } from "@/lib/data";
 import { waDefaultMessage } from "@/lib/whatsapp";
 
 export const metadata: Metadata = {
   title: "Contact Us",
-  description: "Speak to a licensed off-plan advisor at Seiki Properties, Dubai. WhatsApp, phone, email or the enquiry form.",
+  description: "Speak to a licensed Dubai off-plan advisor at Dubai Residential. WhatsApp, phone, email or the enquiry form.",
   alternates: { canonical: "/contact/" },
 };
 
@@ -24,9 +24,9 @@ export default function Contact() {
             <div><dt className="font-bold text-navy">Phone</dt><dd><a href={`tel:${site.phone.replace(/\s/g, "")}`} className="underline">{site.phone}</a> (UAE, also WhatsApp)</dd>
               {site.phoneIndia && <dd><a href={`tel:${site.phoneIndia.replace(/\s/g, "")}`} className="underline">{site.phoneIndia}</a> (India, also WhatsApp)</dd>}</div>
             <div><dt className="font-bold text-navy">Email</dt><dd><a href={`mailto:${site.email}`} className="underline">{site.email}</a></dd></div>
-            <div><dt className="font-bold text-navy">Office</dt><dd>{site.officeAddress}</dd></div>
+            {known(site.officeAddress) && <div><dt className="font-bold text-navy">Office</dt><dd>{site.officeAddress}</dd></div>}
             <div><dt className="font-bold text-navy">Hours</dt><dd>{site.officeHours}</dd></div>
-            <div><dt className="font-bold text-navy">Licence</dt><dd>{site.legalEntityName} · RERA ORN {site.orn} · Trade licence {site.tradeLicenceNo}</dd></div>
+            {licenceDetails() && <div><dt className="font-bold text-navy">Licence</dt><dd>{licenceDetails()}</dd></div>}
           </dl>
         </div>
         <div className="card p-6">

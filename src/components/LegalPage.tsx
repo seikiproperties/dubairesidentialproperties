@@ -6,7 +6,7 @@ export default function LegalPage({ title, href, updated, children }: { title: s
       <Breadcrumbs items={[{ name: title, href }]} />
       <h1 className="mt-3 text-3xl font-extrabold text-navy">{title}</h1>
       <p className="mt-1 text-sm text-muted">Last updated {updated}</p>
-      <p className="mt-4 rounded-lg bg-gold/15 p-3 text-sm font-semibold">Draft — to be reviewed by Seiki Properties&rsquo; legal/compliance adviser before launch.</p>
+      <p className="mt-4 rounded-lg bg-gold/15 p-3 text-sm font-semibold">Draft — pending legal review.</p>
       <div className="prose-plain mt-6">{children}</div>
     </main>
   );
