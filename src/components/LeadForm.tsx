@@ -14,26 +14,34 @@ const COUNTRIES: [CountryCode, string][] = [
 
 export const UNLOCK_EVENT = "drp:unlocked";
 export function unlockKey(slug: string) { return `drp_unlocked_${slug}`; }
+/** Signed floor-plan link from the last form on this project (valid ~24 hours). */
+export function floorPlanKey(slug: string) { return `drp_fp_${slug}`; }
+export function savedFloorPlanUrl(slug: string): string | null {
+  try {
+    const v = JSON.parse(localStorage.getItem(floorPlanKey(slug)) || "null") as { url: string; exp: number } | null;
+    return v && v.exp > Date.now() ? v.url : null;
+  } catch { return null; }
+}
 
 interface Props {
   projectSlug?: string;
   projectName?: string;
   areaName?: string;
-  brochureUrl?: string;
-  floorPlanUrl?: string;
   waMessage: string;
   submitLabel?: string;
   heading?: string;
   compact?: boolean;
 }
 
-export default function LeadForm({ projectSlug, projectName, brochureUrl, floorPlanUrl, waMessage, submitLabel = "Get price list & floor plans", heading, compact }: Props) {
+export default function LeadForm({ projectSlug, projectName, waMessage, submitLabel = "Get price list & floor plans", heading, compact }: Props) {
   const uid = useId();
   const [country, setCountry] = useState<CountryCode>("IN");
   const [touched, setTouched] = useState(false);
   const [token, setToken] = useState("");
   const [state, setState] = useState<"idle" | "sending" | "done" | "error">("idle");
   const [error, setError] = useState("");
+  // Brochure / floor-plan links come back from /api/lead only after a valid submission.
+  const [links, setLinks] = useState<{ brochureUrl?: string; floorPlanUrl?: string }>({});
   const onToken = useCallback((t: string) => setToken(t), []);
 
   async function submit(e: React.FormEvent<HTMLFormElement>) {
@@ -62,7 +70,12 @@ export default function LeadForm({ projectSlug, projectName, brochureUrl, floorP
     setState("sending");
     try {
       const res = await fetch("/api/lead/", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(payload) });
-      if (!res.ok) throw new Error((await res.json().catch(() => ({}))).error || "Something went wrong.");
+      const data = await res.json().catch(() => ({}));
+      if (!res.ok) throw new Error(data.error || "Something went wrong.");
+      setLinks({ brochureUrl: data.brochureUrl, floorPlanUrl: data.floorPlanUrl });
+      if (projectSlug && data.floorPlanUrl) {
+        try { localStorage.setItem(floorPlanKey(projectSlug), JSON.stringify({ url: data.floorPlanUrl, exp: Date.now() + 23 * 3600_000 })); } catch {}
+      }
       setState("done");
       track("form_submit", { project: projectSlug ?? "", budget: payload.budget, timeline: payload.timeline });
       if (projectSlug) {
@@ -80,11 +93,11 @@ export default function LeadForm({ projectSlug, projectName, brochureUrl, floorP
       <div role="status" className="space-y-3">
         <p className="text-lg font-bold text-navy">Thank you — we&rsquo;ve received your request.</p>
         <p className="text-sm text-charcoal/80">An advisor will send the price list and floor plans shortly. For a faster reply, message us on WhatsApp.</p>
-        {brochureUrl && (
-          <a href={brochureUrl} target="_blank" rel="noopener" className="btn btn-navy w-full" onClick={() => track("brochure_download", { project: projectSlug, file: "brochure" })}>Download brochure (PDF)</a>
+        {links.brochureUrl && (
+          <a href={links.brochureUrl} target="_blank" rel="noopener" className="btn btn-navy w-full" onClick={() => track("brochure_download", { project: projectSlug, file: "brochure" })}>Download brochure (PDF)</a>
         )}
-        {floorPlanUrl && (
-          <a href={floorPlanUrl} target="_blank" rel="noopener" className="btn btn-outline w-full" onClick={() => track("brochure_download", { project: projectSlug, file: "floor-plans" })}>Download floor plans (PDF)</a>
+        {links.floorPlanUrl && (
+          <a href={links.floorPlanUrl} target="_blank" rel="noopener" className="btn btn-outline w-full" onClick={() => track("brochure_download", { project: projectSlug, file: "floor-plans" })}>Download floor plans (PDF)</a>
         )}
         <WhatsAppButton message={waMessage} label="Continue on WhatsApp" className="btn btn-wa w-full" context="thank-you" />
       </div>
@@ -120,7 +133,7 @@ export default function LeadForm({ projectSlug, projectName, brochureUrl, floorP
           <label htmlFor={f("budget")} className="mb-1 block text-sm font-semibold">Budget</label>
           <select id={f("budget")} name="budget" required className="field" defaultValue="">
             <option value="" disabled>Select</option>
-            <option>AED 1–2M</option><option>AED 2–5M</option><option>AED 5M+</option>
+            <option>Under AED 1M</option><option>AED 1–2M</option><option>AED 2–5M</option><option>AED 5M+</option>
           </select>
         </div>
         <div>

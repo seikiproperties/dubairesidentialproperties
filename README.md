@@ -14,7 +14,7 @@ Copy `.env.example` → `.env.local` for local keys (all optional locally; witho
 ## Add a project
 Full team guide: **[docs/HOW-TO-PUBLISH-A-NEW-LAUNCH.md](docs/HOW-TO-PUBLISH-A-NEW-LAUNCH.md)**. Short version:
 1. Copy `docs/project-template.json` → `content/projects/{slug}.json` and fill it in.
-2. Put images in `public/images/projects/` (WebP, < 200 KB) and the brochure in `public/brochures/`.
+2. Put images in `public/images/projects/` (WebP, < 200 KB) and the brochure in `private/brochures/` (served only after the lead form, via a 24-hour signed link).
 3. `npm run validate` (or just push — the build runs the same check and fails with a readable message).
 4. Commit to `main` → Cloudflare rebuilds in ~2 min.
 

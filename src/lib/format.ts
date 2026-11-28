@@ -52,7 +52,9 @@ export function unitTypesLabel(types: UnitType[]): string {
 }
 
 export const sqftRange = (r: [number, number]) =>
-  `${r[0].toLocaleString("en-US")} – ${r[1].toLocaleString("en-US")} sq ft`;
+  r[0] === r[1]
+    ? `${r[0].toLocaleString("en-US")} sq ft`
+    : `${r[0].toLocaleString("en-US")} – ${r[1].toLocaleString("en-US")} sq ft`;
 
 export function planLabel(p: PaymentPlan): string {
   const before = p.downPct + p.constructionPct;

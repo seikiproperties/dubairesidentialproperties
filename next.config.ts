@@ -23,6 +23,8 @@ const nextConfig: NextConfig = {
   pageExtensions: onVercel ? ["tsx", "ts", "vercel.ts"] : ["tsx", "ts"],
   ...(onVercel
     ? {
+        // Bundle the private PDFs with /api/file so it can send them after the form.
+        outputFileTracingIncludes: { "/api/file": ["./private/brochures/**/*"] },
         async headers() {
           return [
             { source: "/:path*", headers: securityHeaders },

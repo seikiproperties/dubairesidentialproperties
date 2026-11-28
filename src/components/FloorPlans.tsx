@@ -1,28 +1,40 @@
 "use client";
 import { useSyncExternalStore } from "react";
 import Image from "next/image";
-import { UNLOCK_EVENT, unlockKey } from "./LeadForm";
+import { UNLOCK_EVENT, savedFloorPlanUrl, unlockKey } from "./LeadForm";
 import { track } from "@/lib/analytics";
 
-interface Props { slug: string; plans: string[]; labels: string[]; authorised: boolean; pdf?: string; heroForBlur?: string }
+interface Props { slug: string; plans: string[]; labels: string[]; authorised: boolean; hasPdf?: boolean; heroForBlur?: string }
 
-export default function FloorPlans({ slug, plans, labels, authorised, pdf, heroForBlur }: Props) {
+export default function FloorPlans({ slug, plans, labels, authorised, hasPdf, heroForBlur }: Props) {
   const unlocked = useSyncExternalStore(
     (cb) => { window.addEventListener(UNLOCK_EVENT, cb); return () => window.removeEventListener(UNLOCK_EVENT, cb); },
     () => { try { return !!localStorage.getItem(unlockKey(slug)); } catch { return false; } },
     () => false
   );
   const show = authorised && unlocked;
+  // The PDF link is never in the page; it comes from the lead form and expires after a day.
+  const pdfUrl = useSyncExternalStore(
+    (cb) => { window.addEventListener(UNLOCK_EVENT, cb); return () => window.removeEventListener(UNLOCK_EVENT, cb); },
+    () => savedFloorPlanUrl(slug),
+    () => null
+  );
 
-  if (!plans.length && pdf) {
+  if (!plans.length && hasPdf) {
     return (
       <div className="relative overflow-hidden rounded-xl border border-sand-200 bg-sand">
         {heroForBlur && <Image src={heroForBlur} alt="" fill sizes="100vw" className={`object-cover ${show ? "opacity-20" : "opacity-40 blur-md"}`} />}
         <div className="relative flex flex-col items-center justify-center gap-3 p-8 text-center">
-          {show ? (
+          {show && pdfUrl ? (
             <>
               <p className="font-bold text-navy">Floor plans unlocked</p>
-              <a href={pdf} target="_blank" rel="noopener" onClick={() => track("brochure_download", { project: slug, file: "floor-plans" })} className="btn btn-navy">Open floor plans (PDF)</a>
+              <a href={pdfUrl} target="_blank" rel="noopener" onClick={() => track("brochure_download", { project: slug, file: "floor-plans" })} className="btn btn-navy">Open floor plans (PDF)</a>
+            </>
+          ) : show ? (
+            <>
+              <p className="font-bold text-navy">Your floor plan link has expired</p>
+              <p className="max-w-sm text-sm text-charcoal/80">Send the form again for a fresh link, or ask us on WhatsApp.</p>
+              <a href="#enquire" className="btn btn-gold">Get a new link</a>
             </>
           ) : (
             <>

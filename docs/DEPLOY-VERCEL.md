@@ -65,4 +65,4 @@ Follow the header of `apps-script/Code.gs` (Sheet → Extensions → Apps Script
 Commit to `main` on GitHub → Vercel rebuilds and goes live in ~2 minutes. Every other branch/PR gets its own preview URL. A failed build leaves the live version untouched.
 
 ## Hobby-plan limits worth knowing
-100 GB bandwidth/month. Brochure PDFs count towards it (a 10 MB brochure × 1,000 downloads ≈ 10 GB). If you get close, link brochures to the developer's own PDF URL instead of `/brochures/…`.
+100 GB bandwidth/month. Brochure PDFs count towards it (a 10 MB brochure × 1,000 downloads ≈ 10 GB). If you get close, link brochures to the developer's own PDF URL instead of a file in `private/brochures/`.

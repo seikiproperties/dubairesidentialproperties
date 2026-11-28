@@ -5,7 +5,10 @@
  * Validates the payload → verifies Turnstile → forwards to Google Apps Script (Sheet + email alert).
  * Uses only Web APIs (Request/Response/fetch/FormData) so it runs on both runtimes.
  */
+import { downloadLinks, downloadSecret } from "./downloads";
+
 export interface LeadEnv {
+  DOWNLOAD_SECRET?: string;
   TURNSTILE_SECRET_KEY?: string;
   APPS_SCRIPT_URL?: string;
   APPS_SCRIPT_TOKEN?: string;
@@ -17,7 +20,7 @@ const json = (body: unknown, status = 200) =>
 
 const str = (v: unknown, max = 300) => (typeof v === "string" ? v.trim().slice(0, max) : "");
 
-const BUDGETS = ["AED 1–2M", "AED 2–5M", "AED 5M+", ""];
+const BUDGETS = ["Under AED 1M", "AED 1–2M", "AED 2–5M", "AED 5M+", ""];
 const TIMELINES = ["0–3 months", "3–6 months", "6+ months", ""];
 
 export async function handleLead(request: Request, env: LeadEnv): Promise<Response> {
@@ -72,9 +75,12 @@ export async function handleLead(request: Request, env: LeadEnv): Promise<Respon
     if (!v.success) return json({ error: "Verification failed. Please refresh and try again." }, 400);
   }
 
+  // Brochure / floor-plan links are only created here, after a valid lead.
+  const links = lead.projectSlug ? await downloadLinks(lead.projectSlug, downloadSecret(env)) : {};
+
   if (!env.APPS_SCRIPT_URL) {
     console.log("APPS_SCRIPT_URL not set — lead not forwarded", lead);
-    return json({ ok: true, forwarded: false });
+    return json({ ok: true, forwarded: false, ...links });
   }
 
   const res = await fetch(env.APPS_SCRIPT_URL, {
@@ -88,5 +94,5 @@ export async function handleLead(request: Request, env: LeadEnv): Promise<Respon
     console.error("Apps Script error", res.status, text.slice(0, 300));
     return json({ error: "We couldn't save your request. Please message us on WhatsApp." }, 502);
   }
-  return json({ ok: true });
+  return json({ ok: true, ...links });
 }

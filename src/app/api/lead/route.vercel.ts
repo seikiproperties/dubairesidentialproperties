@@ -8,6 +8,7 @@ export const dynamic = "force-dynamic";
 
 export async function POST(request: Request) {
   return handleLead(request, {
+    DOWNLOAD_SECRET: process.env.DOWNLOAD_SECRET,
     TURNSTILE_SECRET_KEY: process.env.TURNSTILE_SECRET_KEY,
     APPS_SCRIPT_URL: process.env.APPS_SCRIPT_URL,
     APPS_SCRIPT_TOKEN: process.env.APPS_SCRIPT_TOKEN,

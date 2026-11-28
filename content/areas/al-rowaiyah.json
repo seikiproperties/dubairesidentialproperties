@@ -1,0 +1,28 @@
+{
+  "slug": "al-rowaiyah",
+  "name": "Al Rowaiyah",
+  "location": {
+    "lat": 25.105,
+    "lng": 55.425
+  },
+  "snapshot": "Al Rowaiyah First is an emerging area in eastern Dubailand, next to Dubai Silicon Oasis and Dubai International Academic City, with access from Emirates Road (E611) and Sheikh Mohammed Bin Zayed Road (E311). Until recently it was mostly undeveloped land; Binghatti is now building two projects here: Tilal Binghatti, a master-planned villa and townhouse community, and The Arts District, a mixed-use apartment district. Entry prices are well below central Dubai, so it suits buyers who want a lower ticket size and are comfortable buying early in an area that is still taking shape.",
+  "whoItSuits": [
+    "First-time Dubai investors looking for a lower entry price",
+    "Buyers who want a long payment runway on an off-plan apartment",
+    "Long-term investors betting on Dubai's eastward growth"
+  ],
+  "connectivity": [
+    "Emirates Road (E611) and Sheikh Mohammed Bin Zayed Road (E311)",
+    "About 10 minutes to Meydan",
+    "About 15 minutes to DXB airport",
+    "About 17 minutes to Downtown Dubai"
+  ],
+  "landmarks": [
+    "Dubai Silicon Oasis",
+    "Dubai International Academic City",
+    "Global Village",
+    "Dubai Festival City"
+  ],
+  "hero": "/images/projects/the-arts-district-3.webp",
+  "relatedInsights": []
+}
