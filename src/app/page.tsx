@@ -20,6 +20,12 @@ export default function Home() {
     (site.featuredProject && getProject(site.featuredProject)) ||
     live.find((p) => p.tags.includes("featured")) ||
     live[0];
+  // Six area buttons under the search: the list in site.json, else the areas with the most live projects.
+  const heroAreas = (
+    site.heroAreas?.length
+      ? site.heroAreas.map((s) => areas.find((a) => a.slug === s)).filter((a) => a !== undefined)
+      : [...areas].sort((a, b) => live.filter((p) => p.area === b.slug).length - live.filter((p) => p.area === a.slug).length)
+  ).slice(0, 6);
   const years = [...new Set(live.map((p) => p.expectedCompletion.year))].sort();
 
   const searchItems: SearchItem[] = [
@@ -48,7 +54,7 @@ export default function Home() {
             <div className="mt-8 w-full max-w-xl">
               <HeroSearch items={searchItems} />
               <div className="mt-5 flex flex-wrap gap-2" aria-label="Popular areas">
-                {areas.map((a) => (
+                {heroAreas.map((a) => (
                   <Link key={a.slug} href={`/areas/${a.slug}/`} className="chip !min-h-0 !px-3 !py-1.5 !text-[13px] !border-white/25 !bg-white/10 !text-white hover:!bg-white/20">{a.name}</Link>
                 ))}
               </div>

@@ -88,6 +88,8 @@ export interface SiteConfig {
   siteUrl: string;
   /** Slug of the project shown on the right of the homepage hero. */
   featuredProject?: string;
+  /** Up to six area slugs shown as buttons under the homepage search. */
+  heroAreas?: string[];
   legalEntityName: string;
   orn: string;
   tradeLicenceNo: string;
