@@ -91,6 +91,7 @@ export interface SiteConfig {
   tradeLicenceNo: string;
   officeAddress: string;
   phone: string;
+  phoneIndia?: string;
   whatsappNumber: string;
   email: string;
   officeHours: string;

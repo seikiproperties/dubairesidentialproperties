@@ -21,7 +21,8 @@ export default function Contact() {
           <p className="text-lg">The fastest way to reach us is WhatsApp. We reply during office hours, usually within the hour.</p>
           <WhatsAppButton message={waDefaultMessage} label="Message us on WhatsApp" context="contact" />
           <dl className="mt-6 space-y-3 text-sm">
-            <div><dt className="font-bold text-navy">Phone</dt><dd><a href={`tel:${site.phone.replace(/\s/g, "")}`} className="underline">{site.phone}</a></dd></div>
+            <div><dt className="font-bold text-navy">Phone</dt><dd><a href={`tel:${site.phone.replace(/\s/g, "")}`} className="underline">{site.phone}</a> (UAE, also WhatsApp)</dd>
+              {site.phoneIndia && <dd><a href={`tel:${site.phoneIndia.replace(/\s/g, "")}`} className="underline">{site.phoneIndia}</a> (India, also WhatsApp)</dd>}</div>
             <div><dt className="font-bold text-navy">Email</dt><dd><a href={`mailto:${site.email}`} className="underline">{site.email}</a></dd></div>
             <div><dt className="font-bold text-navy">Office</dt><dd>{site.officeAddress}</dd></div>
             <div><dt className="font-bold text-navy">Hours</dt><dd>{site.officeHours}</dd></div>
