@@ -147,6 +147,7 @@ export default function LeadForm({ projectSlug, projectName, waMessage, submitLa
       <div className="hidden" aria-hidden><label>Company<input name="company" tabIndex={-1} autoComplete="off" /></label></div>
       <Turnstile active={touched} onToken={onToken} />
       {error && <p role="alert" className="text-sm font-semibold text-red-700">{error}</p>}
+      {state === "error" && <WhatsAppButton message={waMessage} label="Message us on WhatsApp" className="btn btn-wa w-full" context="form-error" />}
       <button type="submit" disabled={state === "sending"} className="btn btn-gold w-full disabled:opacity-60">
         {state === "sending" ? "Sending…" : submitLabel}
       </button>
