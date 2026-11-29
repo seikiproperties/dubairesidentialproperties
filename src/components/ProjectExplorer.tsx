@@ -46,7 +46,7 @@ export default function ProjectExplorer({ projects, areas, developers }: { proje
     update({ [k]: (cur.includes(v) ? cur.filter((x) => x !== v) : [...cur, v]).join(",") || null });
   };
 
-  const years = useMemo(() => [...new Set(projects.map((p) => p.handoverYear))].sort(), [projects]);
+  const years = useMemo(() => [...new Set(projects.map((p) => p.handoverYear))].filter((y) => y > 0).sort(), [projects]);
   const fuse = useMemo(() => new Fuse(projects, { keys: ["name", "areaName", "developerName"], threshold: 0.35 }), [projects]);
 
   const results = (() => {
@@ -128,7 +128,7 @@ export default function ProjectExplorer({ projects, areas, developers }: { proje
             <button type="button" onClick={clearAll} className="btn btn-outline mt-4">Show all projects</button>
           </div>
         ) : view === "map" ? (
-          <MapView className="h-[70vh]" pins={results.map((p) => ({ lat: p.location.lat, lng: p.location.lng, label: p.name, sub: `${p.areaName} · from AED ${(p.startingPriceAED / 1e6).toFixed(2)}M`, href: `/projects/${p.slug}/` }))} />
+          <MapView className="h-[70vh]" pins={results.map((p) => ({ lat: p.location.lat, lng: p.location.lng, label: p.name, sub: `${p.areaName} · ${p.priceLabel}`, href: `/projects/${p.slug}/` }))} />
         ) : (
           <div className={view === "list" ? "space-y-4" : "grid gap-5 sm:grid-cols-2 xl:grid-cols-3"}>
             {results.map((p, i) => <ProjectCard key={p.slug} p={p} layout={view === "list" ? "list" : "grid"} priority={i < 2} />)}

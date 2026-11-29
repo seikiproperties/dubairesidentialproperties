@@ -1,0 +1,27 @@
+{
+  "slug": "dubai-silicon-oasis",
+  "name": "Dubai Silicon Oasis",
+  "location": {
+    "lat": 25.12,
+    "lng": 55.38
+  },
+  "snapshot": "Dubai Silicon Oasis (DSO) is an established business and residential district in east Dubai, with technology companies, schools, shops and parks already in place. It sits between Sheikh Mohammed Bin Zayed Road (E311) and Dubai–Al Ain Road (E66), next to Dubai International Academic City. Aldar and Dubai Holding are building their largest Dubai community, The Grounds, on a plot of about 4 million sqm near DSO, opposite Nad Al Sheba. The planned Dubai Metro Blue Line will serve the area.",
+  "whoItSuits": [
+    "Families who want a townhouse or villa with established schools and offices nearby",
+    "Buyers who work in DSO, Academic City or Dubai Festival City",
+    "Long-term investors betting on the Metro Blue Line and Dubai's eastern growth corridor"
+  ],
+  "connectivity": [
+    "Sheikh Mohammed Bin Zayed Road (E311)",
+    "Dubai–Al Ain Road (E66)",
+    "Planned Dubai Metro Blue Line"
+  ],
+  "landmarks": [
+    "Dubai International Academic City",
+    "Nad Al Sheba",
+    "Dubai Festival City",
+    "Global Village"
+  ],
+  "hero": "/images/projects/dubai-silicon-oasis-area.webp",
+  "relatedInsights": []
+}

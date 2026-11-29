@@ -2,7 +2,7 @@ import { ImageResponse } from "next/og";
 import { readFileSync } from "fs";
 import path from "path";
 import { getArea, getDeveloper, getProject, getProjects } from "@/lib/data";
-import { aedShort, handoverLabel, planLabel, STATUS_LABEL, unitTypesLabel } from "@/lib/format";
+import { aedShort, handoverText, isPending, planText, STATUS_LABEL, unitTypesLabel } from "@/lib/format";
 
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
@@ -32,10 +32,10 @@ export default async function Image({ params }: { params: Promise<{ slug: string
           <div style={{ display: "flex", fontSize: 32, marginTop: 12, color: "#F4EFE6" }}>{`${dev} · ${area}`}</div>
         </div>
         <div style={{ display: "flex", gap: 48, fontSize: 30 }}>
-          <div style={{ display: "flex", flexDirection: "column" }}><span style={{ color: "#B8935A", fontSize: 22 }}>FROM</span><span style={{ fontWeight: 800 }}>{`AED ${aedShort(p.startingPriceAED)}`}</span></div>
+          <div style={{ display: "flex", flexDirection: "column" }}><span style={{ color: "#B8935A", fontSize: 22 }}>{isPending(p, "price") ? "PRICE" : "FROM"}</span><span style={{ fontWeight: 800 }}>{isPending(p, "price") ? "At launch" : `AED ${aedShort(p.startingPriceAED)}`}</span></div>
           <div style={{ display: "flex", flexDirection: "column" }}><span style={{ color: "#B8935A", fontSize: 22 }}>UNITS</span><span>{unitTypesLabel(p.unitTypes)}</span></div>
-          <div style={{ display: "flex", flexDirection: "column" }}><span style={{ color: "#B8935A", fontSize: 22 }}>PLAN</span><span>{planLabel(p.paymentPlan).replace(" · post-handover", " PHPP")}</span></div>
-          <div style={{ display: "flex", flexDirection: "column" }}><span style={{ color: "#B8935A", fontSize: 22 }}>HANDOVER</span><span>{handoverLabel(p.expectedCompletion)}</span></div>
+          <div style={{ display: "flex", flexDirection: "column" }}><span style={{ color: "#B8935A", fontSize: 22 }}>PLAN</span><span>{planText(p).replace(" · post-handover", " PHPP")}</span></div>
+          <div style={{ display: "flex", flexDirection: "column" }}><span style={{ color: "#B8935A", fontSize: 22 }}>HANDOVER</span><span>{handoverText(p)}</span></div>
         </div>
       </div>
     ),

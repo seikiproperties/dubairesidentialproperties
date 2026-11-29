@@ -1,7 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import type { ProjectSummary } from "@/lib/types";
-import { aedRange, sqftRange, unitTypesLabel } from "@/lib/format";
+import { unitTypesLabel } from "@/lib/format";
 import StatusBadge from "./StatusBadge";
 import ShortlistHeart from "./ShortlistHeart";
 
@@ -23,10 +23,10 @@ export default function ProjectCard({ p, layout = "grid", priority = false }: { 
           <Link href={`/projects/${p.slug}/`} className="underline-offset-2 group-hover:underline after:absolute after:inset-0 after:z-[1] after:content-[''] focus-visible:outline-none">{p.name}</Link>
         </h3>
         <p className="mt-0.5 text-sm text-muted">{p.developerName} · {p.areaName}</p>
-        <p className="mt-3 text-xl font-extrabold text-charcoal">{aedRange(p.priceRangeAED)}</p>
+        <p className="mt-3 text-xl font-extrabold text-charcoal">{p.priceLabel}</p>
         <dl className="mt-2 grid grid-cols-2 gap-x-3 gap-y-1.5 text-sm">
           <div><dt className="sr-only">Configuration</dt><dd className="font-semibold">{unitTypesLabel(p.unitTypes)}</dd></div>
-          <div><dt className="sr-only">Size</dt><dd className="text-muted">{sqftRange(p.sizeRangeSqft)}</dd></div>
+          <div><dt className="sr-only">Size</dt><dd className="text-muted">{p.sizeLabel}</dd></div>
           <div><dt className="inline text-muted">Handover </dt><dd className="inline font-semibold">{p.handover}</dd></div>
           <div><dt className="inline text-muted">Plan </dt><dd className="inline font-semibold">{p.planLabel}</dd></div>
         </dl>

@@ -2,7 +2,7 @@ import "server-only";
 import fs from "fs";
 import path from "path";
 import type { Area, Developer, Project, ProjectSummary, SiteConfig } from "./types";
-import { handoverLabel, planLabel } from "./format";
+import { handoverText, isPending, planText, priceText, sizeText } from "./format";
 import siteJson from "../../content/site.json";
 
 const CONTENT = path.join(process.cwd(), "content");
@@ -72,14 +72,16 @@ export function toSummary(p: Project): ProjectSummary {
     areaName: areaName(p.area),
     status: p.status,
     launchDate: p.launchDate,
-    handover: handoverLabel(p.expectedCompletion),
-    handoverYear: p.expectedCompletion.year,
-    handoverSort: p.expectedCompletion.year * 10 + p.expectedCompletion.quarter,
+    handover: handoverText(p),
+    handoverYear: isPending(p, "handover") ? 0 : p.expectedCompletion.year,
+    handoverSort: isPending(p, "handover") ? 99999 : p.expectedCompletion.year * 10 + p.expectedCompletion.quarter,
     startingPriceAED: p.startingPriceAED,
     priceRangeAED: p.priceRangeAED,
+    priceLabel: priceText(p),
+    sizeLabel: sizeText(p),
     unitTypes: p.unitTypes,
     sizeRangeSqft: p.sizeRangeSqft,
-    planLabel: planLabel(p.paymentPlan),
+    planLabel: planText(p),
     hasPostHandover: p.paymentPlan.postHandoverPct > 0,
     tags: p.tags,
     hero: cardImage(p.media.hero),

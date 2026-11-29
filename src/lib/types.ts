@@ -28,6 +28,10 @@ export interface Project {
   status: ProjectStatus;
   launchDate: string; // ISO date
   expectedCompletion: { quarter: 1 | 2 | 3 | 4; year: number };
+  /** Details the developer hasn't published yet. The matching JSON values are placeholders and are never shown. */
+  pending?: PendingField[];
+  /** Short line shown under "Price at launch", e.g. "Reported from about AED 3M". */
+  priceNote?: string;
   startingPriceAED: number;
   priceRangeAED: [number, number];
   unitTypes: UnitType[];
@@ -121,6 +125,9 @@ export interface ProjectSummary {
   handoverSort: number;
   startingPriceAED: number;
   priceRangeAED: [number, number];
+  /** "AED 1.2M – 3M", or "Price at launch" when pending. */
+  priceLabel: string;
+  sizeLabel: string;
   unitTypes: UnitType[];
   sizeRangeSqft: [number, number];
   planLabel: string;
@@ -130,3 +137,5 @@ export interface ProjectSummary {
   location: { lat: number; lng: number };
   sample?: boolean;
 }
+
+export type PendingField = "price" | "plan" | "handover" | "sizes";

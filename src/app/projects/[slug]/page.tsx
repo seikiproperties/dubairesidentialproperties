@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getArea, getDeveloper, getProject, getProjects, site, similarProjects, toSummary } from "@/lib/data";
-import { aedFull, aedRange, aedShort, formatDate, handoverLabel, inrCr, planLabel, sqftRange, UNIT_LABEL, unitTypesLabel, TAG_LABEL } from "@/lib/format";
+import { aedFull, aedRange, aedShort, formatDate, handoverText, inrCr, isPending, planText, sizeText, sqftRange, UNIT_LABEL, unitTypesLabel, TAG_LABEL } from "@/lib/format";
 import { waAreaMessage, waProjectMessage } from "@/lib/whatsapp";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import StatusBadge from "@/components/StatusBadge";
@@ -29,9 +29,11 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const area = getArea(p.area)?.name ?? "";
   return {
     title: { absolute: `${p.name} by ${dev} — Price, Payment Plan & Floor Plans` },
-    description: `${p.name} in ${area}, Dubai by ${dev}. ${unitTypesLabel(p.unitTypes)} from AED ${aedShort(p.startingPriceAED)}. ${planLabel(p.paymentPlan)} payment plan, handover ${handoverLabel(p.expectedCompletion)}.`,
+    description: isPending(p, "price")
+      ? `${p.name} in ${area}, Dubai by ${dev}. ${unitTypesLabel(p.unitTypes)}. Launching soon: register for the official price list, payment plan and floor plans.`
+      : `${p.name} in ${area}, Dubai by ${dev}. ${unitTypesLabel(p.unitTypes)} from AED ${aedShort(p.startingPriceAED)}. ${planText(p)} payment plan, handover ${handoverText(p)}.`,
     alternates: { canonical: `/projects/${p.slug}/` },
-    openGraph: { type: "website", title: `${p.name} — from AED ${aedShort(p.startingPriceAED)}`, url: `/projects/${p.slug}/` },
+    openGraph: { type: "website", title: isPending(p, "price") ? `${p.name} by ${dev} — launching soon` : `${p.name} — from AED ${aedShort(p.startingPriceAED)}`, url: `/projects/${p.slug}/` },
   };
 }
 
@@ -47,15 +49,19 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
   const waMsg = auth ? waProjectMessage(p.name) : waAreaMessage(area.name);
   const devOthers = getProjects().filter((x) => x.developer === p.developer && x.slug !== p.slug && x.status !== "sold-out");
   const similar = similarProjects(p);
-  const handover = handoverLabel(p.expectedCompletion);
+  const handover = handoverText(p);
+  const pricePending = isPending(p, "price");
+  const planPending = isPending(p, "plan");
   const ctaLabel = auth ? "Get price list & floor plans" : `Ask an advisor about ${area.name}`;
 
   const facts = [
-    { l: "Starting price", v: <><span className="font-extrabold">{aedFull(p.startingPriceAED)}</span><span className="block text-xs text-muted">≈ {inrCr(p.startingPriceAED)}</span></> },
+    { l: "Starting price", v: pricePending
+      ? <><span className="font-extrabold">Price at launch</span>{p.priceNote && <span className="block text-xs text-muted">{p.priceNote}</span>}</>
+      : <><span className="font-extrabold">{aedFull(p.startingPriceAED)}</span><span className="block text-xs text-muted">≈ {inrCr(p.startingPriceAED)}</span></> },
     { l: "Unit types", v: unitTypesLabel(p.unitTypes) },
-    { l: "Sizes", v: sqftRange(p.sizeRangeSqft) },
+    { l: "Sizes", v: sizeText(p) },
     { l: "Handover", v: handover },
-    { l: "Payment plan", v: planLabel(pp) },
+    { l: "Payment plan", v: planText(p) },
   ];
 
   const segments = [
@@ -129,6 +135,9 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
             {/* 5. Payment plan */}
             <section aria-labelledby="pp-h">
               <h2 id="pp-h" className="text-2xl font-bold text-navy">Payment plan</h2>
+              {planPending ? (
+                <p className="mt-3 text-charcoal/90">{dev.name} will publish the payment plan at launch. Send the form and we&rsquo;ll share it with you as soon as it&rsquo;s released. The DLD fee (4%) is payable separately, usually at booking.</p>
+              ) : (<>
               <div className="mt-4 flex h-10 overflow-hidden rounded-lg" role="img" aria-label={segments.map((s) => `${s.v}% ${s.k}`).join(", ")}>
                 {segments.map((s) => (
                   <div key={s.k} className={`${s.c} flex items-center justify-center text-sm font-bold text-white`} style={{ width: `${s.v}%` }}>{s.v}%</div>
@@ -140,6 +149,7 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
                 ))}
               </ul>
               <p className="mt-2 text-xs text-muted">Amounts based on the starting price. {pp.notes} DLD fee (4%) is payable separately, usually at booking.</p>
+              </>)}
             </section>
 
             {/* 6. Unit types */}
@@ -226,9 +236,19 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
           {/* 3. Sticky enquiry card (desktop) */}
           <aside className="hidden lg:block" aria-label="Enquire">
             <div id="enquire" className="card sticky top-24 scroll-mt-24 p-5">
-              <p className="text-sm text-muted">Starting from</p>
-              <p className="text-2xl font-extrabold">{aedFull(p.startingPriceAED)}</p>
-              <p className="mb-4 text-sm text-muted">≈ {inrCr(p.startingPriceAED)} · {aedRange(p.priceRangeAED)}</p>
+              {pricePending ? (
+                <>
+                  <p className="text-sm text-muted">Launching soon</p>
+                  <p className="text-2xl font-extrabold">Price at launch</p>
+                  <p className="mb-4 text-sm text-muted">{p.priceNote ?? "Register to get the official price list first."}</p>
+                </>
+              ) : (
+                <>
+                  <p className="text-sm text-muted">Starting from</p>
+                  <p className="text-2xl font-extrabold">{aedFull(p.startingPriceAED)}</p>
+                  <p className="mb-4 text-sm text-muted">≈ {inrCr(p.startingPriceAED)} · {aedRange(p.priceRangeAED)}</p>
+                </>
+              )}
               <LeadForm compact projectSlug={p.slug} projectName={p.name} waMessage={waMsg} submitLabel={ctaLabel} />
               <div className="mt-3"><WhatsAppButton message={waMsg} label="Ask on WhatsApp" className="btn btn-wa w-full" context="enquiry-card" /></div>
             </div>
@@ -271,14 +291,14 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
           image: site.siteUrl + p.media.hero,
           brand: { "@type": "Brand", name: dev.name },
           category: "Residential off-plan property",
-          offers: {
+          ...(pricePending ? {} : { offers: {
             "@type": "AggregateOffer",
             priceCurrency: "AED",
             lowPrice: p.priceRangeAED[0],
             highPrice: p.priceRangeAED[1],
             availability: soldOut ? "https://schema.org/SoldOut" : p.status === "launching-soon" ? "https://schema.org/PreOrder" : "https://schema.org/InStock",
             seller: { "@type": "RealEstateAgent", name: site.operator },
-          },
+          } }),
         }}
       />
     </main>

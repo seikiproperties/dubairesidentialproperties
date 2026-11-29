@@ -1,4 +1,4 @@
-import type { PaymentPlan, ProjectStatus, UnitType } from "./types";
+import type { PaymentPlan, PendingField, ProjectStatus, UnitType } from "./types";
 import site from "../../content/site.json";
 
 export const UNIT_LABEL: Record<UnitType, string> = {
@@ -80,3 +80,11 @@ export const PRICE_BANDS = [
 export const BEDROOM_OPTIONS: { value: UnitType; label: string }[] = (
   ["studio", "1br", "2br", "3br", "4br", "5br", "townhouse", "villa"] as UnitType[]
 ).map((value) => ({ value, label: UNIT_LABEL[value] }));
+
+/** Labels that respect "pending" details (developer hasn't published them yet). */
+type Pendable = { pending?: PendingField[]; priceRangeAED: [number, number]; sizeRangeSqft: [number, number]; paymentPlan: PaymentPlan; expectedCompletion: { quarter: 1 | 2 | 3 | 4; year: number } };
+export const isPending = (p: { pending?: PendingField[] }, f: PendingField) => !!p.pending?.includes(f);
+export const priceText = (p: Pendable) => (isPending(p, "price") ? "Price at launch" : aedRange(p.priceRangeAED));
+export const sizeText = (p: Pendable) => (isPending(p, "sizes") ? "Sizes at launch" : sqftRange(p.sizeRangeSqft));
+export const planText = (p: Pendable) => (isPending(p, "plan") ? "At launch" : planLabel(p.paymentPlan));
+export const handoverText = (p: Pendable) => (isPending(p, "handover") ? "TBA" : handoverLabel(p.expectedCompletion));
