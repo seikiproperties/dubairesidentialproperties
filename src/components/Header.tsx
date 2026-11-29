@@ -3,7 +3,8 @@ import ShortlistLink from "./ShortlistLink";
 import MobileNav from "./MobileNav";
 
 export const NAV = [
-  { href: "/off-plan-projects/", label: "All launches" },
+  { href: "/new-launches/", label: "New launches" },
+  { href: "/off-plan-projects/", label: "All projects" },
   { href: "/areas/", label: "Areas" },
   { href: "/developers/", label: "Developers" },
   { href: "/about/", label: "About" },

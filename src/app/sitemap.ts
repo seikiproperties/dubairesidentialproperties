@@ -1,11 +1,12 @@
 import type { MetadataRoute } from "next";
 import { getAreas, getDevelopers, getProjects, site } from "@/lib/data";
+import { BUDGETS } from "@/lib/budgets";
 
 export const dynamic = "force-static";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const u = (p: string) => `${process.env.NEXT_PUBLIC_SITE_URL || site.siteUrl}${p}`;
-  const statics = ["/", "/off-plan-projects/", "/areas/", "/developers/", "/about/", "/contact/", "/privacy/", "/terms/", "/disclaimer/"];
+  const statics = ["/", "/new-launches/", "/guides/buy-dubai-property-from-india/", ...BUDGETS.map((b) => `/budget/${b.slug}/`), "/off-plan-projects/", "/areas/", "/developers/", "/about/", "/contact/", "/privacy/", "/terms/", "/disclaimer/"];
   return [
     ...statics.map((p) => ({ url: u(p), changeFrequency: "weekly" as const, priority: p === "/" ? 1 : 0.6 })),
     ...getProjects().map((p) => ({ url: u(`/projects/${p.slug}/`), lastModified: p.lastUpdated, changeFrequency: "weekly" as const, priority: p.status === "sold-out" ? 0.4 : 0.9 })),

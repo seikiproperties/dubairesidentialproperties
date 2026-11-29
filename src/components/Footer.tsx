@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { getAreas, getDevelopers, licenceDetails, site } from "@/lib/data";
 import { Wordmark } from "./Header";
+import { BUDGETS } from "@/lib/budgets";
 
 export default function Footer() {
   const areas = getAreas();
@@ -17,7 +18,10 @@ export default function Footer() {
         <FooterCol
           title="Company"
           links={[
-            { href: "/off-plan-projects/", label: "All launches" },
+            { href: "/new-launches/", label: "New launches" },
+            { href: "/off-plan-projects/", label: "All projects" },
+            ...BUDGETS.map((b) => ({ href: `/budget/${b.slug}/`, label: `Dubai property ${b.label.toLowerCase()}` })),
+            { href: "/guides/buy-dubai-property-from-india/", label: "Buying from India: guide" },
             { href: "/about/", label: "About" },
             { href: "/contact/", label: "Contact" },
             { href: "/privacy/", label: "Privacy policy" },
