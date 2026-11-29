@@ -3,7 +3,8 @@ import Link from "next/link";
 import { useState } from "react";
 
 const LINKS = [
-  { href: "/off-plan-projects/", label: "All launches" },
+  { href: "/new-launches/", label: "New launches" },
+  { href: "/off-plan-projects/", label: "All projects" },
   { href: "/areas/", label: "Areas" },
   { href: "/developers/", label: "Developers" },
   { href: "/about/", label: "About" },

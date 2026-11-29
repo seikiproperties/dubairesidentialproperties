@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
 import { getArea, getAreas, getDeveloper, getProject, getDevelopers, getProjects, newThisWeek, site, summaries, toSummary } from "@/lib/data";
@@ -9,6 +10,9 @@ import Faq from "@/components/Faq";
 import WhatsAppButton from "@/components/WhatsAppButton";
 import { HOME_FAQ } from "@/lib/home-faq";
 import { waDefaultMessage } from "@/lib/whatsapp";
+import { BUDGETS } from "@/lib/budgets";
+
+export const metadata: Metadata = { alternates: { canonical: "/" } };
 
 export default function Home() {
   const projects = getProjects();
@@ -100,7 +104,8 @@ export default function Home() {
 
       {/* 8. Chip rows */}
       <section className="container-x space-y-6 py-10" aria-label="Quick filters">
-        <ChipRow title="By budget" items={PRICE_BANDS.map((b) => ({ href: `/off-plan-projects/?price=${b.slug}`, label: b.label }))} />
+        <ChipRow title="By budget in rupees" items={BUDGETS.map((b) => ({ href: `/budget/${b.slug}/`, label: b.label }))} />
+        <ChipRow title="By budget in dirhams" items={PRICE_BANDS.map((b) => ({ href: `/off-plan-projects/?price=${b.slug}`, label: b.label }))} />
         <ChipRow title="By bedrooms" items={BEDROOM_OPTIONS.map((b) => ({ href: `/off-plan-projects/?beds=${b.value}`, label: b.label }))} />
         <ChipRow title="By handover year" items={years.map((y) => ({ href: `/off-plan-projects/?handover=${y}`, label: `Handover ${y}` }))} />
       </section>
