@@ -78,9 +78,11 @@ export async function handleLead(request: Request, env: LeadEnv): Promise<Respon
   // Brochure / floor-plan links are only created here, after a valid lead.
   const links = lead.projectSlug ? await downloadLinks(lead.projectSlug, downloadSecret(env)) : {};
 
+  // Never show "thank you" for a lead that goes nowhere: without the Sheet/email webhook,
+  // tell the visitor to use WhatsApp instead.
   if (!env.APPS_SCRIPT_URL) {
-    console.log("APPS_SCRIPT_URL not set — lead not forwarded", lead);
-    return json({ ok: true, forwarded: false, ...links });
+    console.error("APPS_SCRIPT_URL not set — lead NOT saved", JSON.stringify(lead));
+    return json({ error: "We couldn't send your request just now. Please message us on WhatsApp and we'll reply right away." }, 503);
   }
 
   const res = await fetch(env.APPS_SCRIPT_URL, {
