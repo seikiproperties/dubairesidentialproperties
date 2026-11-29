@@ -26,7 +26,7 @@ export default function Home() {
       ? site.heroAreas.map((s) => areas.find((a) => a.slug === s)).filter((a) => a !== undefined)
       : [...areas].sort((a, b) => live.filter((p) => p.area === b.slug).length - live.filter((p) => p.area === a.slug).length)
   ).slice(0, 6);
-  const years = [...new Set(live.map((p) => p.expectedCompletion.year))].sort();
+  const years = [...new Set(live.filter((p) => !p.pending?.includes("handover")).map((p) => p.expectedCompletion.year))].sort();
 
   const searchItems: SearchItem[] = [
     ...all.map((p) => ({ type: "Project" as const, name: p.name, sub: `${p.developerName} · ${p.areaName}`, href: `/projects/${p.slug}/` })),

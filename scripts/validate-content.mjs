@@ -39,6 +39,9 @@ for (const p of projects) {
   const pp = p.paymentPlan || {};
   const sum = (pp.downPct || 0) + (pp.constructionPct || 0) + (pp.onHandoverPct || 0) + (pp.postHandoverPct || 0);
   if (sum !== 100) e(`paymentPlan percentages add up to ${sum}, must be 100`);
+  const PENDING = ["price", "plan", "handover", "sizes"];
+  if ((p.pending || []).some((x) => !PENDING.includes(x))) e(`pending may only list ${PENDING.join(", ")}`);
+  if (!(p.pending || []).includes("sizes") && !(p.sizeRangeSqft?.[0] > 0)) e("sizeRangeSqft must be [min, max] (or add \"sizes\" to pending)");
   if (pp.postHandoverPct > 0 && !(pp.postHandoverMonths > 0)) e("postHandoverMonths required when postHandoverPct > 0");
   if ((p.highlights || []).length > 3) e("max 3 highlights");
   if ((p.amenities || []).length > 10) e("max 10 amenities");

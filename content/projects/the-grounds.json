@@ -1,0 +1,102 @@
+{
+  "name": "The Grounds",
+  "slug": "the-grounds",
+  "developer": "aldar-properties",
+  "area": "dubai-silicon-oasis",
+  "subCommunity": "Opposite Nad Al Sheba, near Dubai Silicon Oasis",
+  "status": "launching-soon",
+  "launchDate": "2026-11-29",
+  "expectedCompletion": {
+    "quarter": 4,
+    "year": 2030
+  },
+  "pending": [
+    "price",
+    "plan",
+    "handover",
+    "sizes"
+  ],
+  "priceNote": "Reported from about AED 3M; official price list at launch",
+  "startingPriceAED": 3000000,
+  "priceRangeAED": [
+    3000000,
+    3000000
+  ],
+  "unitTypes": [
+    "3br",
+    "4br",
+    "townhouse",
+    "villa"
+  ],
+  "units": [],
+  "sizeRangeSqft": [
+    0,
+    0
+  ],
+  "paymentPlan": {
+    "downPct": 20,
+    "constructionPct": 35,
+    "onHandoverPct": 45,
+    "postHandoverPct": 0,
+    "postHandoverMonths": 0,
+    "notes": ""
+  },
+  "highlights": [
+    "Aldar × Dubai Holding: Dubai's first \"vitality community\"",
+    "About 1,800 townhouses and villas in the first release",
+    "Launch expected in the first week of December 2026"
+  ],
+  "description": "The Grounds is Aldar's fourth community in Dubai, built in its joint venture with Dubai Holding. It sits in east Dubai near Dubai Silicon Oasis, on a plot of about 4 million sqm opposite Nad Al Sheba. Aldar calls it Dubai's first \"vitality community\": homes, shops, workspaces and green open space laid out so that walking, running and time outdoors are part of everyday life. Aldar's launch campaign shows landscaped parkland with a boardwalk for walking and running.\n\nThe first release is reported to be about 1,800 homes: 3 and 4 bedroom townhouses, 4 bedroom twin villas and 3 and 4 bedroom standalone villas. Across the whole master plan, Aldar has said it will build about 7,000 townhouses and up to 5,000 apartments, worth AED 30 billion, in phases over five to six years. Aldar Development's chief executive has said the community sits above the planned Dubai Metro Blue Line extension.\n\nAldar has not yet published the price list, payment plan or handover date. Brokers report prices from about AED 3 million for a 3 bedroom townhouse, and a 55/45 payment plan is circulating, but neither is official. The launch is expected in the first week of December 2026. Register now and we will send you the official price list, floor plans and payment plan as soon as Aldar releases them.\n\nAldar's earlier Dubai communities with Dubai Holding, Haven, Athlon and The Wilds, all sold out at launch.",
+  "amenities": [
+    "Landscaped parkland",
+    "Boardwalk and running paths",
+    "Green open spaces",
+    "Community retail",
+    "Workspaces",
+    "Schools planned in the wider community"
+  ],
+  "location": {
+    "lat": 25.135,
+    "lng": 55.37
+  },
+  "nearby": [],
+  "media": {
+    "hero": "/images/projects/the-grounds-1.webp",
+    "gallery": [
+      "/images/projects/the-grounds-1.webp"
+    ],
+    "floorPlans": [],
+    "videoUrl": "",
+    "virtualTourUrl": "",
+    "credit": "Placeholder artwork. Official Aldar renders will be added at launch."
+  },
+  "tags": [
+    "new"
+  ],
+  "faqs": [
+    {
+      "q": "Who is developing The Grounds?",
+      "a": "Aldar Properties, in its joint venture with Dubai Holding. Aldar handles design, sales, delivery and management."
+    },
+    {
+      "q": "Where is The Grounds?",
+      "a": "In east Dubai near Dubai Silicon Oasis, on a plot of about 4 million sqm opposite Nad Al Sheba. It is not inside Dubai Silicon Oasis itself."
+    },
+    {
+      "q": "What homes will The Grounds offer?",
+      "a": "The first release is reported to be about 1,800 homes: 3 and 4 bedroom townhouses, 4 bedroom twin villas and 3 and 4 bedroom standalone villas. The full master plan includes about 7,000 townhouses and up to 5,000 apartments."
+    },
+    {
+      "q": "What is the price and payment plan?",
+      "a": "Aldar has not published them yet. Brokers report prices from about AED 3 million and a 55/45 plan, but these are not official. Register and we will send the official price list at launch."
+    },
+    {
+      "q": "When does The Grounds launch?",
+      "a": "The launch is expected in the first week of December 2026."
+    }
+  ],
+  "marketingAuthorised": true,
+  "lastUpdated": "2026-11-29",
+  "reraProjectNo": "",
+  "internalNotes": "SOURCES: Aldar press release 6 Feb 2026 (plot ~4M sqm opposite Nad Al Sheba on D54 corridor, apartments/townhouses/villas, launch 2026); The National 14 Oct 2026 (Jonathan Emery: near DSO, large villa/townhouse community, sits above Blue Line extension); The National 27 Oct 2026 (7,000 townhouses + up to 5,000 apartments, AED 30bn GDV, phases over 5-6 years). Broker reports (ovation.ae, truhauz.com, luxuryeditions, uaeoffplanproperties) for 1,800 homes first release, unit mix, from ~AED 3M, 55/45 plan, launch first week Dec 2026 — NOT official. startingPriceAED 3M, completion Q4 2030 and plan 20/35/45 are PLACEHOLDERS for sorting only; hidden on the site via 'pending'. Map pin approximate. No official renders yet (aldar.com has no page as of 29 Nov 2026); hero is placeholder artwork. Replace all at launch."
+}
