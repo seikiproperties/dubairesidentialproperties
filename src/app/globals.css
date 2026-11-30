@@ -78,3 +78,10 @@ input, select, textarea { font: inherit; }
   .hero-slide, .hero-kenburns, .hero-ticker, .hero-pulse { animation: none; }
   .hero-slide:not(:first-child) { opacity: 0; }
 }
+
+/* ---- Project gallery slideshow ---- */
+@keyframes gallery-zoom { from { transform: scale(1) } to { transform: scale(1.08) } }
+@keyframes gallery-progress { from { width: 0 } to { width: 100% } }
+.gallery-zoom { animation: gallery-zoom 3.4s ease-out forwards; }
+.gallery-progress { animation: gallery-progress linear forwards; }
+@media (prefers-reduced-motion: reduce) { .gallery-zoom, .gallery-progress { animation: none; } }
