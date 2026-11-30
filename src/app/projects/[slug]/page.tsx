@@ -8,6 +8,7 @@ import Breadcrumbs from "@/components/Breadcrumbs";
 import StatusBadge from "@/components/StatusBadge";
 import Gallery from "@/components/Gallery";
 import EnquiryCard from "@/components/EnquiryCard";
+import LeadPopup from "@/components/LeadPopup";
 import LeadForm from "@/components/LeadForm";
 import WhatsAppButton from "@/components/WhatsAppButton";
 import FloorPlans from "@/components/FloorPlans";
@@ -248,6 +249,12 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
             </div>
           </aside>
         </div>
+
+        {auth && p.status !== "sold-out" && (
+          <LeadPopup slug={p.slug} name={p.name} developer={dev.name} area={area.name} image={p.media.hero}
+            priceLine={pricePending ? "Price list at launch" : `From ${aedFull(p.startingPriceAED)} · ≈ ${inrCr(p.startingPriceAED)}`}
+            waMessage={waMsg} ctaLabel={ctaLabel} />
+        )}
 
         {/* Mobile form */}
         <section id="enquire-m" className="mt-10 lg:hidden" aria-label="Enquire">
