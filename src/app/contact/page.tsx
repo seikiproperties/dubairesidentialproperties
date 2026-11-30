@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import EnquiryCard from "@/components/EnquiryCard";
 import LeadForm from "@/components/LeadForm";
 import WhatsAppButton from "@/components/WhatsAppButton";
 import { site, known, licenceDetails } from "@/lib/data";
@@ -29,9 +30,9 @@ export default function Contact() {
             {licenceDetails() && <div><dt className="font-bold text-navy">Licence</dt><dd>{licenceDetails()}</dd></div>}
           </dl>
         </div>
-        <div className="card p-6">
-          <LeadForm heading="Send an enquiry" waMessage={waDefaultMessage} submitLabel="Send enquiry" />
-        </div>
+        <EnquiryCard eyebrow="Talk to an advisor" title="Send an enquiry" sub="Tell us your budget and we'll share matching launches.">
+          <LeadForm waMessage={waDefaultMessage} submitLabel="Send enquiry" />
+        </EnquiryCard>
       </div>
     </main>
   );

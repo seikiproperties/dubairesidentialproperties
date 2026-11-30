@@ -7,6 +7,7 @@ import { waAreaMessage, waProjectMessage } from "@/lib/whatsapp";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import StatusBadge from "@/components/StatusBadge";
 import Gallery from "@/components/Gallery";
+import EnquiryCard from "@/components/EnquiryCard";
 import LeadForm from "@/components/LeadForm";
 import WhatsAppButton from "@/components/WhatsAppButton";
 import FloorPlans from "@/components/FloorPlans";
@@ -235,29 +236,24 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
 
           {/* 3. Sticky enquiry card (desktop) */}
           <aside className="hidden lg:block" aria-label="Enquire">
-            <div id="enquire" className="card sticky top-24 scroll-mt-24 p-5">
-              {pricePending ? (
-                <>
-                  <p className="text-sm text-muted">Launching soon</p>
-                  <p className="text-2xl font-extrabold">Price at launch</p>
-                  <p className="mb-4 text-sm text-muted">{p.priceNote ?? "Register to get the official price list first."}</p>
-                </>
-              ) : (
-                <>
-                  <p className="text-sm text-muted">Starting from</p>
-                  <p className="text-2xl font-extrabold">{aedFull(p.startingPriceAED)}</p>
-                  <p className="mb-4 text-sm text-muted">≈ {inrCr(p.startingPriceAED)} · {aedRange(p.priceRangeAED)}</p>
-                </>
-              )}
-              <LeadForm compact projectSlug={p.slug} projectName={p.name} waMessage={waMsg} submitLabel={ctaLabel} />
-              <div className="mt-3"><WhatsAppButton message={waMsg} label="Ask on WhatsApp" className="btn btn-wa w-full" context="enquiry-card" /></div>
+            <div id="enquire" className="sticky top-24 scroll-mt-24">
+              <EnquiryCard
+                eyebrow={pricePending ? "Launching soon" : "Starting from"}
+                title={pricePending ? "Price at launch" : aedFull(p.startingPriceAED)}
+                sub={pricePending ? (p.priceNote ?? "Register to get the official price list first.") : <>≈ {inrCr(p.startingPriceAED)} · {aedRange(p.priceRangeAED)}</>}
+              >
+                <LeadForm compact projectSlug={p.slug} projectName={p.name} waMessage={waMsg} submitLabel={ctaLabel} />
+                <div className="mt-3"><WhatsAppButton message={waMsg} label="Ask on WhatsApp" className="btn btn-wa w-full" context="enquiry-card" /></div>
+              </EnquiryCard>
             </div>
           </aside>
         </div>
 
         {/* Mobile form */}
-        <section id="enquire-m" className="mt-10 rounded-xl border border-sand-200 p-5 lg:hidden" aria-label="Enquire">
-          <LeadForm projectSlug={p.slug} projectName={p.name} waMessage={waMsg} submitLabel={ctaLabel} heading={ctaLabel} />
+        <section id="enquire-m" className="mt-10 lg:hidden" aria-label="Enquire">
+          <EnquiryCard eyebrow={p.name} title={ctaLabel} sub={pricePending ? "Be first to get the official price list." : <>From {aedFull(p.startingPriceAED)} · ≈ {inrCr(p.startingPriceAED)}</>}>
+            <LeadForm projectSlug={p.slug} projectName={p.name} waMessage={waMsg} submitLabel={ctaLabel} />
+          </EnquiryCard>
         </section>
 
         {/* 12. Similar */}
