@@ -1,3 +1,4 @@
+import { ALL_BUDGETS } from "./budget-options";
 /**
  * Lead webhook logic shared by both hosts:
  *  - Vercel:      src/app/api/lead/route.vercel.ts
@@ -20,7 +21,7 @@ const json = (body: unknown, status = 200) =>
 
 const str = (v: unknown, max = 300) => (typeof v === "string" ? v.trim().slice(0, max) : "");
 
-const BUDGETS = ["Under AED 1M", "AED 1–2M", "AED 2–5M", "AED 5M+", ""];
+const BUDGETS = [...ALL_BUDGETS, ""];
 const TIMELINES = ["0–3 months", "3–6 months", "6+ months", ""];
 
 export async function handleLead(request: Request, env: LeadEnv): Promise<Response> {
@@ -42,7 +43,7 @@ export async function handleLead(request: Request, env: LeadEnv): Promise<Respon
     phone: str(body.phone, 20),
     whatsapp: body.whatsapp === true ? "yes" : "no",
     email: str(body.email, 120),
-    budget: str(body.budget, 20),
+    budget: str(body.budget, 24),
     timeline: str(body.timeline, 20),
     preferredAreas: str(body.preferredAreas, 300),
     consent: str(body.consent, 40),
