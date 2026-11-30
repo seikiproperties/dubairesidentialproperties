@@ -77,6 +77,7 @@ export default function LeadForm({ projectSlug, projectName, waMessage, submitLa
         try { localStorage.setItem(floorPlanKey(projectSlug), JSON.stringify({ url: data.floorPlanUrl, exp: Date.now() + 23 * 3600_000 })); } catch {}
       }
       setState("done");
+      try { localStorage.setItem("drp_lead_sent", String(Date.now())); } catch {}
       track("form_submit", { project: projectSlug ?? "", budget: payload.budget, timeline: payload.timeline });
       if (projectSlug) {
         try { localStorage.setItem(unlockKey(projectSlug), "1"); } catch {}
