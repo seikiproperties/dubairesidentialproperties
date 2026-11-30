@@ -6,6 +6,8 @@ import { BEDROOM_OPTIONS, PRICE_BANDS } from "@/lib/format";
 import Rail from "@/components/Rail";
 import HeroSearch, { type SearchItem } from "@/components/HeroSearch";
 import FeaturedHero from "@/components/FeaturedHero";
+import EnquiryCard from "@/components/EnquiryCard";
+import LeadForm from "@/components/LeadForm";
 import Faq from "@/components/Faq";
 import WhatsAppButton from "@/components/WhatsAppButton";
 import { HOME_FAQ } from "@/lib/home-faq";
@@ -146,6 +148,31 @@ export default function Home() {
               <p className="mt-1 text-sm text-charcoal/80">{d}</p>
             </div>
           ))}
+        </div>
+      </section>
+
+      {/* 11b. Enquiry: two columns on desktop (why + form), stacked on mobile */}
+      <section id="enquire" className="scroll-mt-24 bg-sand/60 py-14">
+        <div className="container-x grid items-center gap-10 lg:grid-cols-[minmax(0,1fr)_440px]">
+          <div>
+            <h2 className="text-3xl font-extrabold leading-tight text-navy sm:text-4xl">Get the price list for any Dubai launch</h2>
+            <p className="mt-3 max-w-xl text-lg text-charcoal/85">Tell us your budget and timeline. An advisor sends you the latest prices, floor plans and payment plans for the launches that fit, on WhatsApp or email.</p>
+            <ul className="mt-6 space-y-3">
+              {[
+                ["Launch prices first", "Price lists and EOI details as soon as developers release them."],
+                ["Prices in rupees and dirhams", "Every option worked out in ₹ crore, with the payment plan in instalments."],
+                ["Help paying from India", "We walk you through LRS remittances, TCS and booking, step by step."],
+              ].map(([t, d]) => (
+                <li key={t} className="flex gap-3">
+                  <span aria-hidden className="mt-1 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-gold text-sm font-bold text-navy">✓</span>
+                  <span><strong className="text-navy">{t}.</strong> <span className="text-charcoal/80">{d}</span></span>
+                </li>
+              ))}
+            </ul>
+          </div>
+          <EnquiryCard eyebrow="Free · no obligation" title="Request price lists" sub="Takes about 20 seconds.">
+            <LeadForm waMessage={waDefaultMessage} submitLabel="Send me price lists" compact />
+          </EnquiryCard>
         </div>
       </section>
 
