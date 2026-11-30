@@ -62,3 +62,19 @@ input, select, textarea { font: inherit; }
 .field:focus { outline: 2px solid var(--color-gold); outline-offset: 1px; border-color: transparent; }
 
 .leaflet-container { font-family: var(--font-sans); }
+
+/* ---- Featured project hero motion ---- */
+@keyframes hero-fade { 0% { opacity: 0 } 5% { opacity: 1 } 25% { opacity: 1 } 30% { opacity: 0 } 100% { opacity: 0 } }
+@keyframes hero-kb { from { transform: scale(1.02) translate(0, 0) } to { transform: scale(1.12) translate(-2%, -1.5%) } }
+@keyframes hero-ticker { from { transform: translateX(0) } to { transform: translateX(-50%) } }
+@keyframes hero-pulse { 0%, 100% { box-shadow: 0 0 0 0 rgba(184,147,90,.6) } 50% { box-shadow: 0 0 0 6px rgba(184,147,90,0) } }
+.hero-slide { opacity: 0; animation: hero-fade 24s linear infinite; }
+.hero-slide:first-child { opacity: 1; }
+.hero-kenburns { animation: hero-kb 12s ease-in-out infinite alternate; will-change: transform; }
+.hero-ticker { animation: hero-ticker 40s linear infinite; }
+.group:hover .hero-ticker { animation-play-state: paused; }
+.hero-pulse { animation: hero-pulse 2.4s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) {
+  .hero-slide, .hero-kenburns, .hero-ticker, .hero-pulse { animation: none; }
+  .hero-slide:not(:first-child) { opacity: 0; }
+}
