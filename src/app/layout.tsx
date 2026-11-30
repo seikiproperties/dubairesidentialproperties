@@ -2,6 +2,8 @@ import type { Metadata, Viewport } from "next";
 import "@fontsource-variable/manrope";
 import "./globals.css";
 import Header from "@/components/Header";
+import SiteEnquiry from "@/components/SiteEnquiry";
+import { waDefaultMessage } from "@/lib/whatsapp";
 import Footer from "@/components/Footer";
 import WhatsAppFloat from "@/components/WhatsAppFloat";
 import Analytics from "@/components/Analytics";
@@ -30,6 +32,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:left-2 focus:top-2 focus:z-50 focus:rounded focus:bg-white focus:p-2">Skip to content</a>
         <Header />
         <div id="main" className="flex-1">{children}</div>
+        <SiteEnquiry waMessage={waDefaultMessage} />
         <Footer />
         <WhatsAppFloat />
         <AttributionInit />

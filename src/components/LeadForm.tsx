@@ -3,6 +3,7 @@ import { useCallback, useId, useState } from "react";
 import { getCountryCallingCode, parsePhoneNumberFromString, type CountryCode } from "libphonenumber-js/min";
 import Turnstile, { turnstileEnabled } from "./Turnstile";
 import WhatsAppButton from "./WhatsAppButton";
+import { BUDGET_OPTIONS, CURRENCIES, type Currency } from "@/lib/budget-options";
 import { getAttribution } from "./utm";
 import { track } from "@/lib/analytics";
 
@@ -36,6 +37,8 @@ interface Props {
 export default function LeadForm({ projectSlug, projectName, waMessage, submitLabel = "Get price list & floor plans", heading, compact }: Props) {
   const uid = useId();
   const [country, setCountry] = useState<CountryCode>("IN");
+  const [currency, setCurrency] = useState<Currency>("INR");
+  const [budget, setBudget] = useState("");
   const [touched, setTouched] = useState(false);
   const [token, setToken] = useState("");
   const [state, setState] = useState<"idle" | "sending" | "done" | "error">("idle");
@@ -129,13 +132,18 @@ export default function LeadForm({ projectSlug, projectName, waMessage, submitLa
         <label htmlFor={f("email")} className="mb-1 block text-sm font-semibold">Email</label>
         <input id={f("email")} name="email" type="email" required autoComplete="email" className="field" />
       </div>
-      <div className={`grid gap-3 ${compact ? "" : "sm:grid-cols-2"}`}>
+      <div className="grid gap-3">
         <div>
           <label htmlFor={f("budget")} className="mb-1 block text-sm font-semibold">Budget</label>
-          <select id={f("budget")} name="budget" required className="field" defaultValue="">
-            <option value="" disabled>Select</option>
-            <option>Under AED 1M</option><option>AED 1–2M</option><option>AED 2–5M</option><option>AED 5M+</option>
-          </select>
+          <div className="flex gap-2">
+            <select aria-label="Currency" value={currency} onChange={(e) => { setCurrency(e.target.value as Currency); setBudget(""); }} className="field !w-[5.5rem] shrink-0">
+              {CURRENCIES.map((c) => <option key={c}>{c}</option>)}
+            </select>
+            <select id={f("budget")} name="budget" required className="field min-w-0" value={budget} onChange={(e) => setBudget(e.target.value)}>
+              <option value="" disabled>Select</option>
+              {BUDGET_OPTIONS[currency].map((o) => <option key={o}>{o}</option>)}
+            </select>
+          </div>
         </div>
         <div>
           <label htmlFor={f("timeline")} className="mb-1 block text-sm font-semibold">Timeline</label>
