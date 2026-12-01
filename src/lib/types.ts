@@ -30,7 +30,7 @@ export interface Project {
   expectedCompletion: { quarter: 1 | 2 | 3 | 4; year: number };
   /** Details the developer hasn't published yet. The matching JSON values are placeholders and are never shown. */
   pending?: PendingField[];
-  /** Short line shown under "Price at launch", e.g. "Reported from about AED 3M". */
+  /** Optional short line shown under "Price at launch". */
   priceNote?: string;
   startingPriceAED: number;
   priceRangeAED: [number, number];

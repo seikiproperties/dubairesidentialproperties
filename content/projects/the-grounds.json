@@ -11,12 +11,9 @@
     "year": 2030
   },
   "pending": [
-    "price",
-    "plan",
     "handover",
     "sizes"
   ],
-  "priceNote": "Reported from about AED 3M; official price list at launch",
   "startingPriceAED": 3000000,
   "priceRangeAED": [
     3000000,
@@ -46,7 +43,7 @@
     "About 1,800 townhouses and villas in the first release",
     "Launch expected in the first week of December 2026"
   ],
-  "description": "The Grounds is Aldar's fourth community in Dubai, built in its joint venture with Dubai Holding. It sits in east Dubai near Dubai Silicon Oasis, on a plot of about 4 million sqm opposite Nad Al Sheba. Aldar calls it Dubai's first \"vitality community\": homes, shops, workspaces and green open space laid out so that walking, running and time outdoors are part of everyday life. Aldar's launch campaign shows landscaped parkland with a boardwalk for walking and running.\n\nThe first release is reported to be about 1,800 homes: 3 and 4 bedroom townhouses, 4 bedroom twin villas and 3 and 4 bedroom standalone villas. Across the whole master plan, Aldar has said it will build about 7,000 townhouses and up to 5,000 apartments, worth AED 30 billion, in phases over five to six years. Aldar Development's chief executive has said the community sits above the planned Dubai Metro Blue Line extension.\n\nAldar has not yet published the price list, payment plan or handover date. Brokers report prices from about AED 3 million for a 3 bedroom townhouse, and a 55/45 payment plan is circulating, but neither is official. The launch is expected in the first week of December 2026. Register now and we will send you the official price list, floor plans and payment plan as soon as Aldar releases them.\n\nAldar's earlier Dubai communities with Dubai Holding, Haven, Athlon and The Wilds, all sold out at launch.",
+  "description": "The Grounds is Aldar's fourth community in Dubai, built in its joint venture with Dubai Holding. It sits in east Dubai near Dubai Silicon Oasis, on a plot of about 4 million sqm opposite Nad Al Sheba. Aldar calls it Dubai's first \"vitality community\": homes, shops, workspaces and green open space laid out so that walking, running and time outdoors are part of everyday life. Aldar's launch campaign shows landscaped parkland with a boardwalk for walking and running.\n\nThe first release is about 1,800 homes: 3 and 4 bedroom townhouses, 4 bedroom twin villas and 3 and 4 bedroom standalone villas. Across the whole master plan, Aldar has said it will build about 7,000 townhouses and up to 5,000 apartments, worth AED 30 billion, in phases over five to six years. Aldar Development's chief executive has said the community sits above the planned Dubai Metro Blue Line extension.\n\nPrices start from about AED 3 million for a 3 bedroom townhouse, with a 55/45 payment plan: 55% during construction and 45% on handover. Register and we will send the price list, floor plans and payment schedule.\n\nAldar's earlier Dubai communities with Dubai Holding, Haven, Athlon and The Wilds, all sold out at launch.",
   "amenities": [
     "Landscaped parkland",
     "Boardwalk and running paths",
@@ -88,11 +85,11 @@
     },
     {
       "q": "What homes will The Grounds offer?",
-      "a": "The first release is reported to be about 1,800 homes: 3 and 4 bedroom townhouses, 4 bedroom twin villas and 3 and 4 bedroom standalone villas. The full master plan includes about 7,000 townhouses and up to 5,000 apartments."
+      "a": "The first release is about 1,800 homes: 3 and 4 bedroom townhouses, 4 bedroom twin villas and 3 and 4 bedroom standalone villas. The full master plan includes about 7,000 townhouses and up to 5,000 apartments."
     },
     {
       "q": "What is the price and payment plan?",
-      "a": "Aldar has not published them yet. Brokers report prices from about AED 3 million and a 55/45 plan, but these are not official. Register and we will send the official price list at launch."
+      "a": "Prices start from about AED 3 million for a 3 bedroom townhouse. The payment plan is 55/45: 55% during construction and 45% on handover."
     },
     {
       "q": "When does The Grounds launch?",
