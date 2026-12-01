@@ -104,7 +104,7 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
         <div className="mt-5 lg:grid lg:grid-cols-[1fr_360px] lg:gap-8">
           <div className="min-w-0 space-y-10">
             <div>
-              <Gallery images={p.media.gallery.length ? p.media.gallery : [p.media.hero]} name={p.name} />
+              <Gallery images={p.media.gallery.length ? p.media.gallery : [p.media.hero]} name={p.name} note={p.media.imageNote} />
               {p.media.credit && <p className="mt-1 text-xs text-muted">{p.media.credit} Images are artist&rsquo;s impressions.</p>}
             </div>
 

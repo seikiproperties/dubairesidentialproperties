@@ -50,6 +50,8 @@ export interface Project {
     brochurePdf?: string;
     floorPlanPdf?: string;
     credit?: string;
+    /** Short line overlaid on every image, e.g. "For representation purposes only". */
+    imageNote?: string;
     videoUrl?: string;
     virtualTourUrl?: string;
   };
@@ -130,6 +132,7 @@ export interface ProjectSummary {
   /** "AED 1.2M – 3M", or "Price at launch" when pending. */
   priceLabel: string;
   sizeLabel: string;
+  imageNote?: string;
   unitTypes: UnitType[];
   sizeRangeSqft: [number, number];
   planLabel: string;

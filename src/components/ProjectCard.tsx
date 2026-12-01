@@ -15,7 +15,8 @@ export default function ProjectCard({ p, layout = "grid", priority = false }: { 
           <StatusBadge status={p.status} />
           {p.sample && <span className="rounded-full bg-white/90 px-2 py-1 text-[10px] font-bold uppercase tracking-wide text-charcoal">Sample</span>}
         </div>
-        <div className="absolute right-3 top-3 z-[2]"><ShortlistHeart slug={p.slug} name={p.name} /></div>
+        {p.imageNote && <span className="pointer-events-none absolute bottom-2 right-2 z-[3] rounded bg-black/45 px-1.5 py-0.5 text-[10px] text-white/90">{p.imageNote}</span>}
+          <div className="absolute right-3 top-3 z-[2]"><ShortlistHeart slug={p.slug} name={p.name} /></div>
       </div>
       <div className="flex flex-1 flex-col p-4">
         <h3 className="text-lg font-bold text-navy leading-snug">
