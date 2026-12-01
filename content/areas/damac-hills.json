@@ -1,0 +1,27 @@
+{
+  "slug": "damac-hills",
+  "name": "DAMAC Hills",
+  "location": {
+    "lat": 25.0247,
+    "lng": 55.247
+  },
+  "snapshot": "DAMAC Hills is DAMAC's established gated golf community in Dubailand, built around the Trump International Golf Club Dubai. It has been lived in for years, with parks, schools, shops and sports facilities already running. It sits on Umm Suqeim Road (D63) between Al Khail Road and Sheikh Mohammed Bin Zayed Road.",
+  "whoItSuits": [
+    "Investors who want an off-plan entry price in a community that is already finished",
+    "Families who want golf-course greenery and schools nearby",
+    "Rental investors targeting studios and 1 BRs"
+  ],
+  "connectivity": [
+    "Umm Suqeim Road (D63)",
+    "Al Khail Road (E44)",
+    "Sheikh Mohammed Bin Zayed Road (E311)"
+  ],
+  "landmarks": [
+    "Trump International Golf Club Dubai",
+    "Dubai Hills Mall",
+    "Global Village",
+    "Al Barsha South"
+  ],
+  "hero": "/images/projects/damac-lilac-hero.webp",
+  "relatedInsights": []
+}
