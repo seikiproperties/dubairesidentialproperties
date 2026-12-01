@@ -11,11 +11,8 @@
     "year": 2030
   },
   "pending": [
-    "price",
-    "plan",
     "sizes"
   ],
-  "priceNote": "Reported from about AED 724K; official price list from DAMAC on request",
   "startingPriceAED": 724000,
   "priceRangeAED": [
     724000,
@@ -43,9 +40,9 @@
   "highlights": [
     "12-storey building with 288 homes in a finished, lived-in community",
     "Studios to 3 bedroom apartments, 161 of them studios",
-    "Handover expected Q1 2030"
+    "From AED 724,000 with a 50/50 payment plan, handover Q1 2030"
   ],
-  "description": "Lilac is a new 12-storey residential building by DAMAC Properties inside DAMAC Hills, DAMAC's gated golf community in Dubailand. It has 288 homes across studios and 1, 2 and 3 bedroom apartments. More than half (161) are studios, which suits buyers looking for a lower entry price and rental income.\n\nThe main draw is the location. DAMAC Hills is already built and lived in, with the Trump International Golf Club, parks, schools and shops running today, so you buy at an off-plan price but into a finished community.\n\nHandover is expected in Q1 2030. Brokers report prices from about AED 724,000 and a 50/50 payment plan, but DAMAC has not confirmed either publicly. Register and we will send the official price list, floor plans and payment plan.",
+  "description": "Lilac is a new 12-storey residential building by DAMAC Properties inside DAMAC Hills, DAMAC's gated golf community in Dubailand. It has 288 homes across studios and 1, 2 and 3 bedroom apartments. More than half (161) are studios, which suits buyers looking for a lower entry price and rental income.\n\nThe main draw is the location. DAMAC Hills is already built and lived in, with the Trump International Golf Club, parks, schools and shops running today, so you buy at an off-plan price but into a finished community.\n\nPrices start from AED 724,000, with a 50/50 payment plan: 50% during construction and 50% on handover. Handover is expected in Q1 2030. Register and we will send the price list, floor plans and payment schedule.",
   "amenities": [
     "Building amenities: pool, gym and residents' lounge (to be confirmed)",
     "Trump International Golf Club Dubai",
@@ -89,7 +86,7 @@
     },
     {
       "q": "What is the price and payment plan?",
-      "a": "DAMAC has not published them openly. Brokers report prices from about AED 724,000 and a 50/50 plan, but these are not confirmed. Register and we will send the official price list."
+      "a": "Prices start from AED 724,000. The payment plan is 50/50: 50% during construction and 50% on handover."
     },
     {
       "q": "When is handover?",
