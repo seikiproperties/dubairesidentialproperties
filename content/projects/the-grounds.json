@@ -63,12 +63,16 @@
   "media": {
     "hero": "/images/projects/the-grounds-1.webp",
     "gallery": [
-      "/images/projects/the-grounds-1.webp"
+      "/images/projects/the-grounds-1.webp",
+      "/images/projects/the-grounds-2.webp",
+      "/images/projects/the-grounds-3.webp",
+      "/images/projects/the-grounds-4.webp"
     ],
     "floorPlans": [],
     "videoUrl": "",
     "virtualTourUrl": "",
-    "credit": "Placeholder artwork. Official Aldar renders will be added at launch."
+    "credit": "Images © Aldar. For representation purposes only.",
+    "imageNote": "For representation purposes only"
   },
   "tags": [
     "new"

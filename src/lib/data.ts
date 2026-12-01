@@ -85,6 +85,7 @@ export function toSummary(p: Project): ProjectSummary {
     hasPostHandover: p.paymentPlan.postHandoverPct > 0,
     tags: p.tags,
     hero: cardImage(p.media.hero),
+    imageNote: p.media.imageNote,
     location: p.location,
     sample: p.sample,
   };

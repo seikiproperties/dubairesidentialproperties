@@ -7,7 +7,7 @@ const STEP_MS = 2600;
 /** Project gallery. The main view opens as a quick slideshow of every image (cross-fade + slow zoom).
  *  The first thumbnail ("All") is that slideshow; picking another thumbnail stops on that image.
  *  Visitors with reduced-motion settings get a still first image. */
-export default function Gallery({ images, name }: { images: string[]; name: string }) {
+export default function Gallery({ images, name, note }: { images: string[]; name: string; note?: string }) {
   const [i, setI] = useState(0);
   const [auto, setAuto] = useState(images.length > 1);
   const [hover, setHover] = useState(false);
@@ -35,6 +35,7 @@ export default function Gallery({ images, name }: { images: string[]; name: stri
               className={`object-cover ${auto && n === i ? "gallery-zoom" : ""}`} />
           </div>
         ))}
+        {note && <span className="pointer-events-none absolute left-3 top-3 z-[3] rounded bg-black/45 px-2 py-0.5 text-[11px] text-white/90">{note}</span>}
         {images.length > 1 && (
           <>
             <div className="absolute inset-x-0 bottom-0 flex gap-1.5 p-3" aria-hidden>

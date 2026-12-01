@@ -36,6 +36,7 @@ export default function FeaturedHero({ p, developer, area }: { p: Project; devel
       <Link href={href} aria-label={`View ${p.name} by ${developer}`} className="absolute inset-0 z-[1] rounded-2xl focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold" />
       <div aria-hidden className="pointer-events-none absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-navy via-navy/60 to-transparent" />
 
+      {p.media.imageNote && <span className="pointer-events-none absolute right-4 top-4 z-[2] rounded bg-black/45 px-2 py-0.5 text-[11px] text-white/90">{p.media.imageNote}</span>}
       <div className="pointer-events-none absolute left-4 top-4 flex gap-2">
         <span className="rounded-full bg-white/95 px-2.5 py-1 text-[11px] font-bold text-navy">Featured</span>
         <span className="hero-pulse rounded-full bg-gold px-2.5 py-1 text-[11px] font-bold text-navy">{STATUS_LABEL[p.status]}</span>
