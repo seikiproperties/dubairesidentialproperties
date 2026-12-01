@@ -37,11 +37,11 @@ export default function NewsTicker() {
     </ul>
   );
   return (
-    <section aria-label="Latest Dubai launch news" className="news-strip relative flex items-stretch overflow-hidden border-y border-white/10 bg-navy-700 text-sm">
-      <h2 className="relative z-10 flex shrink-0 items-center gap-2 bg-gold px-4 py-2.5 font-bold text-navy">
+    <section aria-label="Latest Dubai launch news" className="news-strip relative flex items-stretch overflow-hidden border-y border-white/10 bg-navy-700 text-base sm:text-[17px]">
+      <h2 className="relative z-10 flex shrink-0 items-center gap-2 bg-gold px-5 py-3 font-bold text-navy">
         <span aria-hidden className="news-dot h-2 w-2 rounded-full bg-navy" /> Latest
       </h2>
-      <div className="relative min-w-0 flex-1 overflow-hidden py-2.5">
+      <div className="relative min-w-0 flex-1 overflow-hidden py-3">
         <div className="news-track flex w-max">{row(0)}{row(1)}</div>
         <div aria-hidden className="pointer-events-none absolute inset-y-0 left-0 w-8 bg-gradient-to-r from-navy-700 to-transparent" />
         <div aria-hidden className="pointer-events-none absolute inset-y-0 right-0 w-12 bg-gradient-to-l from-navy-700 to-transparent" />
