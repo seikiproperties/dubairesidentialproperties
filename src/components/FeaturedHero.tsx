@@ -19,8 +19,8 @@ export default function FeaturedHero({ p, developer, area }: { p: Project; devel
       : p.units?.length
         ? p.units!.map((u) => `${UNIT_LABEL[u.type]} from AED ${aedShort(u.startingPriceAED)}`)
         : [`From AED ${aedShort(p.startingPriceAED)}`]),
-    `${planText(p)} payment plan`,
-    `Handover ${handoverText(p)}`,
+    ...(isPending(p, "plan") ? [] : [`${planText(p)} payment plan`]),
+    ...(isPending(p, "handover") ? [] : [`Handover ${handoverText(p)}`]),
     ...p.highlights,
   ];
 
@@ -48,7 +48,7 @@ export default function FeaturedHero({ p, developer, area }: { p: Project; devel
               {p.name}
             </h2>
             <p className="mt-0.5 truncate text-sm text-sand/85">
-              {isPending(p, "price") ? "Price at launch" : <span className="font-bold text-white">From AED {aedShort(p.startingPriceAED)}</span>} · {planText(p)}
+              {isPending(p, "price") ? <span className="font-bold text-white">Price list at launch · {area}</span> : <><span className="font-bold text-white">From AED {aedShort(p.startingPriceAED)}</span> · {planText(p)}</>}
             </p>
           </div>
           <Link href={`${href}#enquire`} className="pointer-events-auto btn btn-gold relative z-[2] shrink-0 !px-4 !py-2 text-sm">Price list</Link>

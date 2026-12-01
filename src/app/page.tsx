@@ -6,6 +6,7 @@ import { BEDROOM_OPTIONS, PRICE_BANDS } from "@/lib/format";
 import Rail from "@/components/Rail";
 import HeroSearch, { type SearchItem } from "@/components/HeroSearch";
 import FeaturedHero from "@/components/FeaturedHero";
+import FeaturedCarousel from "@/components/FeaturedCarousel";
 import NewsTicker from "@/components/NewsTicker";
 import EnquiryCard from "@/components/EnquiryCard";
 import LeadForm from "@/components/LeadForm";
@@ -23,10 +24,14 @@ export default function Home() {
   const devs = getDevelopers();
   const all = summaries();
   const live = projects.filter((p) => p.status !== "sold-out");
-  const featured =
-    (site.featuredProject && getProject(site.featuredProject)) ||
-    live.find((p) => p.tags.includes("featured")) ||
-    live[0];
+  const featuredList = (site.featuredProjects?.length ? site.featuredProjects : [site.featuredProject])
+    .map((slug) => (slug ? getProject(slug) : undefined))
+    .filter((p): p is NonNullable<typeof p> => !!p && p.status !== "sold-out")
+    .slice(0, 4);
+  if (!featuredList.length) {
+    const f = live.find((p) => p.tags.includes("featured")) || live[0];
+    if (f) featuredList.push(f);
+  }
   // Six area buttons under the search: the list in site.json, else the areas with the most live projects.
   const heroAreas = (
     site.heroAreas?.length
@@ -61,8 +66,12 @@ export default function Home() {
               </div>
             </div>
           </div>
-          {featured && (
-            <FeaturedHero p={featured} developer={getDeveloper(featured.developer)?.name ?? ""} area={getArea(featured.area)?.name ?? ""} />
+          {featuredList.length > 0 && (
+            <FeaturedCarousel names={featuredList.map((f) => `${f.name} · ${getDeveloper(f.developer)?.name ?? ""}`)}>
+              {featuredList.map((f) => (
+                <FeaturedHero key={f.slug} p={f} developer={getDeveloper(f.developer)?.name ?? ""} area={getArea(f.area)?.name ?? ""} />
+              ))}
+            </FeaturedCarousel>
           )}
         </div>
       </section>

@@ -124,3 +124,5 @@ input, select, textarea { font: inherit; }
   .news-track { animation: none; overflow-x: auto; }
   .news-dot { animation: none; }
 }
+@keyframes featured-progress { from { transform: scaleX(0) } to { transform: scaleX(1) } }
+.featured-progress { transform-origin: left; animation: featured-progress linear forwards; }

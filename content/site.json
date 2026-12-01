@@ -3,6 +3,7 @@
   "operator": "Dubai Residential",
   "siteUrl": "https://dubairesidentialproperties.com",
   "featuredProject": "the-arts-district",
+  "featuredProjects": ["the-arts-district", "the-grounds"],
   "heroAreas": ["dubai-hills-estate", "dubai-creek-harbour", "sobha-sanctuary", "damac-islands", "emaar-south", "the-valley"],
   "legalEntityName": "",
   "orn": "ORN-PLACEHOLDER",
