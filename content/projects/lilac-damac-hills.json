@@ -1,0 +1,100 @@
+{
+  "name": "Lilac",
+  "slug": "lilac-damac-hills",
+  "developer": "damac-properties",
+  "area": "damac-hills",
+  "subCommunity": "DAMAC Hills, Dubailand",
+  "status": "launching-soon",
+  "launchDate": "2026-12-01",
+  "expectedCompletion": {
+    "quarter": 1,
+    "year": 2030
+  },
+  "pending": [
+    "price",
+    "plan",
+    "sizes"
+  ],
+  "priceNote": "Reported from about AED 724K; official price list from DAMAC on request",
+  "startingPriceAED": 724000,
+  "priceRangeAED": [
+    724000,
+    724000
+  ],
+  "unitTypes": [
+    "studio",
+    "1br",
+    "2br",
+    "3br"
+  ],
+  "units": [],
+  "sizeRangeSqft": [
+    0,
+    0
+  ],
+  "paymentPlan": {
+    "downPct": 20,
+    "constructionPct": 30,
+    "onHandoverPct": 50,
+    "postHandoverPct": 0,
+    "postHandoverMonths": 0,
+    "notes": ""
+  },
+  "highlights": [
+    "12-storey building with 288 homes in a finished, lived-in community",
+    "Studios to 3 bedroom apartments, 161 of them studios",
+    "Handover expected Q1 2030"
+  ],
+  "description": "Lilac is a new 12-storey residential building by DAMAC Properties inside DAMAC Hills, DAMAC's gated golf community in Dubailand. It has 288 homes across studios and 1, 2 and 3 bedroom apartments. More than half (161) are studios, which suits buyers looking for a lower entry price and rental income.\n\nThe main draw is the location. DAMAC Hills is already built and lived in, with the Trump International Golf Club, parks, schools and shops running today, so you buy at an off-plan price but into a finished community.\n\nHandover is expected in Q1 2030. Brokers report prices from about AED 724,000 and a 50/50 payment plan, but DAMAC has not confirmed either publicly. Register and we will send the official price list, floor plans and payment plan.",
+  "amenities": [
+    "Building amenities: pool, gym and residents' lounge (to be confirmed)",
+    "Trump International Golf Club Dubai",
+    "Parks and running tracks",
+    "Schools and retail within DAMAC Hills"
+  ],
+  "location": {
+    "lat": 25.0247,
+    "lng": 55.247
+  },
+  "nearby": [],
+  "media": {
+    "hero": "/images/projects/damac-lilac-hero.webp",
+    "gallery": [
+      "/images/projects/damac-lilac-hero.webp"
+    ],
+    "floorPlans": [],
+    "videoUrl": "",
+    "virtualTourUrl": "",
+    "credit": "",
+    "imageNote": ""
+  },
+  "tags": [
+    "new"
+  ],
+  "faqs": [
+    {
+      "q": "Who is developing Lilac?",
+      "a": "DAMAC Properties, the developer of the DAMAC Hills community itself."
+    },
+    {
+      "q": "Where is Lilac?",
+      "a": "Inside DAMAC Hills in Dubailand, the gated community around the Trump International Golf Club Dubai."
+    },
+    {
+      "q": "What homes does Lilac offer?",
+      "a": "288 apartments in a 12-storey building: studios and 1, 2 and 3 bedroom units. 161 of them are studios."
+    },
+    {
+      "q": "What is the price and payment plan?",
+      "a": "DAMAC has not published them openly. Brokers report prices from about AED 724,000 and a 50/50 plan, but these are not confirmed. Register and we will send the official price list."
+    },
+    {
+      "q": "When is handover?",
+      "a": "Expected in Q1 2030."
+    }
+  ],
+  "marketingAuthorised": true,
+  "lastUpdated": "2026-12-02",
+  "reraProjectNo": "",
+  "internalNotes": "SOURCES (2 Dec 2026): Property Finder project page (12 storeys, delivery Q1 2030, 4% DLD); metropolitan.realestate (288 units, launch price 724k); topluxuryproperty (161 studios, payment plan 'announcing soon'); uae-offplan (50/50 claim). Price/plan NOT official; hidden via pending. Plan 20/30/50 placeholder for sorting. Map pin = DAMAC Hills centre, approximate. Hero is a plain typographic card — replace with DAMAC renders when supplied."
+}
