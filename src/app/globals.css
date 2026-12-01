@@ -61,7 +61,6 @@ input, select, textarea { font: inherit; }
 .field { width: 100%; border: 1px solid #CBD2DC; border-radius: 10px; padding: .7rem .85rem; background: #fff; color: var(--color-charcoal); min-height: 44px; }
 .field:focus { outline: 2px solid var(--color-gold); outline-offset: 1px; border-color: transparent; }
 
-.leaflet-container { font-family: var(--font-sans); }
 
 /* ---- Featured project hero motion ---- */
 @keyframes hero-fade { 0% { opacity: 0 } 5% { opacity: 1 } 25% { opacity: 1 } 30% { opacity: 0 } 100% { opacity: 0 } }

@@ -1,45 +1,50 @@
 "use client";
-import { useEffect, useRef, useState } from "react";
+import { useState } from "react";
 
 export interface Pin { lat: number; lng: number; label: string; href?: string; sub?: string }
 
-/** Leaflet + OpenStreetMap. Loaded only when scrolled into view. */
+/** Google Maps embed (English labels, no API key). Multiple pins → switcher chips. */
 export default function MapView({ pins, zoom = 13, className = "h-80" }: { pins: Pin[]; zoom?: number; className?: string }) {
-  const ref = useRef<HTMLDivElement>(null);
-  const [visible, setVisible] = useState(false);
+  const [i, setI] = useState(0);
+  if (!pins.length) return null;
+  const p = pins[Math.min(i, pins.length - 1)];
+  const z = pins.length > 1 ? Math.min(zoom, 14) : zoom;
+  const src = `https://www.google.com/maps?q=${p.lat},${p.lng}&z=${z}&hl=en&output=embed`;
+  const open = `https://www.google.com/maps/search/?api=1&query=${p.lat},${p.lng}`;
 
-  useEffect(() => {
-    const el = ref.current;
-    if (!el) return;
-    const io = new IntersectionObserver(([e]) => { if (e.isIntersecting) { setVisible(true); io.disconnect(); } }, { rootMargin: "200px" });
-    io.observe(el);
-    return () => io.disconnect();
-  }, []);
-
-  useEffect(() => {
-    if (!visible || !ref.current || !pins.length) return;
-    let map: import("leaflet").Map | undefined;
-    let cancelled = false;
-    (async () => {
-      const L = (await import("leaflet")).default;
-      await import("leaflet/dist/leaflet.css");
-      if (cancelled || !ref.current) return;
-      map = L.map(ref.current, { scrollWheelZoom: false, attributionControl: true });
-      L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
-        maxZoom: 19,
-        attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
-      }).addTo(map);
-      const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]!);
-      const markers = pins.map((p) =>
-        L.circleMarker([p.lat, p.lng], { radius: 9, color: "#fff", weight: 2, fillColor: "#B8935A", fillOpacity: 1 })
-          .bindPopup(p.href ? `<a href="${p.href}"><strong>${esc(p.label)}</strong></a>${p.sub ? `<br>${esc(p.sub)}` : ""}` : `<strong>${esc(p.label)}</strong>`)
-          .addTo(map!)
-      );
-      if (pins.length === 1) map.setView([pins[0].lat, pins[0].lng], zoom);
-      else map.fitBounds(L.featureGroup(markers).getBounds().pad(0.2));
-    })();
-    return () => { cancelled = true; map?.remove(); };
-  }, [visible, pins, zoom]);
-
-  return <div ref={ref} className={`w-full overflow-hidden rounded-xl bg-sand ${className}`} role="region" aria-label="Map" />;
+  return (
+    <div className="w-full">
+      <div className={`relative w-full overflow-hidden rounded-xl bg-sand ${className}`}>
+        <iframe
+          key={src}
+          src={src}
+          title={`Map: ${p.label}`}
+          className="absolute inset-0 h-full w-full border-0"
+          loading="lazy"
+          referrerPolicy="no-referrer-when-downgrade"
+          allowFullScreen
+        />
+      </div>
+      <div className="mt-3 flex flex-wrap items-center gap-2 text-sm">
+        {pins.length > 1 &&
+          pins.map((q, n) => (
+            <button
+              key={q.label + n}
+              type="button"
+              onClick={() => setI(n)}
+              aria-pressed={n === i}
+              className={`chip ${n === i ? "!border-navy !bg-navy !text-white" : ""}`}
+            >
+              {q.label}
+            </button>
+          ))}
+        {p.href && pins.length > 1 && (
+          <a href={p.href} className="ml-auto font-medium underline underline-offset-4">View {p.label}</a>
+        )}
+        <a href={open} target="_blank" rel="noopener" className={`${p.href && pins.length > 1 ? "" : "ml-auto"} text-navy underline underline-offset-4`}>
+          Open in Google Maps
+        </a>
+      </div>
+    </div>
+  );
 }
