@@ -113,3 +113,14 @@ input, select, textarea { font: inherit; }
 .popup-panel { animation: popup-in .35s ease-out; }
 .popup-backdrop { animation: popup-fade .3s ease-out; }
 @media (prefers-reduced-motion: reduce) { .popup-panel, .popup-backdrop { animation: none; } }
+
+/* ---- Homepage news strip ---- */
+@keyframes news-scroll { from { transform: translateX(0) } to { transform: translateX(-50%) } }
+@keyframes news-dot { 0%, 100% { opacity: 1 } 50% { opacity: .25 } }
+.news-track { animation: news-scroll 120s linear infinite; }
+.news-strip:hover .news-track, .news-strip:focus-within .news-track { animation-play-state: paused; }
+.news-dot { animation: news-dot 1.6s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) {
+  .news-track { animation: none; overflow-x: auto; }
+  .news-dot { animation: none; }
+}

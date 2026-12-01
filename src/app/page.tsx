@@ -6,6 +6,7 @@ import { BEDROOM_OPTIONS, PRICE_BANDS } from "@/lib/format";
 import Rail from "@/components/Rail";
 import HeroSearch, { type SearchItem } from "@/components/HeroSearch";
 import FeaturedHero from "@/components/FeaturedHero";
+import NewsTicker from "@/components/NewsTicker";
 import EnquiryCard from "@/components/EnquiryCard";
 import LeadForm from "@/components/LeadForm";
 import Faq from "@/components/Faq";
@@ -65,6 +66,9 @@ export default function Home() {
           )}
         </div>
       </section>
+
+      {/* 1b. News ticker */}
+      <NewsTicker />
 
 
       {/* 3–5. Collections */}
