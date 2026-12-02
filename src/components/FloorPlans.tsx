@@ -3,6 +3,7 @@ import { useSyncExternalStore } from "react";
 import Image from "next/image";
 import { UNLOCK_EVENT, savedFloorPlanUrl, unlockKey } from "./LeadForm";
 import { track } from "@/lib/analytics";
+import { markFloorPlansInterest } from "@/lib/popup-policy";
 
 interface Props { slug: string; plans: string[]; labels: string[]; authorised: boolean; hasPdf?: boolean; heroForBlur?: string }
 
@@ -34,13 +35,13 @@ export default function FloorPlans({ slug, plans, labels, authorised, hasPdf, he
             <>
               <p className="font-bold text-navy">Your floor plan link has expired</p>
               <p className="max-w-sm text-sm text-charcoal/80">Send the form again for a fresh link, or ask us on WhatsApp.</p>
-              <a href="#enquire" className="btn btn-gold">Get a new link</a>
+              <a href="#enquire" onClick={markFloorPlansInterest} className="btn btn-gold">Get a new link</a>
             </>
           ) : (
             <>
               <p className="font-bold text-navy">{authorised ? "Floor plans are sent with the price list" : "Floor plans available on request"}</p>
               <p className="max-w-sm text-sm text-charcoal/80">{authorised ? "Fill in the short form to open every layout here and receive them on WhatsApp." : "Ask an advisor for the latest layouts from the developer."}</p>
-              <a href="#enquire" className="btn btn-gold">{authorised ? "Unlock floor plans" : "Ask an advisor"}</a>
+              <a href="#enquire" onClick={markFloorPlansInterest} className="btn btn-gold">{authorised ? "Unlock floor plans" : "Ask an advisor"}</a>
             </>
           )}
         </div>
@@ -62,7 +63,7 @@ export default function FloorPlans({ slug, plans, labels, authorised, hasPdf, he
         <div className="absolute inset-0 flex items-center justify-center">
           <div className="max-w-sm rounded-xl bg-white/95 p-5 text-center shadow-lg">
             <p className="font-bold text-navy">{authorised ? "Floor plans are sent with the price list" : "Floor plans available on request"}</p>
-            <a href="#enquire" className="btn btn-gold mt-3">{authorised ? "Unlock floor plans" : "Ask an advisor"}</a>
+            <a href="#enquire" onClick={markFloorPlansInterest} className="btn btn-gold mt-3">{authorised ? "Unlock floor plans" : "Ask an advisor"}</a>
           </div>
         </div>
       )}

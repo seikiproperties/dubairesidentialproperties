@@ -29,6 +29,15 @@ async function link(file: string | undefined, secret: string) {
   return `/api/file/?f=${encodeURIComponent(file)}&e=${exp}&s=${await hmac(secret, `${file}|${exp}`)}`;
 }
 
+/** The free investor guide (private/brochures/GUIDE_FILE), handed out after any valid lead. */
+export const GUIDE_FILE = "dubai-real-estate-kit-for-indian-investors.pdf";
+export const guideLink = (secret: string) => link(GUIDE_FILE, secret);
+
+/** Friendly download names for files that have one. */
+export const DOWNLOAD_NAMES: Record<string, string> = {
+  [GUIDE_FILE]: "Dubai_Real_Estate_Kit_for_Indian_Investors_Dubai_Residential_Properties.pdf",
+};
+
 /** Links for one project, or nothing if the project has no files or isn't authorised. */
 export async function downloadLinks(slug: string, secret: string) {
   const files = map[slug];
