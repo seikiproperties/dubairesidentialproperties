@@ -1,6 +1,6 @@
 "use client";
 
-type EventName = "form_submit" | "whatsapp_click" | "brochure_download" | "shortlist_add" | "compare_open" | "search" | "popup_view" | "popup_close";
+type EventName = "form_submit" | "whatsapp_click" | "brochure_download" | "shortlist_add" | "compare_open" | "search" | "popup_view" | "popup_close" | "guide_download";
 
 declare global {
   interface Window {

@@ -7,6 +7,7 @@ import Breadcrumbs from "@/components/Breadcrumbs";
 import Faq from "@/components/Faq";
 import JsonLd from "@/components/JsonLd";
 import WhatsAppButton from "@/components/WhatsAppButton";
+import GuideCard from "@/components/GuideCard";
 
 const UPDATED = "2026-11-30";
 const path = "/guides/buy-dubai-property-from-india/";
@@ -137,6 +138,7 @@ export default function Guide() {
         </div>
 
         <aside className="space-y-5 lg:sticky lg:top-24 lg:self-start">
+          <GuideCard from="india-guide" />
           <div className="card p-5">
             <p className="font-bold text-navy">Browse by budget in rupees</p>
             <ul className="mt-3 space-y-2">

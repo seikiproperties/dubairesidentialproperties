@@ -23,6 +23,7 @@ export default function Footer() {
             ...BUDGETS.map((b) => ({ href: `/budget/${b.slug}/`, label: `Dubai property ${b.label.toLowerCase()}` })),
             { href: "/guides/buy-dubai-property-from-india/", label: "Buying from India: guide" },
             { href: "/blog/", label: "Blog: guides for Indian buyers" },
+            { href: "/dubai-investor-kit/", label: "Free investor guide (PDF)" },
             { href: "/about/", label: "About" },
             { href: "/contact/", label: "Contact" },
             { href: "/privacy/", label: "Privacy policy" },

@@ -9,6 +9,7 @@ import Breadcrumbs from "@/components/Breadcrumbs";
 import Faq from "@/components/Faq";
 import JsonLd from "@/components/JsonLd";
 import WhatsAppButton from "@/components/WhatsAppButton";
+import GuideCard from "@/components/GuideCard";
 
 export const dynamicParams = false;
 export const generateStaticParams = () => getPosts().map((p) => ({ slug: p.slug }));
@@ -104,6 +105,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
         </div>
 
         <aside className="space-y-5 lg:sticky lg:top-24 lg:self-start">
+          <GuideCard from="blog" />
           {projects.length > 0 && (
             <div className="card p-5">
               <p className="font-bold text-navy">Projects mentioned</p>

@@ -11,7 +11,7 @@ export const onRequest = async ({ request, env }: { request: Request; env: Env }
   const q = new URL(request.url).searchParams;
   const file = q.get("f") || "";
   if (!(await verifyFileLink(file, Number(q.get("e")), q.get("s") || "", downloadSecret(env)))) {
-    return new Response("This download link has expired. Fill in the form on the project page again to get a new one.", { status: 403 });
+    return new Response("This download link has expired. Fill in the form on dubairesidentialproperties.com again to get a new one.", { status: 403 });
   }
   const obj = env.BROCHURES ? await env.BROCHURES.get(file) : null;
   if (!obj) return new Response("File not found.", { status: 404 });

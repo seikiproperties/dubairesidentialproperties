@@ -5,6 +5,7 @@ import { formatDate } from "@/lib/format";
 import { getPosts } from "@/lib/blog";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import JsonLd from "@/components/JsonLd";
+import GuideCard from "@/components/GuideCard";
 
 export const metadata: Metadata = {
   title: { absolute: "Dubai Property Blog for Indian Buyers: Guides & Rules" },
@@ -27,6 +28,8 @@ export default function BlogIndex() {
         <Link href="/guides/buy-dubai-property-from-india/" className="text-lg font-bold text-navy underline underline-offset-2">Start here: how to buy property in Dubai from India</Link>
         <p className="mt-1 text-sm text-muted">The step-by-step overview: LRS limits, TCS, Dubai fees and handover.</p>
       </div>
+
+      <div className="mt-5 max-w-xl"><GuideCard from="blog-index" /></div>
 
       <ul className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
         {posts.map((p) => (

@@ -7,7 +7,7 @@ import LeadForm from "./LeadForm";
  *  (homepage, contact and project pages have theirs), so no page is without a way to enquire. */
 export default function SiteEnquiry({ waMessage }: { waMessage: string }) {
   const path = (usePathname() || "/").replace(/\/?$/, "/");
-  if (path === "/" || path === "/contact/" || /^\/projects\/[^/]+\/$/.test(path)) return null;
+  if (path === "/" || path === "/contact/" || path === "/dubai-investor-kit/" || /^\/projects\/[^/]+\/$/.test(path)) return null;
   return (
     <section id="enquire" aria-labelledby="site-enquiry-h" className="scroll-mt-24 bg-sand/60 py-12">
       <div className="container-x grid items-center gap-8 lg:grid-cols-[minmax(0,1fr)_420px]">

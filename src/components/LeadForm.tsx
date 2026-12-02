@@ -6,6 +6,7 @@ import WhatsAppButton from "./WhatsAppButton";
 import { BUDGET_OPTIONS, CURRENCIES, type Currency } from "@/lib/budget-options";
 import { getAttribution } from "./utm";
 import { track } from "@/lib/analytics";
+import { saveGuideLink } from "@/lib/popup-policy";
 
 const COUNTRIES: [CountryCode, string][] = [
   ["IN", "India"], ["AE", "UAE"], ["GB", "UK"], ["US", "USA"], ["SG", "Singapore"], ["SA", "Saudi Arabia"],
@@ -32,9 +33,12 @@ interface Props {
   submitLabel?: string;
   heading?: string;
   compact?: boolean;
+  /** "guide": name + mobile (email optional) for the free investor guide. */
+  variant?: "project" | "guide";
 }
 
-export default function LeadForm({ projectSlug, projectName, waMessage, submitLabel = "Get price list & floor plans", heading, compact }: Props) {
+export default function LeadForm({ projectSlug, projectName, waMessage, submitLabel = "Get price list & floor plans", heading, compact, variant = "project" }: Props) {
+  const guide = variant === "guide";
   const uid = useId();
   const [country, setCountry] = useState<CountryCode>("IN");
   const [currency, setCurrency] = useState<Currency>("INR");
@@ -44,7 +48,7 @@ export default function LeadForm({ projectSlug, projectName, waMessage, submitLa
   const [state, setState] = useState<"idle" | "sending" | "done" | "error">("idle");
   const [error, setError] = useState("");
   // Brochure / floor-plan links come back from /api/lead only after a valid submission.
-  const [links, setLinks] = useState<{ brochureUrl?: string; floorPlanUrl?: string }>({});
+  const [links, setLinks] = useState<{ brochureUrl?: string; floorPlanUrl?: string; guideUrl?: string }>({});
   const onToken = useCallback((t: string) => setToken(t), []);
 
   async function submit(e: React.FormEvent<HTMLFormElement>) {
@@ -57,14 +61,15 @@ export default function LeadForm({ projectSlug, projectName, waMessage, submitLa
     if (turnstileEnabled && !token) { setError("Please complete the verification check."); return; }
     const a = getAttribution();
     const payload = {
+      type: guide ? "guide" : "enquiry",
       name: String(fd.get("name") || "").trim(),
       phone: phone.number,
       whatsapp: fd.get("whatsapp") === "on",
       email: String(fd.get("email") || "").trim(),
       budget: String(fd.get("budget") || ""),
       timeline: String(fd.get("timeline") || ""),
-      projectSlug: projectSlug ?? "",
-      projectName: projectName ?? "",
+      projectSlug: guide ? "" : projectSlug ?? "",
+      projectName: guide ? "Investor Kit (guide download)" : projectName ?? "",
       pageUrl: location.href,
       ...a,
       timestamp: new Date().toISOString(),
@@ -75,14 +80,15 @@ export default function LeadForm({ projectSlug, projectName, waMessage, submitLa
       const res = await fetch("/api/lead/", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(payload) });
       const data = await res.json().catch(() => ({}));
       if (!res.ok) throw new Error(data.error || "Something went wrong.");
-      setLinks({ brochureUrl: data.brochureUrl, floorPlanUrl: data.floorPlanUrl });
+      setLinks({ brochureUrl: data.brochureUrl, floorPlanUrl: data.floorPlanUrl, guideUrl: data.guideUrl });
+      if (data.guideUrl) saveGuideLink(data.guideUrl);
       if (projectSlug && data.floorPlanUrl) {
         try { localStorage.setItem(floorPlanKey(projectSlug), JSON.stringify({ url: data.floorPlanUrl, exp: Date.now() + 23 * 3600_000 })); } catch {}
       }
       setState("done");
       try { localStorage.setItem("drp_lead_sent", String(Date.now())); } catch {}
-      track("form_submit", { project: projectSlug ?? "", budget: payload.budget, timeline: payload.timeline });
-      if (projectSlug) {
+      track("form_submit", { project: guide ? "investor-kit" : projectSlug ?? "", form: variant, budget: payload.budget, timeline: payload.timeline });
+      if (projectSlug && !guide) {
         try { localStorage.setItem(unlockKey(projectSlug), "1"); } catch {}
         window.dispatchEvent(new CustomEvent(UNLOCK_EVENT, { detail: projectSlug }));
       }
@@ -90,6 +96,22 @@ export default function LeadForm({ projectSlug, projectName, waMessage, submitLa
       setState("error");
       setError(err instanceof Error ? err.message : "Something went wrong.");
     }
+  }
+
+  if (state === "done" && guide) {
+    return (
+      <div role="status" className="space-y-3">
+        <p className="text-lg font-bold text-navy">Your guide is ready.</p>
+        <p className="text-sm text-charcoal/80">Download it now. The link works for 24 hours. An advisor may also message you on WhatsApp with launches that fit.</p>
+        {links.guideUrl ? (
+          <a href={links.guideUrl} target="_blank" rel="noopener" className="btn btn-gold w-full" onClick={() => track("guide_download", { from: "guide-form" })}>Download the guide (PDF)</a>
+        ) : (
+          <p className="text-sm font-semibold text-red-700">The download link couldn&rsquo;t be created. Message us on WhatsApp and we&rsquo;ll send the guide.</p>
+        )}
+        <a href="/new-launches/" className="btn btn-outline w-full">See this month&rsquo;s new launches</a>
+        <WhatsAppButton message={waMessage} label="Ask an advisor on WhatsApp" className="btn btn-wa w-full" context="thank-you-guide" />
+      </div>
+    );
   }
 
   if (state === "done") {
@@ -102,6 +124,9 @@ export default function LeadForm({ projectSlug, projectName, waMessage, submitLa
         )}
         {links.floorPlanUrl && (
           <a href={links.floorPlanUrl} target="_blank" rel="noopener" className="btn btn-outline w-full" onClick={() => track("brochure_download", { project: projectSlug, file: "floor-plans" })}>Download floor plans (PDF)</a>
+        )}
+        {links.guideUrl && (
+          <a href={links.guideUrl} target="_blank" rel="noopener" className="btn btn-outline w-full" onClick={() => track("guide_download", { from: "project-thank-you", project: projectSlug })}>Free: Dubai Real Estate Kit for Indian Investors (PDF)</a>
         )}
         <WhatsAppButton message={waMessage} label="Continue on WhatsApp" className="btn btn-wa w-full" context="thank-you" />
       </div>
@@ -129,10 +154,10 @@ export default function LeadForm({ projectSlug, projectName, waMessage, submitLa
         </label>
       </div>
       <div>
-        <label htmlFor={f("email")} className="mb-1 block text-sm font-semibold">Email</label>
-        <input id={f("email")} name="email" type="email" required autoComplete="email" className="field" />
+        <label htmlFor={f("email")} className="mb-1 block text-sm font-semibold">Email{guide && <span className="font-normal text-muted"> (optional)</span>}</label>
+        <input id={f("email")} name="email" type="email" required={!guide} autoComplete="email" className="field" />
       </div>
-      <div className="grid gap-3">
+      {!guide && <div className="grid gap-3">
         <div>
           <label htmlFor={f("budget")} className="mb-1 block text-sm font-semibold">Budget</label>
           <div className="flex gap-2">
@@ -152,7 +177,7 @@ export default function LeadForm({ projectSlug, projectName, waMessage, submitLa
             <option>0–3 months</option><option>3–6 months</option><option>6+ months</option>
           </select>
         </div>
-      </div>
+      </div>}
       <div className="hidden" aria-hidden><label>Company<input name="company" tabIndex={-1} autoComplete="off" /></label></div>
       <Turnstile active={touched} onToken={onToken} />
       {error && <p role="alert" className="text-sm font-semibold text-red-700">{error}</p>}
@@ -160,7 +185,7 @@ export default function LeadForm({ projectSlug, projectName, waMessage, submitLa
       <button type="submit" disabled={state === "sending"} className="btn btn-gold w-full disabled:opacity-60">
         {state === "sending" ? "Sending…" : submitLabel}
       </button>
-      <p className="text-xs text-muted">By submitting you agree to be contacted by Dubai Residential about this enquiry. See our <a href="/privacy/" className="underline">privacy policy</a>.</p>
+      <p className="text-xs text-muted">By submitting you agree to be contacted by Dubai Residential {guide ? "about Dubai property" : "about this enquiry"}. See our <a href="/privacy/" className="underline">privacy policy</a>.</p>
     </form>
   );
 }

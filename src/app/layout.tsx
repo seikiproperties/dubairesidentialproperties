@@ -6,6 +6,7 @@ import SiteEnquiry from "@/components/SiteEnquiry";
 import { waDefaultMessage } from "@/lib/whatsapp";
 import Footer from "@/components/Footer";
 import WhatsAppFloat from "@/components/WhatsAppFloat";
+import SitePopup from "@/components/SitePopup";
 import Analytics from "@/components/Analytics";
 import AttributionInit from "@/components/AttributionInit";
 import JsonLd from "@/components/JsonLd";
@@ -35,6 +36,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <SiteEnquiry waMessage={waDefaultMessage} />
         <Footer />
         <WhatsAppFloat />
+        <SitePopup waMessage={waDefaultMessage} />
         <AttributionInit />
         <Analytics />
         <JsonLd

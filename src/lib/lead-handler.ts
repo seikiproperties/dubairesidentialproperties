@@ -6,7 +6,8 @@ import { ALL_BUDGETS } from "./budget-options";
  * Validates the payload → verifies Turnstile → forwards to Google Apps Script (Sheet + email alert).
  * Uses only Web APIs (Request/Response/fetch/FormData) so it runs on both runtimes.
  */
-import { downloadLinks, downloadSecret } from "./downloads";
+import { parsePhoneNumberFromString } from "libphonenumber-js/max";
+import { downloadLinks, downloadSecret, guideLink } from "./downloads";
 
 export interface LeadEnv {
   DOWNLOAD_SECRET?: string;
@@ -23,6 +24,14 @@ const str = (v: unknown, max = 300) => (typeof v === "string" ? v.trim().slice(0
 
 const BUDGETS = [...ALL_BUDGETS, ""];
 const TIMELINES = ["0–3 months", "3–6 months", "6+ months", ""];
+
+/** A real number for its country, and one that can be a mobile (full metadata, server only). */
+function isMobile(e164: string) {
+  const p = parsePhoneNumberFromString(e164);
+  if (!p || !p.isValid()) return false;
+  const t = p.getType();
+  return !t || t === "MOBILE" || t === "FIXED_LINE_OR_MOBILE";
+}
 
 export async function handleLead(request: Request, env: LeadEnv): Promise<Response> {
   if (request.method !== "POST") return json({ error: "Method not allowed." }, 405);
@@ -61,8 +70,11 @@ export async function handleLead(request: Request, env: LeadEnv): Promise<Respon
   };
 
   if (lead.name.length < 2) return json({ error: "Please enter your name." }, 400);
-  if (!/^\+[1-9]\d{6,14}$/.test(lead.phone)) return json({ error: "Please enter a valid mobile number." }, 400);
-  if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(lead.email)) return json({ error: "Please enter a valid email." }, 400);
+  if (!/^\+[1-9]\d{6,14}$/.test(lead.phone) || !isMobile(lead.phone)) return json({ error: "Please enter a valid mobile number." }, 400);
+  // The guide form asks for name and mobile only; email is optional there.
+  const emailOptional = lead.type === "guide";
+  if (!(emailOptional && !lead.email) && !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(lead.email)) return json({ error: "Please enter a valid email." }, 400);
+  if (lead.type === "guide" && !lead.projectName) lead.projectName = "Investor Kit (guide download)";
   if (!BUDGETS.includes(lead.budget) || !TIMELINES.includes(lead.timeline)) return json({ error: "Please choose a budget and timeline." }, 400);
 
   if (env.TURNSTILE_SECRET_KEY) {
@@ -77,7 +89,10 @@ export async function handleLead(request: Request, env: LeadEnv): Promise<Respon
   }
 
   // Brochure / floor-plan links are only created here, after a valid lead.
-  const links = lead.projectSlug ? await downloadLinks(lead.projectSlug, downloadSecret(env)) : {};
+  const secret = downloadSecret(env);
+  const links = lead.projectSlug ? await downloadLinks(lead.projectSlug, secret) : {};
+  // Every valid lead also gets the investor guide.
+  const guideUrl = await guideLink(secret);
 
   // Never show "thank you" for a lead that goes nowhere: without the Sheet/email webhook,
   // tell the visitor to use WhatsApp instead.
@@ -97,5 +112,5 @@ export async function handleLead(request: Request, env: LeadEnv): Promise<Respon
     console.error("Apps Script error", res.status, text.slice(0, 300));
     return json({ error: "We couldn't save your request. Please message us on WhatsApp." }, 502);
   }
-  return json({ ok: true, ...links });
+  return json({ ok: true, ...links, guideUrl });
 }
