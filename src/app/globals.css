@@ -52,6 +52,16 @@ body {
 .prose-plain h2 { font-size: 1.25rem; font-weight: 700; color: var(--color-navy); margin: 1.75rem 0 .75rem; }
 .prose-plain ul { list-style: disc; padding-left: 1.25rem; margin-bottom: 1rem; }
 .prose-plain li { margin-bottom: .35rem; line-height: 1.65; }
+.prose-plain h2 { scroll-margin-top: 6rem; }
+.prose-plain h3 { font-size: 1.05rem; font-weight: 700; color: var(--color-navy); margin: 1.25rem 0 .5rem; }
+.prose-plain ol { list-style: decimal; padding-left: 1.25rem; margin-bottom: 1rem; }
+.prose-plain a { color: var(--color-navy); font-weight: 600; text-decoration: underline; text-underline-offset: 2px; }
+.prose-plain strong { color: var(--color-navy); }
+.prose-plain blockquote { border-left: 3px solid var(--color-gold); background: var(--color-sand); padding: .75rem 1rem; margin: 0 0 1rem; border-radius: 0 8px 8px 0; }
+.prose-plain blockquote p:last-child { margin-bottom: 0; }
+.prose-plain table { display: block; width: 100%; overflow-x: auto; border-collapse: collapse; margin: 0 0 1.25rem; font-size: .9rem; }
+.prose-plain th, .prose-plain td { border: 1px solid var(--color-sand-200); padding: .5rem .7rem; text-align: left; vertical-align: top; }
+.prose-plain th { background: var(--color-sand); color: var(--color-navy); font-weight: 700; }
 
 details > summary { list-style: none; cursor: pointer; }
 details > summary::-webkit-details-marker { display: none; }
