@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "items": [
     {
       "date": "2026-12-02",
@@ -24,6 +24,12 @@
       "headline": "Aldar's The Grounds near Dubai Silicon Oasis: first townhouse and villa release expected in early December",
       "source": "Dubai Residential",
       "url": "/projects/the-grounds/"
+    },
+    {
+      "date": "2026-12-01",
+      "headline": "Colliers: Dubai apartment prices and rents eased 4% in Q3, with 34,000 more homes due for handover by year-end",
+      "source": "Arabian Business",
+      "url": "https://www.arabianbusiness.com/real-estate/dubai-property-prices-and-rents-fall-as-34000-more-homes-set-for-delivery-by-year-end"
     },
     {
       "date": "2026-11-27",
@@ -78,12 +84,6 @@
       "headline": "Meraas releases 97 four- and five-bedroom villas at Nad Al Sheba Gardens, with a private school planned",
       "source": "Zawya",
       "url": "https://www.zawya.com/en/press-release/companies-news/meraas-unveils-97-villas-at-nad-al-sheba-gardens-alongside-plans-for-a-private-school-2308204"
-    },
-    {
-      "date": "2026-11-17",
-      "headline": "Palma Development launches phase 2 of Serenia District in Jumeirah Islands, two new apartment towers",
-      "source": "Gulf Business",
-      "url": "https://gulfbusiness.com/2026/real-estate/dubais-jumeirah-islands-gets-two-new-apartment-towers-in-dhs5bn-project/"
     }
   ]
 }
