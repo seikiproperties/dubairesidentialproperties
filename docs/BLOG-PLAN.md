@@ -18,23 +18,24 @@ Rules: see `docs/HOW-TO-WRITE-A-BLOG-POST.md`. The weekly SEO task does not writ
 | 2026-12-02 | cost-of-owning-property-in-dubai | Dubai service charges, housing fee |
 | 2026-12-02 | nri-vs-resident-indian-buying-dubai-property | NRI buy property in Dubai |
 | 2026-12-02 | dubai-property-will-for-indians | Dubai property will for Indians |
+| 2026-12-04 | buy-dubai-property-without-visiting | buy Dubai property without visiting, power of attorney Dubai property from India |
 
 ## Queue (next first; re-prioritise as needed)
 
-1. Buying Dubai property without visiting: power of attorney, remote signing and video viewings
-2. Handover and snagging checklist for off-plan buyers
-3. Selling Dubai property and bringing the money back to India (repatriation, tax, Form 15CA/CB)
-4. Freehold areas in Dubai where foreigners can buy, explained simply
-5. Title deed, Oqood and how to verify ownership in Dubai REST
-6. Post-handover payment plans: how they work and what to check
-7. How to judge a Dubai developer before you book (track record, delivered projects)
-8. Rental yields in Dubai explained, using DLD and RERA data (no promises)
-9. Joint ownership with family: pooling LRS limits, shares on the title deed
-10. Apartment, townhouse or villa: which suits an Indian investor?
-11. Studio vs 1-bedroom for rental demand (data-led)
-12. Holiday-home (short-term rental) rules in depth
-13. Reading a Dubai sale and purchase agreement (SPA): clauses that matter
-14. Dubai property scams and fake listings: how to stay safe
+1. Handover and snagging checklist for off-plan buyers
+2. Selling Dubai property and bringing the money back to India (repatriation, tax, Form 15CA/CB)
+3. Freehold areas in Dubai where foreigners can buy, explained simply
+4. Title deed, Oqood and how to verify ownership in Dubai REST
+5. Post-handover payment plans: how they work and what to check
+6. How to judge a Dubai developer before you book (track record, delivered projects)
+7. Rental yields in Dubai explained, using DLD and RERA data (no promises)
+8. Joint ownership with family: pooling LRS limits, shares on the title deed
+9. Apartment, townhouse or villa: which suits an Indian investor?
+10. Studio vs 1-bedroom for rental demand (data-led)
+11. Holiday-home (short-term rental) rules in depth
+12. Reading a Dubai sale and purchase agreement (SPA): clauses that matter
+13. Dubai property scams and fake listings: how to stay safe
+14. Managing a Dubai rental from India: Ejari, property managers and owner's POA (DLD/Ejari official info only)
 15. Gifting Dubai property to children: DLD gift fee and Indian tax
 16. Branded residences in Dubai explained
 17. Dubai Metro Blue Line: which communities it will serve (official RTA info only)
@@ -49,3 +50,4 @@ Rules: see `docs/HOW-TO-WRITE-A-BLOG-POST.md`. The weekly SEO task does not writ
 ## Run log
 
 - 2026-12-02: Blog section launched at /blog/ with the first 10 posts. Nav "Guides" and footer link added; posts in sitemap.
+- 2026-12-04: Published buy-dubai-property-without-visiting (top of queue; high-intent question for buyers in India). Main sources: DLD FAQ (POA validity, attestation chain, video-call sale registration), DLD Oqood initial-sale service, Dubai Courts POA ratification (Emirates ID needed online; AED 100 + AED 20), MEA attestation page, UAE MOFA attestation, DLD Madmoun/licence/title-deed services, Gulf News (June 2025 POA update). Left out: DLD Circular 29/R/2025 details (only law-firm summaries, no official text), attestation timelines, and the reported Nov 2026 UAE Embassy apostille change (only broker/social posts). Added related link from is-off-plan-property-safe-in-dubai and nri-vs-resident-indian-buying-dubai-property.
