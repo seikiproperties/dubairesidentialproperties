@@ -50,11 +50,23 @@ export default function Home() {
   ];
 
 
+  const heroBackdrops = LAUNCH_ORDER.map((slug) => getProject(slug)?.media.hero).filter((h): h is string => !!h);
+
   return (
     <main>
       {/* 1. Hero */}
       <section className="relative overflow-hidden bg-navy text-white">
-        <div aria-hidden className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,rgba(184,147,90,0.35),transparent_55%),linear-gradient(180deg,#0F1E33,#1B2C45)]" />
+        {/* Backdrop: slow cross-fade of real project images under a navy wash (heavier on the text side). */}
+        <div aria-hidden className="absolute inset-0">
+          {heroBackdrops.map((src) => (
+            <div key={src} className="hero-bg-slide absolute inset-0">
+              <Image src={src} alt="" fill sizes="100vw" className="hero-kenburns object-cover" priority={src === heroBackdrops[0]} />
+            </div>
+          ))}
+          <div className="absolute inset-0 bg-[linear-gradient(90deg,rgba(15,30,51,0.94)_0%,rgba(15,30,51,0.82)_45%,rgba(15,30,51,0.55)_100%)]" />
+          <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,rgba(184,147,90,0.32),transparent_55%)]" />
+          <div className="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-navy to-transparent" />
+        </div>
         <div className="container-x relative grid gap-10 py-12 sm:py-16 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.05fr)] lg:items-stretch lg:gap-12 lg:py-20">
           <div className="flex min-w-0 flex-col justify-center">
             <h1 className="text-4xl font-extrabold leading-tight sm:text-5xl">Every new Dubai launch, in one place.</h1>
