@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-08",
   "items": [
+    {
+      "date": "2026-12-08",
+      "headline": "Imtiaz unveils Chavelle, a new residential address in Meydan; launch event 8–10 December at Luxor, JVC",
+      "source": "Imtiaz",
+      "url": "https://comingsoon.imtiaz.ae/index.html"
+    },
+    {
+      "date": "2026-12-07",
+      "headline": "Aldar and Mubadala to start AED 60bn Al Maryah Island expansion in 2027, with 1,100+ waterfront homes in phase one",
+      "source": "Zawya",
+      "url": "https://www.zawya.com/en/press-release/mubadala-and-aldar-to-commence-aed-60-bln-mixed-use-expansion-of-al-maryah-island-in-2027-2825942"
+    },
+    {
+      "date": "2026-12-07",
+      "headline": "Dubai property sales reach AED 31.66bn across 10,470 deals in November, with off-plan over 60% of transactions",
+      "source": "Zawya",
+      "url": "https://www.zawya.com/en/business/uae-realty-market/dubai-records-8.6bln-in-property-sales-in-november-2825194"
+    },
     {
       "date": "2026-12-02",
       "headline": "The Arts District Phase 2 is live — studios from AED 540K, up to 7% EOI discount; allocation 9 December",
@@ -24,12 +42,6 @@
       "headline": "Aldar's The Grounds near Dubai Silicon Oasis: first townhouse and villa release expected in early December",
       "source": "Dubai Residential",
       "url": "/projects/the-grounds/"
-    },
-    {
-      "date": "2026-12-01",
-      "headline": "Colliers: Dubai apartment prices and rents eased 4% in Q3, with 34,000 more homes due for handover by year-end",
-      "source": "Arabian Business",
-      "url": "https://www.arabianbusiness.com/real-estate/dubai-property-prices-and-rents-fall-as-34000-more-homes-set-for-delivery-by-year-end"
     },
     {
       "date": "2026-12-01",
@@ -72,18 +84,6 @@
       "headline": "Nakheel launches 216 waterfront homes at Palm Central Private Residences, Palm Jebel Ali",
       "source": "Gulf News",
       "url": "https://gulfnews.com/business/property/nakheel-launches-216-waterfront-homes-on-palm-jebel-ali-1.500759089"
-    },
-    {
-      "date": "2026-11-23",
-      "headline": "Beyond unveils Yardlands, an AED 80bn masterplan with 25,000 homes on Sheikh Mohammed Bin Zayed Road",
-      "source": "The National",
-      "url": "https://www.thenationalnews.com/business/property/2026/11/23/yardlands-dubai-sheikh-mohamed-bin-zayed-road/"
-    },
-    {
-      "date": "2026-11-22",
-      "headline": "Nakheel's Palm Springs sells out 977 homes in its first phase, worth AED 5.5 billion",
-      "source": "Gulf News",
-      "url": "https://gulfnews.com/business/property/dubais-palm-springs-sells-out-977-homes-in-dh55-billion-launch-1.500756987"
     }
   ]
 }
