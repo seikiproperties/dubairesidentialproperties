@@ -1,11 +1,17 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "items": [
     {
       "date": "2026-12-08",
       "headline": "Imtiaz unveils Chavelle, a new residential address in Meydan; launch event 8–10 December at Luxor, JVC",
       "source": "Imtiaz",
       "url": "https://comingsoon.imtiaz.ae/index.html"
+    },
+    {
+      "date": "2026-12-08",
+      "headline": "Panchshil Realty debuts in Dubai with Oleander Residences by YOO on Dubai Islands: 74 homes, 2–3.5 BR, from AED 2.5M",
+      "source": "Panchshil Realty",
+      "url": "https://www.panchshil.com/luxury-residences/oleander-residences-by-yoo"
     },
     {
       "date": "2026-12-07",
@@ -18,6 +24,12 @@
       "headline": "Dubai property sales reach AED 31.66bn across 10,470 deals in November, with off-plan over 60% of transactions",
       "source": "Zawya",
       "url": "https://www.zawya.com/en/business/uae-realty-market/dubai-records-8.6bln-in-property-sales-in-november-2825194"
+    },
+    {
+      "date": "2026-12-07",
+      "headline": "Dubai South targets 30,000 more homes after Dh14bn of residential project launches, alongside a Dh30bn aviation push",
+      "source": "Gulf News",
+      "url": "https://gulfnews.com/business/aviation/dubai-south-eyes-dh30-billion-in-aviation-investments-30000-additional-homes-1.500773981"
     },
     {
       "date": "2026-12-02",
@@ -42,12 +54,6 @@
       "headline": "Aldar's The Grounds near Dubai Silicon Oasis: first townhouse and villa release expected in early December",
       "source": "Dubai Residential",
       "url": "/projects/the-grounds/"
-    },
-    {
-      "date": "2026-12-01",
-      "headline": "Dubai buyers set for more choice in 2027, with about 55,600 homes due for handover in 2026, the most since 2008",
-      "source": "Gulf News",
-      "url": "https://gulfnews.com/business/property/what-will-dubais-property-market-look-like-in-2027-1.500766400"
     },
     {
       "date": "2026-11-30",
@@ -78,12 +84,6 @@
       "headline": "REEF launches REEF 995 in Dubai Land Residence Complex: 334 homes, studios to 3 BR, completion Q4 2028",
       "source": "Zawya",
       "url": "https://www.zawya.com/en/business/109mln-reef-995-unveiled-at-dubai-land-residence-complex-2556987"
-    },
-    {
-      "date": "2026-11-24",
-      "headline": "Nakheel launches 216 waterfront homes at Palm Central Private Residences, Palm Jebel Ali",
-      "source": "Gulf News",
-      "url": "https://gulfnews.com/business/property/nakheel-launches-216-waterfront-homes-on-palm-jebel-ali-1.500759089"
     }
   ]
 }
