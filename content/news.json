@@ -1,6 +1,12 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "items": [
+    {
+      "date": "2026-12-09",
+      "headline": "H&H unveils Sunrise Valley in Nad Al Sheba off Al Ain Road: 690 villas and plots, with 3 and 5 BR villas",
+      "source": "Gulf News",
+      "url": "https://gulfnews.com/business/property/hh-introduces-sunrise-valley-a-community-designed-around-the-rhythms-of-everyday-life-1.500775452"
+    },
     {
       "date": "2026-12-08",
       "headline": "Imtiaz unveils Chavelle, a new residential address in Meydan; launch event 8–10 December at Luxor, JVC",
@@ -78,12 +84,6 @@
       "headline": "Tomorrow World and Missoni unveil The Bay – Interiors by Missoni on Dubai Islands",
       "source": "Construction Week",
       "url": "https://www.constructionweekonline.com/projects-tenders/tomorrow-world-properties-and-missoni-unveil-the-bay-interiors-by-missoni-on-dubai-islands"
-    },
-    {
-      "date": "2026-11-26",
-      "headline": "REEF launches REEF 995 in Dubai Land Residence Complex: 334 homes, studios to 3 BR, completion Q4 2028",
-      "source": "Zawya",
-      "url": "https://www.zawya.com/en/business/109mln-reef-995-unveiled-at-dubai-land-residence-complex-2556987"
     }
   ]
 }
