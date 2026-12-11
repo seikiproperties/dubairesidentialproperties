@@ -1,6 +1,12 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "items": [
+    {
+      "date": "2026-12-10",
+      "headline": "Meraas awards AED 510M main contract for Nourelle at Madinat Jumeirah Living: 236 homes, 1–4 BR, completion Q4 2028",
+      "source": "Construction Week",
+      "url": "https://www.constructionweekonline.com/news/dubai-real-estate-meraas-awards-139mn-construction-contract-to-al-ashram"
+    },
     {
       "date": "2026-12-09",
       "headline": "H&H unveils Sunrise Valley in Nad Al Sheba off Al Ain Road: 690 villas and plots, with 3 and 5 BR villas",
@@ -78,12 +84,6 @@
       "headline": "Aldar sells over 85% of The Canopies Sanctuary at Yas Point, Abu Dhabi, with more than AED 900M in launch sales",
       "source": "Zawya",
       "url": "https://www.zawya.com/en/press-release/aldar-generates-over-aed-900mln-in-sales-at-launch-of-the-canopies-sanctuary-on-yas-island-2569419"
-    },
-    {
-      "date": "2026-11-26",
-      "headline": "Tomorrow World and Missoni unveil The Bay – Interiors by Missoni on Dubai Islands",
-      "source": "Construction Week",
-      "url": "https://www.constructionweekonline.com/projects-tenders/tomorrow-world-properties-and-missoni-unveil-the-bay-interiors-by-missoni-on-dubai-islands"
     }
   ]
 }
