@@ -20,19 +20,20 @@ Rules: see `docs/HOW-TO-WRITE-A-BLOG-POST.md`. The weekly SEO task does not writ
 | 2026-12-02 | dubai-property-will-for-indians | Dubai property will for Indians |
 | 2026-12-04 | buy-dubai-property-without-visiting | buy Dubai property without visiting, power of attorney Dubai property from India |
 | 2026-12-08 | off-plan-handover-snagging-checklist-dubai | off-plan handover Dubai, snagging checklist Dubai, defects liability Dubai |
+| 2026-12-11 | sell-dubai-property-and-bring-money-to-india | sell Dubai property, repatriate sale proceeds to India, capital gains on Dubai property sale, LRS 180 days |
 
 ## Queue (next first; re-prioritise as needed)
 
-1. Selling Dubai property and bringing the money back to India (repatriation, tax, Form 15CA/CB)
-2. Title deed, Oqood and how to verify ownership in Dubai REST
+1. Title deed, Oqood and how to verify ownership in Dubai REST
+2. Reading a Dubai sale and purchase agreement (SPA): clauses that matter (delay/grace period, area variation, specification changes, resale/assignment conditions before handover)
 3. Freehold areas in Dubai where foreigners can buy, explained simply
-4. Post-handover payment plans: how they work and what to check
-5. How to judge a Dubai developer before you book (track record, delivered projects)
-6. Reading a Dubai sale and purchase agreement (SPA): clauses that matter (delay/grace period, area variation, specification changes)
+4. Dubai property scams and fake listings: how to stay safe (payment-diversion fraud, Madmoun, Trakheesi)
+5. Post-handover payment plans: how they work and what to check
+6. How to judge a Dubai developer before you book (track record, delivered projects)
 7. Joint ownership with family: pooling LRS limits, shares on the title deed
 8. Managing a Dubai rental from India: Ejari, property managers and owner's POA (DLD/Ejari official info only)
-9. Rental yields in Dubai explained, using DLD and RERA data (no promises)
-10. Dubai property scams and fake listings: how to stay safe (payment-diversion fraud, Madmoun, Trakheesi)
+9. Buying a tenanted property / selling with a tenant in place: what Dubai tenancy law (Law 26 of 2007) says
+10. Rental yields in Dubai explained, using DLD and RERA data (no promises)
 11. Apartment, townhouse or villa: which suits an Indian investor?
 12. Studio vs 1-bedroom for rental demand (data-led)
 13. Holiday-home (short-term rental) rules in depth
@@ -53,3 +54,4 @@ Rules: see `docs/HOW-TO-WRITE-A-BLOG-POST.md`. The weekly SEO task does not writ
 - 2026-12-02: Blog section launched at /blog/ with the first 10 posts. Nav "Guides" and footer link added; posts in sitemap.
 - 2026-12-04: Published buy-dubai-property-without-visiting (top of queue; high-intent question for buyers in India). Main sources: DLD FAQ (POA validity, attestation chain, video-call sale registration), DLD Oqood initial-sale service, Dubai Courts POA ratification (Emirates ID needed online; AED 100 + AED 20), MEA attestation page, UAE MOFA attestation, DLD Madmoun/licence/title-deed services, Gulf News (June 2025 POA update). Left out: DLD Circular 29/R/2025 details (only law-firm summaries, no official text), attestation timelines, and the reported Nov 2026 UAE Embassy apostille change (only broker/social posts). Added related link from is-off-plan-property-safe-in-dubai and nri-vs-resident-indian-buying-dubai-property.
 - 2026-12-08: Published off-plan-handover-snagging-checklist-dubai (top of queue; many buyers with 2026–2030 handovers, no existing post on handover). Main sources: Dubai Law No. 6 of 2019 (Art. 40: 10-year structural / 1-year installations liability, start dates, contrary agreements void; Art. 6 completion filing; Art. 42 RDSC jurisdiction), DLD FAQ (5% escrow retention for 1 year after completion; consultant letter for completion-linked payments; final registration/title deed steps), DEWA move-in page (AED 2,000/4,000 deposit, AED 125/300 activation, AED 30 fees, owner refund on sale only), DLD project status, Verify Title Deed and Service Charge Index. Left out: developer handover/admin and title deed charges (vary, no official schedule), snagging company fees, area-variation tolerances (SPA-specific, no official figure). Added related link from is-off-plan-property-safe-in-dubai and cost-of-owning-property-in-dubai. Queue: SPA-clauses item widened; added owners' associations/Mollak topic.
+- 2026-12-11: Published sell-dubai-property-and-bring-money-to-india (top of queue; exit/repatriation question every LRS buyer faces, not covered end-to-end by the tax post). Main sources: DLD Property Sale Registration (2% seller / 2% buyer, AED 250 title deed, AED 250 map, AED 10+10, trustee AED 4,000/2,000 + VAT, developer e-NOC via Dubai REST, 20-minute registration, Dubai Now channel), DLD mortgaged-sale service, RBI LRS FAQ Q4 (repatriate and surrender within 180 days unless reinvested), RBI FAQ on property abroad (FEMA 6(4)), RBI NRE/NRO FAQ, Income Tax Dept LTCG page (12.5%, 24 months, pre-23 Jul 2024 indexation option), Income-tax Act 2025 s.408 and advance tax FAQ (instalments; later capital gains in remaining instalments), e-filing Form 15CA FAQ (payments to non-residents only), Law 26 of 2007 Art. 28 (DLD RDC legislation PDF), MoF Cabinet Decision 49/2023, DEWA. Left out: exact mortgage-release fees (DLD page shows several items, unclear which apply now), off-plan (Oqood) resale DLD fee and developer resale thresholds (no official schedule), RERA contract form names (Form A/F — only broker/social sources), agent commission rates, Schedule FA year-of-sale specifics, inward-remittance purpose codes. Added related link from tax-on-dubai-property-for-indian-residents and nri-vs-resident-indian-buying-dubai-property. Queue: added tenanted-sale topic; SPA item widened to resale conditions; scams moved up.
