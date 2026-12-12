@@ -1,6 +1,12 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "items": [
+    {
+      "date": "2026-12-11",
+      "headline": "HRE Development sells out phase one of Sakura Gardens in Falcon City of Wonders: four buildings, studios to duplexes",
+      "source": "Zawya",
+      "url": "https://www.zawya.com/en/press-release/companies-news/hre-development-appoints-fam-properties-as-exclusive-sales-partner-for-dubais-sakura-gardens-following-phase-one-sell-out-2910423"
+    },
     {
       "date": "2026-12-10",
       "headline": "Meraas awards AED 510M main contract for Nourelle at Madinat Jumeirah Living: 236 homes, 1–4 BR, completion Q4 2028",
@@ -78,12 +84,6 @@
       "headline": "Iman Developers sells all 158 homes at Element by Iman in Dubai Science Park within an hour of launch",
       "source": "Iman Developers",
       "url": "https://www.imandevelopers.com/media-centers/element-by-iman-in-dubai-science-park-sells-out-in-one-hour"
-    },
-    {
-      "date": "2026-11-27",
-      "headline": "Aldar sells over 85% of The Canopies Sanctuary at Yas Point, Abu Dhabi, with more than AED 900M in launch sales",
-      "source": "Zawya",
-      "url": "https://www.zawya.com/en/press-release/aldar-generates-over-aed-900mln-in-sales-at-launch-of-the-canopies-sanctuary-on-yas-island-2569419"
     }
   ]
 }
