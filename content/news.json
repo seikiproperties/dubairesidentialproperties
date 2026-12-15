@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "items": [
+    {
+      "date": "2026-12-14",
+      "headline": "Aldar launches The Grounds opposite Nad Al Sheba: Dh30bn+, ~12,000 homes; phase one has 1,080+ villas and townhouses",
+      "source": "Dubai Residential",
+      "url": "/projects/the-grounds/"
+    },
+    {
+      "date": "2026-12-14",
+      "headline": "HRE and Cheval launch Cheval Residences Sakura Gardens in Falcon City, Dubailand: 302 branded homes, studios to 3 BR",
+      "source": "Zawya",
+      "url": "https://www.zawya.com/en/press-release/companies-news/hre-development-partners-with-cheval-collection-to-launch-cheval-residences-sakura-gardens-in-dubai-2941377"
+    },
+    {
+      "date": "2026-12-14",
+      "headline": "Meraas awards AED 1.5bn+ contracts for 402 homes at Nad Al Sheba Gardens phases 8–10: 236 villas, 166 townhouses, due 2028",
+      "source": "Zawya",
+      "url": "https://www.zawya.com/en/press-release/companies-news/meraas-awards-contracts-worth-over-aed-1.5bln-to-deliver-402-homes-at-nad-al-sheba-gardens-2941618"
+    },
     {
       "date": "2026-12-12",
       "headline": "Crystal Bay launches Globna in Dubai South: 72 homes, studios to 3 BR, from AED 680K, handover Q3 2028",
@@ -50,12 +68,6 @@
       "url": "https://www.zawya.com/en/press-release/mubadala-and-aldar-to-commence-aed-60-bln-mixed-use-expansion-of-al-maryah-island-in-2027-2825942"
     },
     {
-      "date": "2026-12-07",
-      "headline": "Dubai South targets 30,000 more homes after Dh14bn of residential project launches, alongside a Dh30bn aviation push",
-      "source": "Gulf News",
-      "url": "https://gulfnews.com/business/aviation/dubai-south-eyes-dh30-billion-in-aviation-investments-30000-additional-homes-1.500773981"
-    },
-    {
       "date": "2026-12-02",
       "headline": "The Arts District Phase 2 is live — studios from AED 540K, up to 7% EOI discount; allocation 9 December",
       "source": "Binghatti",
@@ -72,18 +84,6 @@
       "headline": "Sobha City, Abu Dhabi: apartment EOIs open today — AED 40K for 1 BR, AED 60K for 2 BR; launch 14 Dec, allocation 15 Dec",
       "source": "Sobha",
       "url": "/#enquire"
-    },
-    {
-      "date": "2026-12-01",
-      "headline": "Aldar's The Grounds near Dubai Silicon Oasis: first townhouse and villa release expected in early December",
-      "source": "Dubai Residential",
-      "url": "/projects/the-grounds/"
-    },
-    {
-      "date": "2026-11-30",
-      "headline": "Address Residences Al Maryah Island launches: Abu Dhabi’s first Address-branded homes, 1–4 BR and penthouses by ALAIN",
-      "source": "Emaar",
-      "url": "https://www.emaar.com/en/properties/address-residences-al-mariah-island"
     }
   ]
 }
