@@ -1,11 +1,17 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "items": [
     {
       "date": "2026-12-15",
       "headline": "Nakheel launches Palm Springs phase 2 by Palm Jebel Ali: 3 and 4 BR Aliso townhouses after 977-home phase one sold out",
       "source": "Gulf News",
       "url": "https://gulfnews.com/business/property/palm-springs-phase-2-nakheel-unveils-aliso-townhouses-1.500784602"
+    },
+    {
+      "date": "2026-12-15",
+      "headline": "DAMAC sells out Lilac in DAMAC Hills: 288 homes, studios to 3 BR townhouses, completion June 2030",
+      "source": "Dubai Residential",
+      "url": "/projects/lilac-damac-hills/"
     },
     {
       "date": "2026-12-14",
@@ -24,6 +30,12 @@
       "headline": "Meraas awards AED 1.5bn+ contracts for 402 homes at Nad Al Sheba Gardens phases 8–10: 236 villas, 166 townhouses, due 2028",
       "source": "Zawya",
       "url": "https://www.zawya.com/en/press-release/companies-news/meraas-awards-contracts-worth-over-aed-1.5bln-to-deliver-402-homes-at-nad-al-sheba-gardens-2941618"
+    },
+    {
+      "date": "2026-12-14",
+      "headline": "Work starts on AED 4.7bn MBR Endowment District: phase one has 335 homes; Azizi, Imtiaz, Ellington, Samana on board",
+      "source": "Khaleej Times",
+      "url": "https://www.khaleejtimes.com/uae/dubai-mohammed-bin-rashid-endowment-district-construction"
     },
     {
       "date": "2026-12-12",
@@ -68,22 +80,10 @@
       "url": "https://www.panchshil.com/luxury-residences/oleander-residences-by-yoo"
     },
     {
-      "date": "2026-12-07",
-      "headline": "Aldar and Mubadala to start AED 60bn Al Maryah Island expansion in 2027, with 1,100+ waterfront homes in phase one",
-      "source": "Zawya",
-      "url": "https://www.zawya.com/en/press-release/mubadala-and-aldar-to-commence-aed-60-bln-mixed-use-expansion-of-al-maryah-island-in-2027-2825942"
-    },
-    {
       "date": "2026-12-02",
       "headline": "The Arts District Phase 2 is live — studios from AED 540K, up to 7% EOI discount; allocation 9 December",
       "source": "Binghatti",
       "url": "/projects/the-arts-district/"
-    },
-    {
-      "date": "2026-12-02",
-      "headline": "DAMAC launches Lilac in DAMAC Hills — 288 homes from studios to 3 BR, handover Q1 2030",
-      "source": "DAMAC",
-      "url": "/projects/lilac-damac-hills/"
     }
   ]
 }
