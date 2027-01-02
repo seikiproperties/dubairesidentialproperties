@@ -1,6 +1,12 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-02",
   "items": [
+    {
+      "date": "2027-01-01",
+      "headline": "Dubai ended 2026 with about AED 475bn in property sales over 159,000 deals, its third-best year on record (DLD data)",
+      "source": "Zawya",
+      "url": "https://www.zawya.com/en/press-release/companies-news/w-capital-dubai-real-estate-records-third-highest-annual-sales-in-its-history-at-aed-475bln-in-2026-3438080"
+    },
     {
       "date": "2026-12-30",
       "headline": "Dubai property investors can now apply online via DLD’s Taskeen for 2-, 5- or 10-year residency, with family sponsorship",
@@ -78,12 +84,6 @@
       "headline": "DAMAC sells out Lilac in DAMAC Hills: 288 homes, studios to 3 BR townhouses, completion June 2030",
       "source": "Dubai Residential",
       "url": "/projects/lilac-damac-hills/"
-    },
-    {
-      "date": "2026-12-02",
-      "headline": "The Arts District Phase 2 is live — studios from AED 540K, up to 7% EOI discount; allocation 9 December",
-      "source": "Binghatti",
-      "url": "/projects/the-arts-district/"
     }
   ]
 }
